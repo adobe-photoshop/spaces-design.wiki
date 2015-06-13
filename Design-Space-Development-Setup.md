@@ -34,7 +34,7 @@ To load and debug the the Design Space sources from Github, first download and i
 1. [Git (or GitBash on Windows)](http://git-scm.com/download/)
 2. [NodeJS](http://nodejs.org/)
 
-The former is used to download and work with the HTML5 sources hosted on Github, while the latter is needed only for development tasks.
+The former is used to download and work with the HTML5 sources hosted on Github, while the latter is needed to download third-party dependencies and for development tasks.
 
 Next, clone the sources from the spaces-design Github repository into a convenient place on your local filesystem:
 ```
@@ -52,4 +52,12 @@ The directory `~/Source/spaces-design` now contains a local git repository with 
 ```
 $ mkdir -p /Applications/Adobe Photoshop CC 2015/Plug-Ins/Spaces
 $ ln -sf /Applications/Adobe Photoshop CC 2015/Plug-Ins/Spaces/www ~/Sources/spaces-design
+```
+Inside the `spaces-design` folder, you'll find a `src/` subdirectory that contains the HTML5 sources, and a `bower.json` file that describes required Design Space third-party runtime dependencies. To install these dependencies, we'll use a NodeJS application, [Bower](http://bower.io). Bower is installed using the NodeJS package manager, `npm`, which is installed along with NodeJS. To install and verify the Bower application, execute the following command:
+```
+$ npm install -g bower
+  /usr/local/bin/bower -> /usr/local/lib/node_modules/bower/bin/bower
+  ...
+$ bower --version
+  1.4.1
 ```
