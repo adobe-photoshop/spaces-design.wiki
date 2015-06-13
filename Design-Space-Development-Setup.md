@@ -25,6 +25,31 @@ To change the Design Space application, it is possible to edit or replace the de
     (Win) C:\Program Files\Adobe\Adobe Photoshop CC 2015\
     (Mac) /Applications/Adobe\Adobe Photoshop CC 2015/
 
-create a `Plug-Ins/` folder, and then a `Spaces/` folder within that. When the Spaces plugin next loads, it will look for a `settings.json` file first in this outer directory before falling back to the internal `settings.json` file, and try to load content first from the outer `www/` subdirectory before falling back to the internal HTML5 sources. 
+create a `Plug-Ins/` folder, and then a `Spaces/` folder within that. When the Spaces plugin next loads, it will look for a `settings.json` file first in this outer directory before falling back to the internal `settings.json` file, and try to load content first from the outer `www/` subdirectory before falling back to the internal HTML5 sources. Note that the `www/` subdirectory may also be a symlink to an actual source directory, which is typically more convenient than working directly inside of `Required/Plug-Ins/Spaces/www/`.
 
-# Working with the Design Space sources
+# Loading Design Space sources from Github
+
+To load and debug the the Design Space sources from Github, first download and install the following prerequisite applications:
+
+1. [Git (or GitBash on Windows)](http://git-scm.com/download/)
+2. [NodeJS](http://nodejs.org/)
+
+The former is used to download and work with the HTML5 sources hosted on Github, while the latter is needed only for development tasks.
+
+Next, clone the sources from the spaces-design Github repository into a convenient place on your local filesystem:
+```
+$ cd ~/Source
+$ git clone https://github.com/adobe-photoshop/spaces-design.git
+> Cloning into 'spaces-design'...
+  remote: Counting objects: 17053, done.
+  remote: Compressing objects: 100% (3728/3728), done.
+  remote: Total 17053 (delta 13127), reused 17028 (delta 13105), pack-reused 0
+  Receiving objects: 100% (17053/17053), 11.16 MiB | 6.40 MiB/s, done.
+  Resolving deltas: 100% (13127/13127), done.
+  Checking connectivity... done.
+```
+The directory `~/Source/spaces-design` now contains a local git repository with the Design Space sources. As indicated above, this directory should either be renamed and moved to the outer Photoshop plugin directory at `Plug-Ins/Spaces/www`, or a symlink should be created from `Plug-Ins/Spaces/www` to your local repository as follows:
+```
+$ mkdir -p /Applications/Adobe Photoshop CC 2015/Plug-Ins/Spaces
+$ ln -sf /Applications/Adobe Photoshop CC 2015/Plug-Ins/Spaces/www ~/Sources/spaces-design
+```
