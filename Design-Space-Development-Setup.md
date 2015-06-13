@@ -34,7 +34,7 @@ To load and debug the the Design Space sources from Github, first download and i
 1. [Git (or GitBash on Windows)](http://git-scm.com/download/)
 2. [NodeJS](http://nodejs.org/)
 
-The former is used to download and work with the HTML5 sources hosted on Github, while the latter is needed to download third-party dependencies and for development tasks.
+The former is used to download and work with the HTML5 sources hosted on Github, while the latter is needed to download external dependencies and for development tasks.
 
 Next, clone the sources from the spaces-design Github repository into a convenient place on your local filesystem:
 ```
@@ -53,7 +53,7 @@ The directory `~/Source/spaces-design` now contains a local git repository with 
 $ mkdir -p /Applications/Adobe Photoshop CC 2015/Plug-Ins/Spaces
 $ ln -sf /Applications/Adobe Photoshop CC 2015/Plug-Ins/Spaces/www ~/Sources/spaces-design
 ```
-Inside the `spaces-design` folder, you'll find a `src/` subdirectory that contains the HTML5 sources, and a `bower.json` file that describes required Design Space third-party runtime dependencies. To install these dependencies, we'll use a NodeJS application, [Bower](http://bower.io). Bower is installed using the NodeJS package manager, `npm`, which is installed along with NodeJS. To install and verify the Bower application, execute the following command:
+Inside the `spaces-design` folder, you'll find a `src/` subdirectory that contains the HTML5 sources, and a `bower.json` file that describes required Design Space external runtime dependencies. To install these dependencies, we'll use a NodeJS application, [Bower](http://bower.io). Bower is installed using the NodeJS package manager, `npm`, which is installed along with NodeJS. To install and verify the Bower application, execute the following command:
 ```
 $ npm install -g bower
   /usr/local/bin/bower -> /usr/local/lib/node_modules/bower/bin/bower
@@ -72,3 +72,16 @@ $ bower install
   bower bluebird#~2.9.9                validate 2.9.27 against git://github.com/petkaantonov/bluebird.git#~2.9.9
   <...installation log of other third-party dependencies...>
 ```
+Note that if the `bower install` command above fails, the mostly likely culprit is a firewall. [See here](https://github.com/adobe-photoshop/spaces-design/wiki/Getting-Started#gitbower-behind-firewalls) for instructions about how to work around the problem.
+
+Once `bower install` completely successfully, there should be a new `bower_components` subdirectory with third-party libraries:
+```
+$ ls -1 bower_components/
+  bluebird
+  classnames
+  d3
+  <...additional third-party libraries...>
+```
+Note in particular the `spaces-adapter` external dependency. This library contains a library of commands for driving and inspecting Photoshop, as well as a wrapper around the low-level API for interacting with Photoshop. For more information, see the [`spaces-adapter` Github repository](https://github.com/adobe-photoshop/spaces-adapter).
+
+## Source compatibility with Photoshop CC 2015 version 16.0
