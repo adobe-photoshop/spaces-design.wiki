@@ -40,7 +40,7 @@ Next, clone the sources from the spaces-design Github repository into a convenie
 ```
 $ cd ~/Source
 $ git clone https://github.com/adobe-photoshop/spaces-design.git
-> Cloning into 'spaces-design'...
+  Cloning into 'spaces-design'...
   remote: Counting objects: 17053, done.
   remote: Compressing objects: 100% (3728/3728), done.
   remote: Total 17053 (delta 13127), reused 17028 (delta 13105), pack-reused 0
@@ -57,7 +57,18 @@ Inside the `spaces-design` folder, you'll find a `src/` subdirectory that contai
 ```
 $ npm install -g bower
   /usr/local/bin/bower -> /usr/local/lib/node_modules/bower/bin/bower
-  (...installation log of other required packages follows...)
+  <...installation log of other required packages follows...>
 $ bower --version
   1.4.1
+```
+With the bower application installed, we can now install the Design Space third-party dependencies:
+```
+$ bower install
+  bower spaces-adapter#~0.10.0       not-cached https://github.com/adobe-photoshop/spaces-adapter.git#~0.10.0
+  bower spaces-adapter#~0.10.0          resolve https://github.com/adobe-photoshop/spaces-adapter.git#~0.10.0
+  bower requirejs-text#~2.0.14           cached git://github.com/requirejs/text.git#2.0.14
+  bower requirejs-text#~2.0.14         validate 2.0.14 against git://github.com/requirejs/text.git#~2.0.14
+  bower bluebird#~2.9.9                  cached git://github.com/petkaantonov/bluebird.git#2.9.27
+  bower bluebird#~2.9.9                validate 2.9.27 against git://github.com/petkaantonov/bluebird.git#~2.9.9
+  <...installation log of other third-party dependencies...>
 ```
