@@ -18,7 +18,13 @@ Along with the native Photoshop plug-in, the Spaces plug-in directory also conta
 
 1. A `www/` directory, which contains a `manifest.json` file and a `src/` subdirectory. A compiled version of the Design Space HTML5 sources are found within the `src/` subdirectory, and the `manifest.json` file describes the basic structure of that subdirectory so that the Spaces plugin can load the application.
 2. A `settings.json` file, which controls some basic parameters of the Spaces plugin.
-3. A `SpacesExtension.js`, which documents the native JavaScript functions available at runtime to access the Photoshop scripting API and other plug-in functionality.
+3. A `SpacesExtension.js` file, which documents the native JavaScript functions available at runtime to access the Photoshop scripting API and other plug-in functionality.
 
-([See here](https://github.com/adobe-photoshop/spaces-design/wiki/Overriding-The-Installed-Default-Design-Space-Content) for more information about the location of this directory.)
+To change the Design Space application, it is possible to edit or replace the default plug-in sources referenced above, but it is strongly preferable to instead override the default sources using an "outer" `Plug-Ins/` directory structure that does not require modifying files shipped with Photoshop CC 2015. This "outer" Plug-Ins/ directory is not created when Photoshop itself is installed, but the following paths can be created, and updated HTML5 sources placed into it to be loaded by the internal Spaces plug-in. To do so, in the Photoshop application root directory,
+
+    (Win) C:\Program Files\Adobe\Adobe Photoshop CC 2015\
+    (Mac) /Applications/Adobe\Adobe Photoshop CC 2015/
+
+create a `Plug-Ins/` folder, and then a `Spaces/` folder within that. When the Spaces plugin next loads, it will look for a `settings.json` file first in this outer directory before falling back to the internal `settings.json` file, and try to load content first from the outer `www/` subdirectory before falling back to the internal HTML5 sources. 
+
 # Working with the Design Space sources
