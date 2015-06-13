@@ -84,7 +84,7 @@ $ ls -1 bower_components/
 ```
 Note in particular the `spaces-adapter` external dependency. This library contains a library of commands for driving and inspecting Photoshop, as well as a wrapper around the low-level API for interacting with Photoshop. For more information, see the [`spaces-adapter` Github repository](https://github.com/adobe-photoshop/spaces-adapter).
 
-## Aside: source compatibility with Photoshop CC 2015 version 16.0
+## Source compatibility with Photoshop CC 2015 version 16.0
 
 At this point, your local Design Spaces sources are ready to be loaded by the Photoshop Spaces plug-in. Since readying Photoshop and the Spaces plug-in for the version 16.0 release, development has continued apace. Hence, the most-recent version of the HTML5 sources are no longer compatible with Photoshop 16.0. Instead, you must check out a previous version of the HTML5 sources that are compatible. To do so, you can use the `ps-16.0` tag in the git repository:
 ```
@@ -93,4 +93,4 @@ $ git status
   HEAD detached at ps-16.0
   nothing to commit, working directory clean
 ```
-The Design Space team is interested in helping developers stay up-to-date with the development of Design Space and the Spaces plug-in. Soon, we'll make it possible for interested developers to sign up for a Spaces pre-release program, in which we'll provide frequent access to in-development versions of Photoshop and the Spaces plugin under a non-disclosure agreement. This will make it possible for third-party developers to stay up-to-date with Design Space development or to develop their own HTML5 applications using the most recent features provided by the Spaces plug-in. We'll make an announcement soon about this pre-release program. If you're interested, please follow [`@psdesign`](https://twitter.com/psdesign) on Twitter!
+The Design Space team is interested in helping developers stay up-to-date with the development of Design Space and the Spaces plug-in. Soon, we'll make it possible for interested developers to sign up for a Spaces pre-release program, in which we'll provide frequent access to in-development versions of Photoshop and the Spaces plugin under a non-disclosure agreement. This will make it possible for third-party developers to stay up-to-date with Design Space development or to develop their own HTML5 applications using the most recent features provided by the Spaces plug-in. We'll make an announcement soon about this pre-release program. If you're interested, please follow [@psdesign](https://twitter.com/psdesign) on Twitter!
