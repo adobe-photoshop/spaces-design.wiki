@@ -1,0 +1,11 @@
+# Overview
+
+Photoshop Design Space is an HTML5 application that runs in a custom browser environment provided by a native Photoshop plugin. This plugin, called the Spaces plugin, is based on the Chromium Embedded Framework (an embeddable version of Chromium, the open-source basis of Google's Chrome web browser), and provides direct access to the Photoshop scripting API via additional native JavaScript functions. This document describes how to configure Photoshop and the Spaces plugin to load either the Design Spaces HTML5 sources hosted at this repository or (for the highly adventurous) your own HTML5 sources.
+
+# Configuring Photoshop and the Spaces plugin
+
+The Spaces plugin first shipped in Photoshop CC 2015 version 16.0 in June 2015 as a technology preview. Technology previews are not considered and stable and ready for use by most customers, and hence are not enabled by default. To use the Spaces plugin and Design Space, it must first by enabled in the Photoshop preferences:
+
+![Enable Design Space Technology Preview](https://s3.amazonaws.com/f.cl.ly/items/3H2j061p2m0n0d232Z46/Image%202015-06-13%20at%2012.23.37%20PM.png "Enable Design Space Technology Preview")
+
+# Working with the Design Space sources
