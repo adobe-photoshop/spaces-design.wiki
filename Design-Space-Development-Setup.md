@@ -57,7 +57,7 @@ Inside the `spaces-design` folder, you'll find a `src/` subdirectory that contai
 ```
 $ npm install -g bower
   /usr/local/bin/bower -> /usr/local/lib/node_modules/bower/bin/bower
-  ...
+  (...installation log of other required packages follows...)
 $ bower --version
   1.4.1
 ```
