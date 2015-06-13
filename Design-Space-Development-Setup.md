@@ -8,4 +8,7 @@ The Spaces plugin first shipped in Photoshop CC 2015 version 16.0 in June 2015 a
 
 ![Enable Design Space Technology Preview](https://s3.amazonaws.com/f.cl.ly/items/3H2j061p2m0n0d232Z46/Image%202015-06-13%20at%2012.23.37%20PM.png "Enable Design Space Technology Preview")
 
+As noted in the Design Space technology preview description above, the Spaces plugin requires either Mac OS 10.10 Yosemite or Windows 8.1 (64bit) to run.
+
+After enabling the Design Space technology preview, the Spaces plugin will be loaded and the Design Space HTML5 application will be immediately loaded. The HTML5 sources loaded are those that are shipped with the Spaces plugin, which resides at `.../Required/Plug-ins/Spaces`, along with other default Photoshop plug-ins. ([See here](https://github.com/adobe-photoshop/spaces-design/wiki/Overriding-The-Installed-Default-Design-Space-Content) for more information about the location of this directory.)
 # Working with the Design Space sources
