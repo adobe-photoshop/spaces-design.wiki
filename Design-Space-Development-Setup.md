@@ -98,3 +98,8 @@ The Design Space team is interested in helping developers stay up-to-date with t
 Once a compatible commit has been checked out in the local repository, the sources are ready to be loaded in Photoshop with the Spaces plugin. This can be done by first returning to standard Photoshop if Design Space is running (with `Window > Return to Standard Photoshop`), and then re-launching Design Space (with `Window > Design Space (Preview)`). If Design Space loads successfully, it will be using the local sources from your git repository.
 
 # Hacking on Design Space
+
+Now that your local Design Space HTML5 sources are running in Photoshop, you're ready to edit, debug, and live-reload the sources. To debug the running Design Space application, navigate to [http://localhost:9234](http://localhost:9234) with your locally installed version of Google Chrome (or any other Chromium-based browser). This page should list the "Inspectable WebContents", of which there will be one: Design Space. Clicking that link takes you to a remote version of Chromium DevTools that is connected to the Spaces plug-in running in Photoshop. You should see something like this:
+
+![Debugging Design Space with remote DevTools](https://s3.amazonaws.com/f.cl.ly/items/342j1t3c2D053T3P1I1f/Image%202015-06-14%20at%206.57.18%20AM.png "Debugging Design Space with remote DevTools")
+
