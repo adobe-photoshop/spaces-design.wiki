@@ -103,6 +103,8 @@ Now that your local Design Space HTML5 sources are running in Photoshop, you're 
 
 ![Debugging Design Space with remote DevTools](https://s3.amazonaws.com/f.cl.ly/items/342j1t3c2D053T3P1I1f/Image%202015-06-14%20at%206.57.18%20AM.png "Debugging Design Space with remote DevTools")
 
-### Caveat: Compatibility between Spaces DevTools and Chromium
+With this interface, it is possible to inspect and manipulate the HTML5 application's DOM structure, set JavaScript breakpoints, profile the application's runtime performance, etc. Once you've edited your local sources to create some changes in the behavior or appearance of the Design Space application, the "Reload" keyboard shortcut (Command-R on Mac, Control-R on Windows) will reload the application in the Spaces plug-in. To learn more about using DevTools to debug HTML5 applications, [see the official documentation](https://developer.chrome.com/devtools).
+
+### Caveat Debugger: Compatibility between Spaces DevTools and Chromium
 
 As of Photoshop version 16.0, the Spaces plug-in is based on Chromium version 39, while the most recent version of Google Chrome are based on at least Chromium version 43. Some incompatibilities have cropped up between the older DevTools application and newer browsers which in some cases makes it difficult to interact with the DevTools UI. We hope to upgrade the Chromium instance embedded in the Spaces plug-in soon, but in the meantime one workaround is to use [a browser based on Chromium 39](http://sourceforge.net/projects/osxportableapps/files/Chromium/Chromium_OSX_39.0.2171.99.dmg/download) to debug the Spaces plug-in.
