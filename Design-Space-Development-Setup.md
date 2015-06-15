@@ -4,7 +4,7 @@ Photoshop Design Space is an HTML5 application that runs in a custom browser env
 
 # Configuring Photoshop and the Spaces plugin
 
-The Spaces plugin first shipped in Photoshop CC 2015 version 16.0 in June 2015 as a technology preview. Technology previews are not considered and stable and ready for use by most customers, and hence are not enabled by default. To use the Spaces plugin and Design Space, it must first by enabled in the Photoshop preferences:
+The Spaces plugin first shipped in Photoshop CC 2015 version 16.0 in June 2015 as a technology preview. Technology previews are not considered stable and ready for use by most customers, and hence are not enabled by default. To use Design Space and the Spaces plug-in, they must first by enabled in the Photoshop preferences:
 
 ![Enable Design Space Technology Preview](https://s3.amazonaws.com/f.cl.ly/items/3H2j061p2m0n0d232Z46/Image%202015-06-13%20at%2012.23.37%20PM.png "Enable Design Space Technology Preview")
 
@@ -23,7 +23,7 @@ Along with the native Photoshop plug-in, the Spaces plug-in directory also conta
 To change the Design Space application, it is possible to edit or replace the default plug-in sources referenced above, but it is strongly preferable to instead override the default sources using an "outer" `Plug-Ins/` directory structure that does not require modifying files shipped with Photoshop CC 2015. This "outer" Plug-Ins/ directory is not created when Photoshop itself is installed, but the following paths can be created, and updated HTML5 sources placed into it to be loaded by the internal Spaces plug-in. To do so, in the Photoshop application root directory,
 
     (Win) C:\Program Files\Adobe\Adobe Photoshop CC 2015\
-    (Mac) /Applications/Adobe\Adobe Photoshop CC 2015/
+    (Mac) /Applications/Adobe/Adobe Photoshop CC 2015/
 
 create a `Plug-Ins/` folder, and then a `Spaces/` folder within that. When the Spaces plugin next loads, it will look for a `settings.json` file first in this outer directory before falling back to the internal `settings.json` file, and try to load content first from the outer `www/` subdirectory before falling back to the internal HTML5 sources. Note that the `www/` subdirectory may also be a symlink to an actual source directory, which is typically more convenient than working directly inside of `Required/Plug-Ins/Spaces/www/`.
 
