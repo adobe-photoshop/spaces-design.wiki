@@ -72,7 +72,7 @@ $ bower install
   bower bluebird#~2.9.9                validate 2.9.27 against git://github.com/petkaantonov/bluebird.git#~2.9.9
   <...installation log of other third-party dependencies...>
 ```
-Note that if the `bower install` command above fails, the mostly likely culprit is a firewall. [See here](https://github.com/adobe-photoshop/spaces-design/wiki/Getting-Started#gitbower-behind-firewalls) for instructions about how to work around the problem.
+Note that if the `bower install` command above fails, the mostly likely culprit is a firewall. [See here](https://github.com/adobe-photoshop/spaces-design/wiki/Tips-for-working-with-Git-and-Github#gitbower-behind-firewalls) for instructions about how to work around the problem.
 
 Once `bower install` completely successfully, there should be a new `bower_components` subdirectory with third-party libraries:
 ```
