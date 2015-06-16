@@ -9,7 +9,7 @@ Install Photoshop CC 2015.
 
 **After Photoshop CC 2015 install: **  
 Launch Ps and go to Preferences->Interface, then select 
-"French: North African” if it is in English, or “Francais: Afrique de Nord” if it is in French. 
+"French: North African” if it is in English, or “Francais: Afrique de Nord” if it is in French.
 Restart Ps.  
 Go to Preferences->Technology Previews.  
 Enable Design Space (Preview) checkbox.  
