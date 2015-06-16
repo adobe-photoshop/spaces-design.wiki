@@ -1,3 +1,4 @@
+![](https://cloud.githubusercontent.com/assets/8442631/8189765/583843fa-1413-11e5-87b3-b8477e4c0faf.png)
 **In Creative Cloud app: **  
 Click on a gear icon at the top-right corner, and select Preferences.  
 Select "Creative Cloud” and then “Apps”.  
