@@ -5,7 +5,7 @@ Select "Creative Cloud” and then “Apps”.
 From APP LANGUAGE pop-up, select Français (Maroc).  
 Exit Preferences by clicking left arrow at the top-left corner.  
 Select Apps tab.  
-Install Photoshop CC 2015.  
+Install Photoshop CC 2015 (if you already have it installed, this just installs the additional language pack, not a complete re-install).  
 
 **After Photoshop CC 2015 install: **  
 Launch Ps and go to Preferences->Interface, then select 
