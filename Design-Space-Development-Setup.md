@@ -51,7 +51,7 @@ $ git clone https://github.com/adobe-photoshop/spaces-design.git
 The directory `~/Source/spaces-design` now contains a local git repository with the Design Space sources. As indicated above, this directory should either be renamed and moved to the outer Photoshop plugin directory at `Plug-Ins/Spaces/www`, or a symlink should be created from `Plug-Ins/Spaces/www` to your local repository as follows:
 ```
 $ mkdir -p /Applications/Adobe Photoshop CC 2015/Plug-Ins/Spaces
-$ ln -sf /Applications/Adobe Photoshop CC 2015/Plug-Ins/Spaces/www ~/Sources/spaces-design
+$ ln -sf  ~/Sources/spaces-design /Applications/Adobe Photoshop CC 2015/Plug-Ins/Spaces/www
 ```
 Inside the `spaces-design` folder, you'll find a `src/` subdirectory that contains the HTML5 sources, and a `bower.json` file that describes required Design Space external runtime dependencies. To install these dependencies, we'll use a NodeJS application, [Bower](http://bower.io). Bower is installed using the NodeJS package manager, `npm`, which is installed along with NodeJS. To install and verify the Bower application, execute the following command:
 ```
