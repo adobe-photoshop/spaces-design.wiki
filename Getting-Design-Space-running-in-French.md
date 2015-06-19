@@ -14,3 +14,5 @@ Restart Ps.
 Go to Preferences->Technology Previews.  
 Enable Design Space (Preview) checkbox.  
 Enjoy!  
+
+Don't forget to reset the APP LANGUAGE pop-up in the Creative Cloud app to the language of your original choice .
