@@ -10,5 +10,19 @@
 
 ## Canvas interaction
 
+Doesn't seem terrible to me, but I can repro a difference with the "Flat Style" PSD by dragging around the iPhone screen layer. Notes from Jesper:
+
+    In our meeting with Romania today we were asked about why dragging layers is slower with the HTML UI showing than without.
+
+    I instrumented PS and found the following:
+    - PerformModalTask is *not* being called during the drag interaction
+    - SendImmediateNotification is *not* being called during the drag interaction
+    - We are not receiving any "phone home" messages during the drag interaction
+    - The Cef timer is active and continues to call CefDoMessageLoopWork (which in turn does stuff with the OS event queue)
+
+    So a test could be to decrease the Cef timer frequency and see if that affects drag performance.
+    As a start we could simply allow Settings.json to override the cef timer frequency.
+
+
 ## Zoom in/out
 
