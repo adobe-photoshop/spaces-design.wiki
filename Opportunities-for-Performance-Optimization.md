@@ -6,7 +6,10 @@ Font initialization does not actually seem to be terribly slow any longer. It se
 
 ## Document initialization
 
-There are two basic phases here: the Photoshop requests to get the model information, and the HTML rendering. On the former, Jesper notes that the vast majority of time in these requests seems to be spent fetching text properties:
+There are two basic phases here: the Photoshop requests to get the model information, and the HTML rendering. 
+
+### Photoshop requests
+On the former, Jesper notes that the vast majority of time in these requests seems to be spent fetching text properties:
 
     Lot of time spent in getting the keyText of the layers (of the time spent in LayerElement on getting layer properties, this accounts for 97.4% of the time)
     The data load block is about 5.5 seconds, and this means that keyText takes about 5.35 seconds of this.
@@ -19,6 +22,8 @@ There are two basic phases here: the Photoshop requests to get the model informa
 ![startup](https://s3.amazonaws.com/f.cl.ly/items/0n38431A2Y1W0R072p05/Image%202015-06-21%20at%2011.32.09%20AM.png)
 
 I also wonder if a similar problem might exist with the `AGMStrokeStyleInfo` property, which we attempt to fetch for every layer, and which is very large, but in which we only require a few values. Could there be some mechanism for more efficiently requesting particular sub-properties? Would this be any faster?
+
+### HTML rendering
 
 ## Document selection/activation
 
