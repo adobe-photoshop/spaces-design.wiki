@@ -11,13 +11,17 @@ There are two basic phases here: the Photoshop requests to get the model informa
 ### Photoshop requests
 On the former, Jesper notes that the vast majority of time in these requests seems to be spent fetching text properties:
 
-    Lot of time spent in getting the keyText of the layers (of the time spent in LayerElement on getting layer properties, this accounts for 97.4% of the time)
-    The data load block is about 5.5 seconds, and this means that keyText takes about 5.35 seconds of this.
+    Lot of time spent in getting the keyText of the layers (of the time spent in 
+    LayerElement on getting layer properties, this accounts for 97.4% of the time)
+    The data load block is about 5.5 seconds, and this means that keyText takes about
+    5.35 seconds of this.
 
     Quite a bit of time spent on (de)serialization (700-800 MS).
     My guess is that it is the text data that is causing the significant serialization cost.
 
-    7 seconds between I hand off the data to Cef and until I get a UI redraw update from CEF. In these 7 seconds Photoshop is idling. See attached graph. First hill is multiget and the like. Then Idle, then we get texture data from Cef.
+    7 seconds between I hand off the data to Cef and until I get a UI redraw update from CEF.
+    In these 7 seconds Photoshop is idling. See attached graph. First hill is multiget and the
+    like. Then Idle, then we get texture data from Cef.
 
 ![startup](https://s3.amazonaws.com/f.cl.ly/items/0n38431A2Y1W0R072p05/Image%202015-06-21%20at%2011.32.09%20AM.png)
 
@@ -33,7 +37,8 @@ I also wonder if a similar problem might exist with the `AGMStrokeStyleInfo` pro
 
 Doesn't seem terrible to me, but I can repro a difference with the "Flat Style" PSD by dragging around the iPhone screen layer. Notes from Jesper:
 
-    In our meeting with Romania today we were asked about why dragging layers is slower with the HTML UI showing than without.
+    In our meeting with Romania today we were asked about why dragging layers is slower
+    with the HTML UI showing than without.
 
     I instrumented PS and found the following:
     - PerformModalTask is *not* being called during the drag interaction
