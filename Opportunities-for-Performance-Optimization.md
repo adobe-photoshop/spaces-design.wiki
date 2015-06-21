@@ -26,3 +26,4 @@ Doesn't seem terrible to me, but I can repro a difference with the "Flat Style" 
 
 ## Zoom in/out
 
+I don't think the issue is in JavaScript per se, but the action descriptor we're executing seems to be calling into a different procedure than whatever zoom in/out is doing in standard PS. Note that in standard PS the canvas animates while zooming, and the operation seems to start more quickly.
