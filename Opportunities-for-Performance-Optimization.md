@@ -4,11 +4,11 @@
 
 ## Document initialization
 
-
-
 ## Document activation
 
 ## Layer targeting
+
+## Canvas interaction
 
 ## Zoom in/out
 
