@@ -31,6 +31,13 @@ I also wonder if a similar problem might exist with the `AGMStrokeStyleInfo` pro
 
 ### HTML rendering
 
+When loading a large document, even after we've gotten all the information from PS, the browser thread becomes completely unresponsive for multiple (~3?) seconds while performing the first render of the view layer. I haven't been able to understand this completely yet, but there seem to be two basic places where time could be spent: in JavaScript and in the DOM. The former could be optimized by making our "virtual" rendering phase more efficient by writing our React components differently. The latter can only be optimized by creating fewer DOM structures. Alternatively, we can do all the same work, but try to break it up into smaller chunks so that the UI does not become unresponsive.
+
+Two separate ideas:
+
+1. Stream results from PS and render partial results. This means requesting the layers in chunks from Photoshop, and rendering the view as we receive the chunks. Inevitably, this will complicate the UI, and might allow the user to interact with an incomplete document. But, if we can solve those code-complexity and UX problems, this would help us exploit parallelism between the Photoshop and CEF processes, and could improve both the time-to-complete-document and the time-to-first-rendered-document.
+2. Render the layers panel on demand according to scroll visibility. So, for example, we might never actually have more than ~20 rendered layers in the panel at once. This presents similar challenges as the previous option. The code complexity problem is probably slightly less (because this doesn't necessarily require changing how we request information from Photoshop and build models, and is isolated to a single React component), but the UX issue is slightly worse because we have to be vigilant of quick scrolls one way or another. This could actually be sub-divided into two options, depending on whether we want to just build the DOM on scroll demand at most once, or whether we want to actively prune layers that aren't currently visible.
+
 ## Document selection/activation
 
 ## Layer targeting
