@@ -4,6 +4,8 @@ I'm not sure how much this would help, but we always need to know a) the list of
 
 Font initialization does not actually seem to be terribly slow any longer. It seems to take ~200ms.
 
+Finally, I have the incredibly vague feeling that we regressed at some point on the time it takes to launch Photoshop into Design Space. I have no data to back this up, but it feels very slow to me, even with no open documents
+
 ## Document initialization
 
 There are two basic phases here: the Photoshop requests to get the model information, and the HTML rendering. 
