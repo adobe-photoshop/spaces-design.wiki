@@ -64,3 +64,7 @@ Doesn't seem terrible to me, but I can repro a difference with the "Flat Style" 
 I don't think the issue is in JavaScript per se, but the action descriptor we're executing seems to be calling into a different procedure than whatever zoom in/out is doing in standard PS. Note that in standard PS the canvas animates while zooming, and the operation seems to start more quickly.
 
 In the case of the option-scroll gesture for zooming, I suspect that whatever is slowing down canvas interaction generally (as described above by Jesper) is also at fault here.
+
+## Misc
+
+Idle thought: could PS add hashes to its objects (efficiently, somewhat easily) to allow Design Space to make conditional get requests? This would allow us to cache the results of these requests client side across sessions. The hash could be very small since collisions would merely result in a redundant, fully serviced request. (Alternate suggestion: implement HTTP.) Potential use case: the font lists, recent documents list, maybe even document and layer descriptors?
