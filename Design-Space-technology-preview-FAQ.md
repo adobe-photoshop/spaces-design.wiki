@@ -1,6 +1,6 @@
 # Why can't I enable the Design Space technology preview?
 
-To enable the Design Space technology preview in Photoshop CC 2015 version 16.0:
+Design Space technology preview in Photoshop CC 2015 version 16.0 is enabled in Preferences > Technology Previews. To enable Design Space:
 
 1. You must be running 64-bit Windows 8.1 or Mac OS X 10.10;
 2. You must have graphics acceleration enabled in Preferences > Performance; and
