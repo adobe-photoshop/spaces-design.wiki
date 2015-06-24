@@ -2,3 +2,4 @@
 * [Key object alignment](http://blogs.adobe.com/adobeillustrator/2009/03/post.html)
 * [Preset distribute spacing](http://graphicdesign.stackexchange.com/a/5989)
 * [Radius for individual corners (rounded corners)](https://github.com/adobe-photoshop/spaces-design/issues/1584)
+* [UX needs to follow Fireworks & Sketch](https://github.com/adobe-photoshop/spaces-design/issues/1640)
