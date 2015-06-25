@@ -8,3 +8,6 @@ Design Space technology preview in Photoshop CC 2015 version 16.0 is enabled in 
 
 Note that the Design Space technology preview is only available in English.
 
+# Will Design Space be enabled on older operating systems like Windows 7?
+
+Older operating systems, like Windows 7 and earlier and Mac OS X 10.9 and earlier, have many severe bugs that prevent Design Space from working correctly. We understand that many customers use older operating systems, and we're still investigating whether it could be possible to run Design Space on these earlier operating systems. We're generally more focused on building technology that makes full use of the features of modern operating systems, however.
