@@ -3,3 +3,4 @@
 * [Preset distribute spacing](http://graphicdesign.stackexchange.com/a/5989)
 * [Radius for individual corners (rounded corners)](https://github.com/adobe-photoshop/spaces-design/issues/1584)
 * [UX needs to follow Fireworks & Sketch](https://github.com/adobe-photoshop/spaces-design/issues/1640)
+* [Make it easier to position layers relative to their parent group](https://forums.adobe.com/message/7689413#7689413) This could perhaps be a transform panel modality?
