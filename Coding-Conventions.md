@@ -24,7 +24,7 @@ define(function (require, exports, module) {
 
 * As indicated by the `"use strict";` declaration in the example above, all modules should be declared to use [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions_and_function_scope/Strict_mode).
 
-* Must pass JSHint. [These are the default settings for JSHint](https://github.com/adobe-photoshop/playground-api/blob/master/.jshintrc).
+* Must pass JSHint. [These are the default settings for JSHint](https://github.com/adobe-photoshop/spaces-design/blob/master/.jshintrc).
 
 ### Globals ###
 
