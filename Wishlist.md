@@ -5,3 +5,4 @@
 * [UX needs to follow Fireworks & Sketch](https://github.com/adobe-photoshop/spaces-design/issues/1640)
 * [Make it easier to position layers relative to their parent group](https://forums.adobe.com/message/7689413#7689413) This could perhaps be a transform panel modality?
 * [Import Sketch files](https://github.com/adobe-photoshop/spaces-design/issues/1717)
+* [No document state tips / tricks](https://github.com/adobe-photoshop/spaces-design/issues/1714)
