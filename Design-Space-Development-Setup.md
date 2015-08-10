@@ -92,10 +92,10 @@ Note in particular the `spaces-adapter` external dependency. This library contai
 
 At this point, your local Design Spaces sources are ready to be loaded by the Photoshop Spaces plug-in. This is an important step because depending on which copy of Photoshop you have access to, the tag you check out in the git repository will differ. This is in order to ensure the HTML5 sources are compatible with your specific build of Photoshop, since the most-recent version of the HTML5 sources are no longer compatible with Photoshop 16.0.
 
-If you have access to nightly builds of Photoshop, you do not need to check out any tag in the git repository. Ensure you are up to date with master. 
+* If you have access to nightly builds of Photoshop, you do not need to check out any tag in the git repository. Ensure you are up to date with master. 
 
 
-If you have access to the Photoshop 16.0, you can use the `ps-16.0` tag in the git repository:
+* If you have access to the Photoshop 16.0, you can use the `ps-16.0` tag in the git repository:
 
 ```
 $ git checkout ps-16.0
@@ -104,7 +104,7 @@ $ git status
   nothing to commit, working directory clean
 ```
 
-If you have have access to pre-release version of Photoshop, then you can use the 'sprint-26.4' tag in the git repository:
+* If you have have access to pre-release version of Photoshop, then you can use the 'sprint-26.4' tag in the git repository:
 
 ```
 $ git checkout sprint-26.4
