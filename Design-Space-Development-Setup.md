@@ -36,8 +36,9 @@ To load and debug the the Design Space sources from Github, first download and i
 
 The former is used to download and work with the HTML5 sources hosted on Github, while the latter is needed to download external dependencies and for development tasks.
 
-Next, clone the sources from the spaces-design Github repository into a convenient place on your local filesystem:
+Next, clone the sources from the spaces-design Github repository into a convenient place on your local filesystem. You can name your filesystem however you please, we will refer to ours as 'Source':
 ```
+
 $ cd ~/Source
 $ git clone https://github.com/adobe-photoshop/spaces-design.git
   Cloning into 'spaces-design'...
@@ -48,12 +49,13 @@ $ git clone https://github.com/adobe-photoshop/spaces-design.git
   Resolving deltas: 100% (13127/13127), done.
   Checking connectivity... done.
 ```
-The directory `~/Source/spaces-design` now contains a local git repository with the Design Space sources. As indicated above, this directory should either be renamed and moved to the outer Photoshop plugin directory at `Plug-Ins/Spaces/www`, or a symlink should be created from `Plug-Ins/Spaces/www` to your local repository as follows:
+The directory `~/Source/spaces-design` now contains a local git repository with the Design Space filesystem. Now, create a directory within the Photoshop directory and create a symlink from this directory to your local repository, as follows:
+
 ```
-$ mkdir -p /Applications/Adobe Photoshop CC 2015/Plug-Ins/Spaces
-$ ln -sf  ~/Sources/spaces-design /Applications/Adobe Photoshop CC 2015/Plug-Ins/Spaces/www
+$ mkdir -p /Applications/Adobe\ Photoshop\ CC\ 2015/Plug-Ins/Spaces
+$ ln -sf  ~/Sources/spaces-design /Applications/Adobe\ Photoshop\ CC\ 2015/Plug-Ins/Spaces/www
 ```
-Inside the `spaces-design` folder, you'll find a `src/` subdirectory that contains the HTML5 sources, and a `bower.json` file that describes required Design Space external runtime dependencies. To install these dependencies, we'll use a NodeJS application, [Bower](http://bower.io). Bower is installed using the NodeJS package manager, `npm`, which is installed along with NodeJS. To install and verify the Bower application, execute the following command:
+Inside the `spaces-design` folder, you'll find a `bower.json` file that describes Design Space external runtime dependencies and a `src/` subdirectory that contains the HTML5 sources. To install the dependencies, we'll use a NodeJS application, [Bower](http://bower.io). Bower is installed using the NodeJS package manager, `npm`, which is installed along with NodeJS. To install and verify the Bower application, execute the following command:
 ```
 $ npm install -g bower
   /usr/local/bin/bower -> /usr/local/lib/node_modules/bower/bin/bower
@@ -61,6 +63,8 @@ $ npm install -g bower
 $ bower --version
   1.4.1
 ```
+Depending on your setup and permissions, you may run into some trouble with `npm install -g bower`. This [link](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md) may be useful. 
+
 With the bower application installed, we can now install the Design Space third-party dependencies:
 ```
 $ bower install
@@ -93,15 +97,19 @@ $ git status
   HEAD detached at ps-16.0
   nothing to commit, working directory clean
 ```
+
+If you have have access to pre-release versions of Photoshop, then you can use the 'ps-27.0' tag in the git repository. 
+```
+$ git checkout sprint-27
+$ git status
+  HEAD detached at sprint-27
+  nothing to commit, working directory clean
+```
+
 Next, we need to update the external dependencies so they match this earlier version:
 ```
 $ bower update
-```
-Finally, the Github repo does not contain the fonts needed by the Design Space application. In the "master" branch of the HTML5 sources, the font files are automatically detected from within Photoshop, but in the `ps-16.0` version it's necessary to copy them over explicitly. Hence:
-```
-$ mkdir src/font
-$ cp <...app directory...>Contents/Required/Plug-Ins/Spaces/www/src/font/* src/font
-```
+
 The Design Space team is interested in helping developers stay up-to-date with the development of Design Space and the Spaces plug-in. Soon, we'll make it possible for interested developers to sign up for a Spaces pre-release program, in which we'll provide frequent access to in-development versions of Photoshop and the Spaces plugin under a non-disclosure agreement. This will make it possible for third-party developers to stay up-to-date with Design Space development or to develop their own HTML5 applications using the most recent features provided by the Spaces plug-in. We'll make an announcement soon about this pre-release program. If you're interested, please follow [@psdesign](https://twitter.com/psdesign) on Twitter!
 
 Once a compatible commit has been checked out in the local repository, the sources are ready to be loaded in Photoshop with the Spaces plugin. This can be done by first returning to standard Photoshop if Design Space is running (with `Window > Return to Standard Photoshop`), and then re-launching Design Space (with `Window > Design Space (Preview)`). If Design Space loads successfully, it will be using the local sources from your git repository.
