@@ -113,6 +113,9 @@ $ git status
   nothing to commit, working directory clean
 ```
 
+
+
+
 Next, we need to update the external dependencies so they match this earlier version:
 ```
 $ bower update
