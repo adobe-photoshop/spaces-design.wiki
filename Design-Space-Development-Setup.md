@@ -109,7 +109,7 @@ $ git status
 Next, we need to update the external dependencies so they match this earlier version:
 ```
 $ bower update
-
+```
 The Design Space team is interested in helping developers stay up-to-date with the development of Design Space and the Spaces plug-in. Soon, we'll make it possible for interested developers to sign up for a Spaces pre-release program, in which we'll provide frequent access to in-development versions of Photoshop and the Spaces plugin under a non-disclosure agreement. This will make it possible for third-party developers to stay up-to-date with Design Space development or to develop their own HTML5 applications using the most recent features provided by the Spaces plug-in. We'll make an announcement soon about this pre-release program. If you're interested, please follow [@psdesign](https://twitter.com/psdesign) on Twitter!
 
 Once a compatible commit has been checked out in the local repository, the sources are ready to be loaded in Photoshop with the Spaces plugin. This can be done by first returning to standard Photoshop if Design Space is running (with `Window > Return to Standard Photoshop`), and then re-launching Design Space (with `Window > Design Space (Preview)`). If Design Space loads successfully, it will be using the local sources from your git repository.
