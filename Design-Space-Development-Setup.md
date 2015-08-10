@@ -98,7 +98,7 @@ $ git status
   nothing to commit, working directory clean
 ```
 
-If you have have access to pre-release versions of Photoshop, then you can use the 'ps-27.0' tag in the git repository. 
+If you have have access to pre-release versions of Photoshop, then you can use the 'ps-27.0' tag in the git repository:
 ```
 $ git checkout sprint-27
 $ git status
