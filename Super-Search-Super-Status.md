@@ -23,7 +23,6 @@
 * Libraries search-- this will likely need touching up as the libraries panel functionality grows.
     * Placing character and layer styles only work when a single layer is selected (otherwise just closes without doing anything)
     * When placing a graphic, you need to confirm again by hitting enter, which is maybe confusing
-    * Character Styles need descriptive names
     * Colors not supported at all
     * Thumbnails should somehow be integrated in the list
     * Being able to apply multiple filters would be nice for this
