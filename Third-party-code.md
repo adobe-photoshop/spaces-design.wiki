@@ -22,6 +22,7 @@ The following external projects are used by this project, and are linked using b
 * [d3](https://github.com/mbostock/d3)
 * [immutable](https://github.com/facebook/immutable-js)
 * [Reset CSS](http://meyerweb.com/eric/tools/css/reset/)
+* [classnames](https://github.com/JedWatson/classnames)
 
 # Development
 
