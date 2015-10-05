@@ -8,3 +8,4 @@
 * [No document state tips / tricks](https://github.com/adobe-photoshop/spaces-design/issues/1714)
 * [Resizable panels](https://github.com/adobe-photoshop/spaces-design/issues/2039)
 * [Add modifier to swap between the two columns (only showing 1 column)](https://github.com/adobe-photoshop/spaces-design/issues/2300)
+* [Lightness slider in the color picker](https://github.com/adobe-photoshop/spaces-design/issues/2778#issuecomment-145583359)
