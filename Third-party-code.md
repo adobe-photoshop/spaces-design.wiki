@@ -23,6 +23,7 @@ The following external projects are used by this project, and are linked using b
 * [immutable](https://github.com/facebook/immutable-js)
 * [Reset CSS](http://meyerweb.com/eric/tools/css/reset/)
 * [classnames](https://github.com/JedWatson/classnames)
+* [less](https://github.com/less/less.js)
 
 # Development
 
