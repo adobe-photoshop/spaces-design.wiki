@@ -1,5 +1,5 @@
 | Category      | Subcategory   | Event |
-| :-------------: |:-------------:| :-----:|
+| :------------- |:-------------| :-----|
 | "edit"      | "layers"      |   "copy_layers" |
 | "edit"      | "layers"      |   "swap_layers" |
 | "edit"      | "color-input"      |   "colorFormat" |
