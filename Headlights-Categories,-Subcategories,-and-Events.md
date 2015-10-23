@@ -45,6 +45,7 @@
 | "tools" | status of vector mask mode    |  current tool, layer kind |
 | "tools" | "sampler" |   "paste-all-effects" |
 | "tools" | "sampler-hud" |   "sampler-invoked" |
+| "tools" | "sampler-hud" |   specific sample style |
 | "tools" | "sampler" |   "stroke" |
 | "UserInterface" | "introduction"      |    "early-dismiss" |
 | "UserInterface" | "introduction"      |    "dismiss-on-end" |
