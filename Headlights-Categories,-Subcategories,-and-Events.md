@@ -36,6 +36,23 @@
 | "export"      | "delete"      |   "single-asset"  |
 | "file"        | "new-from-template" | template preset |
 | "help"        | "external-link" | url |
+| "libraries"        | "library" | "create" |
+| "libraries"        | "library" | "delete" |
+| "libraries"        | "library" | "search-stock" | (when search stock button is clicked)
+| "libraries"        | "library" | "update-library-info" | (when you rename a library)
+| "libraries"        | "library" | "share-library" |
+| "libraries"        | "library" | "share-public-link" |
+| "libraries"        | "library" | "view-online" |
+| "libraries"        | "element" | "apply-characterstyle" |
+| "libraries"        | "element" | "apply-color" |
+| "libraries"        | "element" | "apply-color-theme" |
+| "libraries"        | "element" | "apply-layerstyle" |
+| "libraries"        | "element" | "open-graphic-for-edit" |
+| "libraries"        | "element" | "create-" + type of element | (can either be a graphic or other type)
+| "libraries"        | "element" | "delete-" + type of element | (can either be a graphic or other type)
+| "libraries"        | "element" | "update-" + type of element | (can either be a graphic or other type)
+| "libraries"        | "element" | "place-graphic" |
+| "libraries"        | "library" | "switch-library" |
 | "menu"        | menu option | event |
 | "search" | "failed-search" |   failed search term |
 | "search" | filters applied to search |   category of search result |
