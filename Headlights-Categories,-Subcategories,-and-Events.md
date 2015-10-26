@@ -27,7 +27,7 @@
 | "effect"      | "delete"      |  "stroke" |
 | "effect"      | "delete"      |  "unsupported" |
 | "effect"      | "create"      |  type of effect |
-| "export"      | "asset"      |   asset scale, suffix, setting |
+| "export"      | "asset"      |   asset scale, setting |
 | "export"      | "export-selected"      |   "export-dialog" |
 | "export"      | "export-all"      |   "in-panel" |
 | "export"      | "batch-export"      |   if prefix was enabled or not |
@@ -54,7 +54,6 @@
 | "libraries"        | "element" | "place-graphic" |
 | "libraries"        | "library" | "switch-library" |
 | "menu"        | menu option | event |
-| "search" | "failed-search" |   failed search term |
 | "search" | filters applied to search |   category of search result |
 | "style" | "create" |   "paste-all-styles" |
 | "tools" | "superselect" |    event name |
@@ -64,6 +63,7 @@
 | "tools" | "sampler-hud" |   "sampler-invoked" |
 | "tools" | "sampler-hud" |   specific sample style |
 | "tools" | "sampler" |   "stroke" |
+| "tools" | "search" |   "failed-search" |
 | "UserInterface" | "introduction"      |    "early-dismiss" |
 | "UserInterface" | "introduction"      |    "dismiss-on-end" |
 | "user-interface" | "panels"      |  status of single column mode |
