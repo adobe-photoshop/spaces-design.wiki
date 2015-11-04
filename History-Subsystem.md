@@ -4,6 +4,8 @@ For each document, the history store maintains a list of known past and future h
 
 History states can be created by one of three basic patterns:
 
-1. PS initiates a change (such as a canvas move) in which case we get two events: the specific change event, and a `historyState` event
+1. PS initiates a change (such as an on-canvas layer move) in which case we get two events: the specific change event, and a `historyState` event
 1. DS initiated "optimistic" change in which the action can, in parallel with calling photoshop, emit a single flux event which is handled by both the document store and the history store
 1. DS initiated "non optimistic" change in which the action calls photoshop, and then performs some "query" (eg, resetBounds) to update our model accordingly.  In this case, a generic `newHistoryState` action should be called early to increment the history store, and the PS query should amend that history state when it is processed.
+
+A note about historyState events: We currently receive historyState events for all three cases listed above.  In some cases for scenario 2 and 3, we have lazily relied on the historyState event to "finalize" the history state capture.  For PS reasons, we may soon move away from getting these events if they are a result of an explicit descriptor played through DS.  So, we are trying to phase out these code paths in DS.  This has the added benefit of providing a more positive/declarative workflow; easier to reason what's going on.
