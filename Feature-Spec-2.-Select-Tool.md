@@ -1,3 +1,5 @@
+[Back to Outline]<https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline>
+
 ### Canvas Interactions
 - Arrow keys should move/nudge selected objects 1 pixel (Shift key + arrow should move objects 10 pixels)
 - Mouse over objects should reveal a blue highlighted bounding box
@@ -20,4 +22,6 @@
 
 ### Panel Interactions
 - When objects are moved/scaled on canvas, the transform fields should reflect those changes (W/H/X/Y)
-- When an object is selected in the layers panel, it should also be selected on canvas (and show transform controls) 
+- When an object is selected in the layers panel, it should also be selected on canvas (and show transform controls)  
+
+[Back to Outline]<https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline>
