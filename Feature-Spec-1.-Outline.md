@@ -1,6 +1,6 @@
 ## Tools:
 Select  
-Rectangle  
+< Rectangle >  
 Ellipse  
 Pen  
 Type  
