@@ -1,4 +1,4 @@
-[Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-2.-Select-Tool) | [Next Spec]() | [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline)
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-2.-Select-Tool) | [Next Spec]()  
 
 ### Canvas Interactions
 - 
@@ -9,5 +9,4 @@
 ### Panel Interactions
 - ?
 
-[Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-2.-Select-Tool) | [Next Spec]() | 
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline)
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-2.-Select-Tool) | [Next Spec]()  
