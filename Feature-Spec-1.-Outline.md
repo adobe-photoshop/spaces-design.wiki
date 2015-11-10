@@ -1,6 +1,6 @@
 ## Tools:
-Select  
-< Rectangle >  
+[Select](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-2.-Select-Tool)  
+Rectangle  
 Ellipse  
 Pen  
 Type  
