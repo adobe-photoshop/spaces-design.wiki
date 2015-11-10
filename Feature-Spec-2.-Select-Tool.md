@@ -1,4 +1,4 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline)
+[Next Spec]() | [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline)  
 
 ### Canvas Interactions
 - Arrow keys should move/nudge selected objects 1 pixel (Shift key + arrow should move objects 10 pixels)
