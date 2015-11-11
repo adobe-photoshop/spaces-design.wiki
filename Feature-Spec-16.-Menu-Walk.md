@@ -36,7 +36,7 @@
 - Copy Layer Style (Alt + Cmd/Ctrl + C):  
 - Paste Layer Style (Alt + Cmd/Ctrl + V):  
 - Search (Cmd/Ctrl + F):  
-- Start Dictation...:  
+- (Mac) Start Dictation...:  
   
 ### Layer >  
 - Combine > Union:  
