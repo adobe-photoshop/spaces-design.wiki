@@ -8,9 +8,9 @@
 - Quit Photoshop (Cmd Q): quits the application (will prompt if any docs are unsaved).  
   
 ### File >  
-- New (Cmd/Ctrl + N):  
-- New... (Alt + Cmd/Ctrl + N):  
-- New From Template >: 
+- New (Cmd/Ctrl + N): creates a new document without a modal dialog. Default will be either the previously chosen document/template or if no previous choice has been made, it will default to iPhone 6 template.  
+- New... (Alt + Cmd/Ctrl + N): opens the standard Photoshop modal dialog.  
+- New From Template >: lists a set of document presets or templates
 - Open... (Cmd/Ctrl + O):
 - Open Recent >: 
 - Close (Cmd/Ctrl + W):
