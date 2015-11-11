@@ -11,12 +11,12 @@
 - New (Cmd/Ctrl + N): creates a new document without a modal dialog. Default will be either the previously chosen document/template or if no previous choice has been made, it will default to iPhone 6 template.  
 - New... (Alt + Cmd/Ctrl + N): opens the standard Photoshop modal dialog.  
 - New From Template >: lists a set of document presets or templates
-- Open... (Cmd/Ctrl + O):
-- Open Recent >: 
-- Close (Cmd/Ctrl + W):
-- Save (Cmd/Ctrl + S):  
-- Save As... (Shift + Cmd/Ctrl + S):
-- Revert (F12):  
+- Open... (Cmd/Ctrl + O): standard Photoshop open modal dialog (without new Hello integration)
+- Open Recent >: a populated list of most recently opened documents
+- Close (Cmd/Ctrl + W): will close the currently active document
+- Save (Cmd/Ctrl + S):  will save currently active document. If it has not already been saved, a modal dialog will prompt user for location to save and option to specify name.
+- Save As... (Shift + Cmd/Ctrl + S): presents a modal dialog prompting user for location to save and option to specify name.  
+- Revert (F12): will return document to a clean, last saved state.  If file has not been saved, this command will be greyed out.  
 - Export... (Cmd/Ctrl + E):  
 - Place Linked... (Cmd/Ctrl + P):  
 - Place Embedded... (Shift + Cmd/Ctrl + P):  
