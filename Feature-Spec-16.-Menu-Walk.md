@@ -21,7 +21,8 @@
 - Place Linked... (Cmd/Ctrl + P):  
 - Place Embedded... (Shift + Cmd/Ctrl + P):  
 - Package...:  
-- Print... (Alt + Shift + Cmd/Ctrl + P):    
+- Print... (Alt + Shift + Cmd/Ctrl + P):  
+- (Win) Quit Photoshop (Cmd Q): quits the application (will prompt if any docs are unsaved).    
 
 ### Edit >  
 - Undo (Cmd/Ctrl + Z):  
