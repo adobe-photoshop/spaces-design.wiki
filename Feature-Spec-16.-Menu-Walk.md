@@ -5,7 +5,7 @@
 - Hide Photoshop (Cmd H): hides Photoshop application and sets focus to previous application.  
 - Hide Others (Alt Cmd H): hides all other applications on screen.  
 - Show All: When Hide Others is in effect, this command is available otherwise it's greyed out. This command reveals all hidden applications.
-- Quit Photoshop (Cmd Q): what it says, quits the application (will prompt if any docs are unsaved).  
+- Quit Photoshop (Cmd Q): quits the application (will prompt if any docs are unsaved).  
   
 ### File >  
 - New (Cmd/Ctrl + N):  
@@ -24,6 +24,18 @@
 - Print... (Alt + Shift + Cmd/Ctrl + P):    
 
 ### Edit >  
+- Undo (Cmd/Ctrl + Z):  
+- Redo (Shift + Cmd/Ctrl + Z):
+- Cut (Cmd/Ctrl + X):  
+- Copy (Cmd/Ctrl + C):  
+- Paste (Cmd/Ctrl + V):  
+- Delete (Delete/Backspace):  
+- Select All (Cmd/Ctrl + A):  
+- Deselect  (Shift + Cmd/Ctrl + A):  
+- Copy Layer Style (Alt + Cmd/Ctrl + C):  
+- Paste Layer Style (Alt + Cmd/Ctrl + V):  
+- Search (Cmd/Ctrl + F):  
+- Start Dictation...:  
 
 ### Layer >  
 
