@@ -17,4 +17,4 @@
 [15. Toggle bar  
 
 ### Menu Commands:
-[16. Menu Walk]()
+[16. Menu Walk](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk)
