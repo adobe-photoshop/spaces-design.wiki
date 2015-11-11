@@ -36,15 +36,66 @@
 - Paste Layer Style (Alt + Cmd/Ctrl + V):  
 - Search (Cmd/Ctrl + F):  
 - Start Dictation...:  
-
+  
 ### Layer >  
-
+- Combine > Union:  
+- Combine > Subtract:  
+- Combine > Intersect:  
+- Combine > Difference:  
+- Transform > Rotate 180˚:  
+- Transform > Rotate Left:
+- Transform > Rotate Right:  
+- Duplicate Selection (Cmd/Ctrl + J):  
+- Create New Artboard (Cmd/Ctrl + B):  
+- New Artboard >:  
+  
 ### Arrange >  
-
+- Distribute Objects > Horizontally:  
+- Distribute Objects > Vertically:
+- Align Objects > Left:  
+- Align Objects > Center:  
+- Align Objects > Right:  
+- Align Objects > Top:  
+- Align Objects > Middle:  
+- Align Objects > Bottom:  
+- Flip Horiztonal (Cmd/Ctrl + /):  
+- Flip Vertical (Alt + Cmd/Ctrl + /):  
+- Swap Position (Alt + Shift + Cmd/Ctrl + /):  
+- Show (Cmd/Ctrl + ,):  
+- Hide (Alt + Cmd/Ctrl + ,):  
+- Lock (Cmd/Ctrl + L):  
+- Unlock (Alt + Cmd/Ctrl + L):  
+- Group (Cmd/Ctrl + G):  
+- Ungroup (Shift + Cmd/Ctrl + G):  
+- Bring to Front (Shift + Cmd/Ctrl + ]):  
+- Bring Forward (Cmd/Ctrl + ]):  
+- Send Backward (Cmd/Ctrl + [):  
+- Send to Back (Shift + Cmd/Ctrl + [):  
+  
 ### View >  
-
+- Zoom In (Cmd/Ctrl + +):  
+- Zoom Out (Cmd/Ctrl + -):  
+- Fit to Window (Cmd/Ctrl + 0):  
+- Actual Size (Cmd/Ctrl + 1):  
+- Zoom to Selection (Cmd/Ctrl + 2):  
+- Center Selection (Cmd/Ctrl + 3):  
+- Show Guides (Cmd/Ctrl + ;):
+- Show Smart Guides (Alt + Shift + Cmd/Ctrl + ;):  
+  
 ### Window >  
-
+- Return to Standard Photoshop (mac- Ctrl + Cmd + `)(win- Alt + Ctrl + `): 
+- Pin Toolbar:  
+- Single-Column Mode:  
+- Next Document (Cmd/Ctrl + `):  
+- Previous Document: 
+- <Open Document List>:  
+  
 ### Help >  
-
+- Search: 
+- Design Space Help:  
+- Design Space Forum:  
+- Design Space on Twitter:  
+- Keyboard Shortcuts:  
+- Design Space Introduction:  
+  
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec]()
