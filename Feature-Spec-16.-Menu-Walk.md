@@ -82,17 +82,20 @@
 - Center Selection (Cmd/Ctrl + 3):  
 - Show Guides (Cmd/Ctrl + ;):
 - Show Smart Guides (Alt + Shift + Cmd/Ctrl + ;):  
+- Clear Guides:  
   
 ### Window >  
 - Return to Standard Photoshop (mac- Ctrl + Cmd + \`)(win- Alt + Ctrl + \`): 
 - Pin Toolbar:  
 - Single-Column Mode:  
 - Next Document (Cmd/Ctrl + `):  
+- (Win) Minimize (Ctrl + M):  
 - Previous Document: 
 - _Open Document List_:  
   
 ### Help >  
-- Search: 
+- (Mac) Search:  
+- (Win) About Photoshop...: shows splash screen, clicking splash screen dismisses it.  
 - Design Space Help:  
 - Design Space Forum:  
 - Design Space on Twitter:  
