@@ -88,7 +88,7 @@
 - Single-Column Mode:  
 - Next Document (Cmd/Ctrl + `):  
 - Previous Document: 
-- <Open Document List>:  
+- _Open Document List_:  
   
 ### Help >  
 - Search: 
