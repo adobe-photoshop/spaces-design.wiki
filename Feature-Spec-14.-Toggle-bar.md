@@ -1,4 +1,4 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Libraries) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-Menu-Walk)  
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Libraries) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)  
 
 ### Canvas Interactions
 - 
