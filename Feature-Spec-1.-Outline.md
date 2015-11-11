@@ -14,6 +14,7 @@
 [12. Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Layers)  
 [13. Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Libraries)  
 [14. Toggle bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Toggle-bar)  
+[15. No Doc](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)
 
 ### Menu Commands:
-[15. Menu Walk](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-Menu-Walk)
+[16. Menu Walk](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk)
