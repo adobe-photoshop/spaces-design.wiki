@@ -1,27 +1,20 @@
 ### Tools:
-[Select](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-2.-Select-Tool)  
-[Rectangle](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-3.-Rectangle)   
-Ellipse  
-Pen  
-Type  
-Sampler  
+[2. Select](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-2.-Select-Tool)  
+[3. Rectangle](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-3.-Rectangle)   
+[4. Ellipse  
+[5. Pen  
+[6. Type  
+[7. Sampler  
 
 ### Panels:
-Document Header  
-Transform  
-Appearance  
-Effects  
-Export  
-Layers  
-Libraries  
-Toggle bar  
+[8. Document Header  
+[9. Transform  
+[10. Appearance  
+[11. Effects  
+[12. Export  
+[13. Layers  
+[14. Libraries  
+[15. Toggle bar  
 
 ### Menu Commands:
-Photoshop CC >  
-File >  
-Edit >  
-Layer >  
-Arrange >  
-View >  
-Window >  
-Help >  
+[16. Menu Walk]()
