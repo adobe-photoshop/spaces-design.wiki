@@ -83,7 +83,7 @@
 - Show Smart Guides (Alt + Shift + Cmd/Ctrl + ;):  
   
 ### Window >  
-- Return to Standard Photoshop (mac- Ctrl + Cmd + `)(win- Alt + Ctrl + `): 
+- Return to Standard Photoshop (mac- Ctrl + Cmd + \`)(win- Alt + Ctrl + \`): 
 - Pin Toolbar:  
 - Single-Column Mode:  
 - Next Document (Cmd/Ctrl + `):  
