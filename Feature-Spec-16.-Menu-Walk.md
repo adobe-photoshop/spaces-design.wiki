@@ -1,10 +1,10 @@
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec]()  
 
 ### Photoshop CC >  (mac only)
-- About Photoshop...: shows splash screen, clicking on splash screen should dismiss it.   
+- About Photoshop...: shows splash screen, clicking splash screen dismisses it.   
 - Hide Photoshop (Cmd H): hides Photoshop application and sets focus to previous application.  
 - Hide Others (Alt Cmd H): hides all other applications on screen.  
-- Show All: When Hide Others is in effect, this command is available otherwise it's greyed out. This command reveals all hidden applications.
+- Show All: When Hide Others is in effect, this command is available, otherwise it's greyed out. This command reveals all previously hidden applications.
 - Quit Photoshop (Cmd Q): quits the application (will prompt if any docs are unsaved).  
   
 ### File >  
