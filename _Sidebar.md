@@ -8,34 +8,38 @@
 
 # Feature Specs
 
-[01. Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline)
+## Tools
 
-[02. Select Tool](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-2.-Select-Tool)
+[Select](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-2.-Select-Tool)
 
-[03. Rectangle, Ellipse](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-3.-Rectangle,-Ellipse)
+[Rectangle, Ellipse](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-3.-Rectangle,-Ellipse)
 
-[04. Pen](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-4.-Pen)
+[Pen](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-4.-Pen)
 
-[05. Type](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-5.-Type)
+[Type](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-5.-Type)
 
-[06. Sampler](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler)
+[Sampler](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler)
 
-[07. Doc Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Doc-Header)
+## Panels
 
-[08. Transform](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Transform)
+[Doc Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Doc-Header)
 
-[09. Appearance](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Appearance)
+[Transform](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Transform)
 
-[10. Effects](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Effects)
+[Appearance](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Appearance)
 
-[11. Export](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-11.-Export)
+[Effects](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Effects)
 
-[12. Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Layers)
+[Export](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-11.-Export)
 
-[13. Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Libraries)
+[Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Layers)
 
-[14. Toggle Bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Toggle-bar)
+[Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Libraries)
 
-[15. No Doc State](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)
+## Interface
 
-[16. Menus](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk)
+[Toggle Bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Toggle-bar)
+
+[No Doc State](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)
+
+[Menus](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk)
