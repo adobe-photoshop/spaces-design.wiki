@@ -2,8 +2,8 @@
 
 ### Vector Mask
 - The Vector Mask mode in Design Space allows users to edit vector masks on Text, Group, Artboard, or Pixel layers. 
--To enter vector mask mode either click on the square icon in the document header, or press 'm' when you have an appropriate layer selected
--While in vector mask mode you can use the super select, rectangle, ellipse, or pen tool to modify your mask
+- To enter vector mask mode either click on the square icon in the document header, or press 'm' when you have an appropriate layer selected
+- While in vector mask mode you can use the super select, rectangle, ellipse, or pen tool to modify your mask
 
 ### Modifiers 
 - Shift + click + drag:
