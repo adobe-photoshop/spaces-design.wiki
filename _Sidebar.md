@@ -38,7 +38,7 @@
 
 ## Interface
 
-[Toggle Bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Toggle-bar)
+[Icon Bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Icon-bar)
 
 [No Doc State](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)
 
