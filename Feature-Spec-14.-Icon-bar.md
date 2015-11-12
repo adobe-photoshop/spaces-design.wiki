@@ -3,6 +3,7 @@
 # Overview
 * The icon bar is the tall-and-thin panel at the right edge of the screen. It holds icons.
 * The icon bar is only be visible when the UI is NOT in single-column mode (`Window > Single-Column Mode`).
+* The icon bar will only display/contain the bottom icon to return to standard Photoshop in [No Doc State](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc).
 * The icons should be blue iff their corresponding panel is expanded.
 * The tooltips of the top two icons should indicate that the column will be expanded or collapsed according to its current state.
 
