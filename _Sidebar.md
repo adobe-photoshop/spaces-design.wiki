@@ -43,3 +43,5 @@
 [No Doc State](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)
 
 [Menus](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk)
+
+[Vector Mask](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-17.-Vector-Mask)
