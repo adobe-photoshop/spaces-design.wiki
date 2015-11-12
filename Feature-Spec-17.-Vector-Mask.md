@@ -1,4 +1,4 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Appearance) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-11.-Export)  
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk) 
 
 ### Vector Mask
 - 
