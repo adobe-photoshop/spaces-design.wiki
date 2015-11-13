@@ -80,7 +80,7 @@ return Promise.join(historyPromise, playPromise)
 ## History store events
 The history store listens to ALL events with `events.document.history` and `events.export.history`.  *By default*, it will amend the current history state with the current Document. By supplying a `history` property on the payload, you can cause the history store to create a new history state while handling the event (by supplying a subprop `history.newState` with truthy value).  Additionally, the property `history.amendRogue` will cause the history store to inspect the current history state, and amend it IFF it was created roguely.
 
-### Subtitles 
+### Subtleties 
 A note about historyState events: We currently receive historyState events in most cases.  In some cases for scenario 2 and 3, we have lazily relied on the historyState event to increment the history store.  For PS reasons, we may soon move away from getting these events if they are a result of an explicit descriptor played through DS.  So, we are trying to phase out these code paths in DS.  This has the added benefit of providing a more positive/declarative workflow; easier to reason what's going on.
 
 A note about `historyStateInfo` play option: See `SpacesExtension.js` for more details.  This play option is used to explicitly combine several play commands into one single history state. Example:
