@@ -6,7 +6,7 @@ For each document, the history store maintains a list of known past and future h
 
 ## History states can be created by one of three basic patterns:
 
-### 1: PS initiates a change (Rogue)
+### 1: PS initiated change (Rogue)
 Example: An on-canvas layer move.  In these cases get two events: the specific change event, and a `historyState` event.  When handling the specific event (e.g. "move" event), unless it is guaranteed that the historyState event will be handled first, then you must use the "amendRogue" flag in the payload or use the helper action `newHistoryStateRogueSafe` to create the state.  This will allow the history state to be amended if it was the result of a rogue event, or created otherwise.
 
 ### 2: DS initiated "optimistic" change
@@ -27,3 +27,6 @@ options = {
                 }
             };
 ```
+
+### Visibility Overlay
+Not all properties of the DS document model should be loaded during history navigation (undo/redo).  Layer selection and visibility are both fetched from Photoshop during history navigation, because it is non-trivial to know how Photoshop will apply them.  Guide and Smart Guide visibility are propagated from the current state and clobber the cached state values.
