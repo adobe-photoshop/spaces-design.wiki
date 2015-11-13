@@ -18,11 +18,11 @@
 - Save (Cmd/Ctrl + S):  will save currently active document. If it has not already been saved, a modal dialog will prompt user for location to save and option to specify name.
 - Save As... (Shift + Cmd/Ctrl + S): presents a modal dialog prompting user for location to save and option to specify name.  
 - Revert (F12): will return document to a clean, last saved state.  If file has not been saved, this command will be greyed out.  
-- Export... (Cmd/Ctrl + E):  
-- Place Linked... (Cmd/Ctrl + P):  
-- Place Embedded... (Shift + Cmd/Ctrl + P):  
-- Package...:  
-- Print... (Alt + Shift + Cmd/Ctrl + P):  
+- Export... (Cmd/Ctrl + E): opens the export dialog (greyed out in no doc state), functions same as clicking on the [Export icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Doc-Header#export-icon) in the [Doc Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Doc-Header).   
+- Place Linked... (Cmd/Ctrl + P): opens file place dialog allowing users to select a file to place into the current document as a linked smart object (greyed out in no doc state).  
+- Place Embedded... (Shift + Cmd/Ctrl + P): opens file place dialog allowing users to select a file to place into the current document as an embedded smart object (greyed out in no doc state).   
+- Package...:  opens file system dialog allowing users to navigate and choose the location in which they want to save out a copy of the currently active document as well as linked smart objects (saved out into a sub-folder).  Original document must be a saved document and contain at least one linked smart object for this command to be enabled.
+- Print... (Alt + Shift + Cmd/Ctrl + P): opens standard Photoshop Print dialog.  
 - (Win) Quit Photoshop (Cmd Q): quits the application (will prompt if any docs are unsaved).    
 
 ### Edit >  
