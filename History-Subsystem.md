@@ -31,7 +31,7 @@ return this.dispatchAsync(events.document.history.GUIDE_SET, payload)
 ### 2: DS initiated "optimistic" change
 Here the action can, independent of calling photoshop, emit a single flux event which is handled by both the document store and the history store.
 
-An example is delting an export asset:
+An example is deleting an export asset:
 ```
 var payload = {
     documentID: documentID,
@@ -43,23 +43,54 @@ var payload = {
     }
 };
 
-return this.dispatchAsync(events.export.history.DELETE_ASSET, payload)
+return this.dispatchAsync(events.export.history.DELETE_ASSET, payload);
 ```
 
 ### 3: DS initiated "non optimistic" change
-The action makes a change in photoshop but then has to parse the play results, or perform some separate "queries" (eg, resetBounds), before updating our model accordingly.  A history state should be created as early as possible, such as with the convenience action `newHistoryState`, and then the subsequent events should amend the history state.  Note that `resetBounds`, `resetLayers` and `resetIndex` all amend history in this way.
+The action makes a change in photoshop but then has to parse the play results, or perform some separate "queries" (eg, resetBounds), before updating our model accordingly.  A history state should be created as early as possible (such as with the convenience action `newHistoryState()`), and then the subsequent events should amend the history state.  Note that `resetBounds`, `resetLayers` and `resetIndex` all amend history in this way.
+
+Rotating a set of layers is an example because this will cause the bounds to change:
+```
+var documentRef = documentLib.referenceBy.id(document.id),
+    layerRef = layers.map(function (layer) {
+            return layerLib.referenceBy.id(layer.id);
+        })
+        .unshift(documentRef)
+        .toArray(),
+    rotateObj = layerLib.rotate(layerRef, angle),
+    options = {
+        historyStateInfo: {
+            name: strings.ACTIONS.ROTATE_LAYERS,
+            target: documentLib.referenceBy.id(document.id)
+        }
+    },
+    historyPromise = this.transfer(historyActions.newHistoryState, document.id,
+        strings.ACTIONS.ROTATE_LAYERS),
+    playPromise = locking.playWithLockOverride(document, layers, rotateObj, options);
+
+return Promise.join(historyPromise, playPromise)
+    .bind(this)
+    .then(function () {
+        var descendants = layers.flatMap(document.layers.descendants, document.layers);
+
+        return this.transfer(layerActions.resetBounds, document, descendants);
+    });
+```
+
+## History store events
+The history store listens to ALL events with `events.document.history` and `events.export.history`.  *By default*, it will amend the current history state with the current Document. By supplying a `history` property on the payload, you can cause the history store to create a new history state while handling the event (by supplying a subprop `history.newState` with truthy value).  Additionally, the property `history.amendRogue` will cause the history store to inspect the current history state, and amend it IFF it was created roguely.
 
 ### Subtitles 
 A note about historyState events: We currently receive historyState events in most cases.  In some cases for scenario 2 and 3, we have lazily relied on the historyState event to increment the history store.  For PS reasons, we may soon move away from getting these events if they are a result of an explicit descriptor played through DS.  So, we are trying to phase out these code paths in DS.  This has the added benefit of providing a more positive/declarative workflow; easier to reason what's going on.
 
 A note about `historyStateInfo` play option: See `SpacesExtension.js` for more details.  This play option is used to explicitly combine several play commands into one single history state. Example:
 ```
-options = {
-                historyStateInfo: {
-                    name: strings.ACTIONS.APPLY_TEXT_STYLE,
-                    target: documentLib.referenceBy.id(currentDocument.id)
-                }
-            };
+playOptions = {
+    historyStateInfo: {
+        name: strings.ACTIONS.APPLY_TEXT_STYLE,
+        target: documentLib.referenceBy.id(currentDocument.id)
+    }
+};
 ```
 
 ### Visibility Overlay
