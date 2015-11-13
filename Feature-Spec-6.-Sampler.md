@@ -4,7 +4,7 @@
 - 
 
 ### Modifiers 
-- Shift + click + drag:
+- Shift + click: samples effects only
 
 ### Panel Interactions
 - ?
