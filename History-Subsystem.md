@@ -9,8 +9,42 @@ For each document, the history store maintains a list of known past and future h
 ### 1: PS initiated change (Rogue)
 Example: An on-canvas layer move.  In these cases get two events: the specific change event, and a `historyState` event.  When handling the specific event (e.g. "move" event), unless it is guaranteed that the historyState event will be handled first, then you must use the "amendRogue" flag in the payload or use the helper action `newHistoryStateRogueSafe` to create the state.  This will allow the history state to be amended if it was the result of a rogue event, or created otherwise.
 
+Using "move guide" as an example because it is initiated by PS, and DS finds out about it via an event which it handles:
+```
+var payload = {
+    documentID: document.id,
+    guide: guide,
+    index: index,
+    history: {
+        newState: true,
+        amendRogue: true
+    }
+};
+
+return this.dispatchAsync(events.document.history.GUIDE_SET, payload)
+    .bind(this)
+    .then(function () {
+        return this.transfer(resetGuidePolicies);
+    });
+```
+
 ### 2: DS initiated "optimistic" change
 Here the action can, independent of calling photoshop, emit a single flux event which is handled by both the document store and the history store.
+
+An example is delting an export asset:
+```
+var payload = {
+    documentID: documentID,
+    layerIDs: layerIDs,
+    assetIndex: assetIndex,
+    history: {
+        newState: true,
+        name: strings.ACTIONS.MODIFY_EXPORT_ASSETS
+    }
+};
+
+return this.dispatchAsync(events.export.history.DELETE_ASSET, payload)
+```
 
 ### 3: DS initiated "non optimistic" change
 The action makes a change in photoshop but then has to parse the play results, or perform some separate "queries" (eg, resetBounds), before updating our model accordingly.  A history state should be created as early as possible, such as with the convenience action `newHistoryState`, and then the subsequent events should amend the history state.  Note that `resetBounds`, `resetLayers` and `resetIndex` all amend history in this way.
