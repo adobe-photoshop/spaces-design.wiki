@@ -26,18 +26,18 @@
 - (Win) Quit Photoshop (Cmd Q): quits the application (will prompt if any docs are unsaved).    
 
 ### Edit >  
-- Undo (Cmd/Ctrl + Z):  
-- Redo (Shift + Cmd/Ctrl + Z):
-- Cut (Cmd/Ctrl + X):  
-- Copy (Cmd/Ctrl + C):  
-- Paste (Cmd/Ctrl + V):  
-- Delete (Delete/Backspace):  
-- Select All (Cmd/Ctrl + A):  
-- Deselect  (Shift + Cmd/Ctrl + A):  
+- Undo (Cmd/Ctrl + Z): this is technically the "step backwards" in history standard Photoshop command.  Repeated Undo commands will continue to step back in history and undo your previous edits.  
+- Redo (Shift + Cmd/Ctrl + Z):this is technically the "step forwards" in history standard Photoshop command.  Repeated Undo commands will continue to step back in history and undo your previous edits.  
+- Cut (Cmd/Ctrl + X):  (issue #1524) Doesn't do what it should.  Doesn't cut anything.
+- Copy (Cmd/Ctrl + C): will copy whatever is selected onto the clipboard and make it available for the Paste command (text in input fields, layers, groups, artboards, on-canvas text in edit mode, etc).  
+- Paste (Cmd/Ctrl + V): will paste whatever is on the clipboard into existing or new documents (test other apps or copying in Design Space and pasting in standard Photoshop)  
+- Delete (Delete/Backspace): will delete any selected layer(s)/group(s)/artboard(s) UNLESS it is the last layer in the document.  
+- Select All (Cmd/Ctrl + A): selects everything on the currently active document (all layers in layers panel should be highlighted indicating selection).  
+- Deselect  (Shift + Cmd/Ctrl + A): deselects everything, no layer should be selected in layers panel or on-canvas.  
 - Copy Layer Style (Alt + Cmd/Ctrl + C):  
 - Paste Layer Style (Alt + Cmd/Ctrl + V):  
-- Search (Cmd/Ctrl + F):  
-- (Mac) Start Dictation...:  
+- Search (Cmd/Ctrl + F): opens the search dialog.  
+- (Mac) Start Dictation...: has nothing to do with Design Space (Mac OS thingy, just ignore).  
   
 ### Layer >  
 - Combine > Union:  
