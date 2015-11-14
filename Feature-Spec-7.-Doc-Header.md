@@ -8,7 +8,7 @@
 - **Unsupported Documents** Those that are unsupported or contain unsupported layers (3D, video, non-RGB color modes such as CMYK, etc) will display a red exclamation to the left of the document name.  
   
 ### Search icon:  
--  Clicking this icon will bring up the search dialog (same behavior as [Search menu command](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-Menu-Walk#edit-))
+-  Clicking this icon will bring up the search dialog (same behavior as [Search menu command](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk#edit-))
   
 ### Mask Mode icon:  
 -  Clicking this icon will enable Mask Mode.  Icon will be blue when enabled.
