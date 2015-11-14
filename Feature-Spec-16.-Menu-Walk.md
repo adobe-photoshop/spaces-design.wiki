@@ -92,15 +92,15 @@
 - Next Document (Cmd/Ctrl + `):  
 - (Win) Minimize (Ctrl + M):  
 - Previous Document: 
-- _Open Document List_:  
+- _Open Document List_: this is a list that will dynamically populate based on files you have open.  The file names of the open files will appear in this list. Clicking on one of them will set that document to be the active frontmost document.  
   
 ### Help >  
-- (Mac) Search:  
+- (Mac) Search:  OS specific search tool that shows menu commands containing key words you search.  
 - (Win) About Photoshop...: shows splash screen, clicking splash screen dismisses it.  
-- Design Space Help:  
-- Design Space Forum:  
-- Design Space on Twitter:  
-- Keyboard Shortcuts:  
-- Design Space Introduction:  
+- Design Space Help: external link to [Design Space Help pages](https://helpx.adobe.com/photoshop/using/designspace.html)  
+- Design Space Forum: external link to the [Adobe Design Space User Forums](https://forums.adobe.com/community/photoshopdesignspace)  
+- Design Space on Twitter: external link to Design Space's twitter feed - [psdesign](https://twitter.com/psdesign)  
+- Keyboard Shortcuts: opens a dialog showing the most important sub-set of keyboard shortcuts specific to Design Space (other shortcuts and modifiers are also listed throughout these [Feature Specs](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline)).  
+- Design Space Introduction: brings up the introduction dialog consisting of 8 screens for new users to navigate through.  This dialog only comes up the very first time you enter Design Space (or whenever you delete your preferences) but you can access it anytime via this command.  
   
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)
