@@ -36,7 +36,7 @@
 - Deselect  (Shift + Cmd/Ctrl + A): deselects everything, no layer should be selected in layers panel or on-canvas.  
 - Copy Layer Style (Alt + Cmd/Ctrl + C):  
 - Paste Layer Style (Alt + Cmd/Ctrl + V):  
-- Search (Cmd/Ctrl + F): opens the search dialog.  
+- Search (Cmd/Ctrl + F): opens the search dialog, same functionality as the [Search icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Doc-Header#search-icon) in the [Doc Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Doc-Header).    
 - (Mac) Start Dictation...: has nothing to do with Design Space (Mac OS thingy, just ignore).  
   
 ### Layer >  
