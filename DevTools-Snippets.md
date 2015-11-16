@@ -7,7 +7,7 @@ This snippet will print out the command name and action descriptors of events be
 
 ```javascript
 (function () {
-    var descriptor = require("adapter/ps/descriptor");
+    var descriptor = require("adapter").ps.descriptor,
         logModule = require("js/util/log");
  
     window.__PG_DEBUG__ = true;
@@ -27,7 +27,7 @@ This snippet will write out all get and play commands being sent to Photoshop, a
 
 ```javascript
 (function () {
-    var Descriptor = require("adapter/ps/descriptor");
+    var Descriptor = require("adapter").ps.descriptor,
         log = require("js/util/log");
 
     log.enableAll();
