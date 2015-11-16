@@ -82,7 +82,7 @@ The following snippet will turn on classic Photoshop overlay, without switching 
 window._spacesToggled = (window._spacesToggled === undefined) ? true : window._spacesToggled;
 
 (function () {
-    var ui = require("adapter/ps/ui");
+    var ui = require("adapter").ps.ui;
     var flux = require("js/main").getController().flux;
 
     if (window._spacesToggled) {
