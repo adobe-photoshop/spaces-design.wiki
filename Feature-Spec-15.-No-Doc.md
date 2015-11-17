@@ -1,4 +1,4 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Toggle-bar) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk)  
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Icon-bar) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk)  
 
 ### No Open Document State
 - When there are no open documents, the Properties and Layers/Libraries columns are not shown and instead replaced by a **Recent Files** and **Templates** column.
@@ -22,4 +22,4 @@
 - Web (1400 x 900)  
 - Web (1920 x 1080)  
 
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Toggle-bar) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk)  
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Icon-bar) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk)  
