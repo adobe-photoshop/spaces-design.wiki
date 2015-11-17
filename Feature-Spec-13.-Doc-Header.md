@@ -23,6 +23,7 @@
   
 
 ### Modifiers:  
-- CMD + w should close the current document and remove that document tab from the header. 
+- Cmd/Ctrl + w closes the current document and remove that document tab from the header.  
+- Cmd/Ctrl + ` sets focus to the next document and brings it into view.
 
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Libraries) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Icon-bar)  
