@@ -1,5 +1,4 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc) |
-[Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-17.-Vector-Mask)
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc) 
 
 ### Photoshop CC >  (mac only)
 - About Photoshop...: shows splash screen, clicking splash screen dismisses it.   
