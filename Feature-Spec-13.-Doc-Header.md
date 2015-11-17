@@ -1,4 +1,4 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Transform)  
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Libraries) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Icon-bar)  
   
 ### Doc Titles:  
 - **Document titles** are displayed in the header.  They scale down in size and truncate in cases where many documents are open or file names are excessively long.
@@ -22,4 +22,4 @@
 ### Modifiers:  
 - CMD + w should close the current document and remove that document tab from the header. 
 
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Transform)  
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Libraries) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Icon-bar)  
