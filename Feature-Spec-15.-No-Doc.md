@@ -4,7 +4,7 @@
 - When there are no open documents, the Properties and Layers/Libraries columns are not shown and instead replaced by a **Recent Files** and **Templates** column.
 
 ### Recent Files 
-- This panel will show up to the last 10 documents that have been opened.  I
+- This panel will show up to the last 10 documents that have been opened.  
 
 ### Templates
 - This is a list of artboard templates.  This list is echo'd in two other places: [File](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk#file-) > New From Template and [Layer](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk#layer-) > New Artboard.  When clicked, a new document will be opened/created for the associated template.  
