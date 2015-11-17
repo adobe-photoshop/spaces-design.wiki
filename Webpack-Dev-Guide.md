@@ -6,7 +6,7 @@ Webpack builds these different files into separable modules by building a static
 
 > Get to the point, how do I start developing in this new world?
 
-## Setting up development
+# Setting up development
 
 * Type `npm install` and `bower install` to get all dependencies.
 * Copy contents of www-shared folder from Photoshop/Contents/Required/Plug-Ins/Spaces/www-shared to src/vendor. Ultimately, you should have `src/vendor/libs` and `src/vendor/font`
@@ -39,3 +39,10 @@ Webpack automatically calls `JSON.parse` on any required JSON file, loading it i
 ### Cleanup of nls folder
 
 Due to Webpack parsing JSON files automatically, there are no more js files that just parse json files in the nls folders.
+
+# Work left To Do
+
+ * ES2015 support, currently, one of our linters fails with ES2015 code, so it needs to be updated
+ * Completely ditch bower for npm, no more `bower_components`
+ * Update React to latest, so it is bundled correctly
+ * See if we gain anything from bundling up all the files in `src/img` into the bundle.
