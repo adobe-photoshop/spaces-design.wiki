@@ -1,4 +1,4 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Libraries) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)  
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Doc-header) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)  
 
 # Overview
 * The icon bar is the tall-and-thin panel at the right edge of the screen.
@@ -20,4 +20,4 @@
 * The bottom icon should return to standard Photoshop even in a modal tool state (e.g., while editing text)
 * In the past there have been bugs with using cmd-tab to switch away from or back to Design Space causing the command key to be "stuck" on or off, so this would be a good thing to test.
 
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Libraries) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)  
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Doc-header) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)  
