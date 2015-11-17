@@ -1,4 +1,4 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-5.-Type) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Doc-Header)  
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-5.-Type) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Transform)  
 
 ### Canvas Interactions
 - 
@@ -9,4 +9,4 @@
 ### Panel Interactions
 - ?
 
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-5.-Type) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Doc-Header)  
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-5.-Type) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Transfer)  
