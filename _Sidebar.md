@@ -44,4 +44,4 @@
 
 [Menus](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk)
 
-[Vector Mask](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-17.-Vector-Mask)
+[Vector Mask](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Doc-Header#mask-mode-icon)
