@@ -22,21 +22,21 @@
 
 ## Panels
 
-[Doc Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Doc-Header)
+[Transform](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Transform)
 
-[Transform](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Transform)
+[Appearance](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Appearance)
 
-[Appearance](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Appearance)
+[Effects](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Effects)
 
-[Effects](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Effects)
+[Export](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Export)
 
-[Export](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-11.-Export)
+[Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-11.-Layers)
 
-[Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Layers)
-
-[Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Libraries)
+[Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Libraries)
 
 ## Interface
+
+[Doc Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Doc-Header)
 
 [Icon Bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Icon-bar)
 
