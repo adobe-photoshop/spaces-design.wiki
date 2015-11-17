@@ -4,7 +4,7 @@
 
 [Development Setup](https://github.com/adobe-photoshop/spaces-design/wiki/Design-Space-Development-Setup)
 
-[Webpack Guide](https://github.com/adobe-photoshop-spaces-design/wiki/Webpack-Dev-Guide)
+[Webpack Guide](https://github.com/adobe-photoshop/spaces-design/wiki/Webpack-Dev-Guide)
 
 [Dev Tools Snippets](https://github.com/adobe-photoshop/spaces-design/wiki/DevTools-Snippets)
 
