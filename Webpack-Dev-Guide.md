@@ -1,0 +1,41 @@
+Welcome to the new world! [Webpack](webpack.github.io/) is a module bundler that is really modular and powerful. But first, you may ask, what's a module and what's a bundler?
+
+In a typical web app, with multiple pages/sections to show the user, it doesn't always make sense to load the entire app in one js file and evaluate it on the browser. If the user is only going to look at their pictures, there is no need to show them analytics pages, or settings pages, so there is no need to download the code for those pages. Each of those pages can be considered modules. Basically anything you `require(...)` in the code is considered a module.
+
+Webpack builds these different files into separable modules by building a static dependency tree at compilation time, and finding separable/common trees (chunks). And then it bundles each chunk into it's own js file that's ready to be served in a web page, or in our case, Photoshop.
+
+> Get to the point, how do I start developing in this new world?
+
+## Setting up development
+
+* Type `npm install` and `bower install` to get all dependencies.
+* Copy contents of www-shared folder from Photoshop/Contents/Required/Plug-Ins/Spaces/www-shared to src/vendor. Ultimately, you should have `src/vendor/libs` and `src/vendor/font`
+* Type `grunt compile` to compile bundle for each locale into the `build` folder
+    * If you append `--dev` at the end, it will only build English bundle, with sourceMaps
+    * If you append `--watch` at the end, grunt task will stay alive, incrementally rebuilding the bundle whenever a file changes.
+
+> During development, you will want `grunt compile --dev --watch` running in a terminal in the background.
+
+# Changes made for this work
+
+We have had multiple independent changes come in already to make this PR contained. And both `Gruntfile.js` and `webpack.config.js` contain a lot of comments with left to do tasks and description of different configurations used.
+
+### No more require.js
+
+We've gotten rid of require.js completely. Webpack parses `require` calls made in the code during compile time to replace them with it's own method. 
+
+### Prefixes on require statements removed
+
+We have had prefixes such as `text!` `i18n!` `jsx!` that were used by requirejs to figure out how to parse those files. Webpack also uses such prefixes, but another way to achieve this is by setting loaders in `webpack.config.js` file. This provides a central location for rules of parsing non js files.
+
+### No i18n plugin
+
+We take care of localization as a pre-compile step by concatenating all files in a locale folder and then merging them with the English dictionary as a fallback step. Then we compile the dictionary file into the bundle.
+
+### Clean up of JSON parsing
+
+Webpack automatically calls `JSON.parse` on any required JSON file, loading it into the object.
+
+### Cleanup of nls folder
+
+Due to Webpack parsing JSON files automatically, there are no more js files that just parse json files in the nls folders.
