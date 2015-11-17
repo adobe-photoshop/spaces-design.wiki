@@ -11,8 +11,11 @@
 -  Clicking this icon will bring up the search dialog (same behavior as [Search menu command](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk#edit-))
   
 ### Mask Mode icon:  
--  Clicking this icon will enable Mask Mode.  Icon will be blue when enabled.
-- _Things allowed/prevented in Mask Mode:_ Supported tools, creating/editing/deleting masks
+- The Vector Mask mode in Design Space allows users to create/edit/delete vector masks on Text, Group, Artboard, Smart Objects or Pixel layers. 
+- Clicking this icon will enable Mask Mode.  
+- Shortcut: 'm' with enter/exit Mask Mode.
+- Icon will be blue when enabled/in Mask Mode.
+- While in vector mask mode you can use the super select, rectangle, ellipse, or pen tool to modify your mask
 - _Ways to exit Mask Mode:_ Esc key, 
   
 ### Export icon:  
