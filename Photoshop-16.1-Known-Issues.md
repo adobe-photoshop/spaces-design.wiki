@@ -11,4 +11,4 @@
 * Swap enabled for single selected CC Library asset [#3146](https://github.com/adobe-photoshop/spaces-design/issues/3146)
 * Entering negative transform value for LLSO results in badness [#3153](https://github.com/adobe-photoshop/spaces-design/issues/3153)
 * Color of shape resets to default [#3169](https://github.com/adobe-photoshop/spaces-design/issues/3169)
-* Opening Illustrator file (Import PDF) results in error and no doc ID #3253](https://github.com/adobe-photoshop/spaces-design/issues/3253)
+* Opening Illustrator file (Import PDF) results in error and no doc ID [#3253](https://github.com/adobe-photoshop/spaces-design/issues/3253)
