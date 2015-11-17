@@ -16,6 +16,21 @@ Webpack builds these different files into separable modules by building a static
 
 > During development, you will want `grunt compile --dev --watch` running in a terminal in the background.
 
+# Build Process
+
+Or, what happens when you type grunt compile? These are the tasks Grunt runs:
+
+> `["test", "clean:build", "i18n", "copy", "less", "webpack", "uglify", "clean:i18n"]`
+
+* `Test`- Lints all the files
+* `clean:build` - Deletes the `build` folder
+* `i18n` - Concatenates all locale dictionaries, and merges them with English one for fallbacks
+* `copy` - Copies `index.html` and all images to `build` folder
+* `less` - Compiles the less files into a css file, with a sourcemap if in `--dev` mode
+* `webpack` - Compiles/bundles the JS code
+* `uglify` - If not in `--dev` mode, uglifies all the bundles. Currently, this takes about a minute for four files, reducing them from 6 MB to 2 MB
+* `clean:i18n` - Cleans the built dictionaries
+
 # Changes made for this work
 
 We have had multiple independent changes come in already to make this PR contained. And both `Gruntfile.js` and `webpack.config.js` contain a lot of comments with left to do tasks and description of different configurations used.
