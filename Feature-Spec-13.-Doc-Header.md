@@ -16,7 +16,7 @@
 - Shortcut: 'm' with enter/exit Mask Mode.
 - Icon will be blue when enabled/in Mask Mode.
 - While in vector mask mode you can use the super select, rectangle, ellipse, or pen tool to modify your mask
-- _Ways to exit Mask Mode:_ Esc key, Delete Key
+- _Ways to exit Mask Mode:_ Esc key, Delete key
   
 ### Export icon:  
 -  Clicking this icon opens the Export dialog.
