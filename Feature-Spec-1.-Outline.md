@@ -5,16 +5,17 @@
 [5. Type](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-5.-Type)  
 [6. Sampler](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler)  
 
-### Panels:
-[7. Document Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Doc-Header)  
-[8. Transform](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Transform)  
-[9. Appearance](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Appearance)  
-[10. Effects](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Effects)  
-[11. Export](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-11.-Export)  
-[12. Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Layers)  
-[13. Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Libraries)  
-[14. Toggle bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Toggle-bar)  
-[15. No Doc](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)
+### Panels: 
+[7. Transform](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Transform)  
+[8. Appearance](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Appearance)  
+[9. Effects](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Effects)  
+[10. Export](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Export)  
+[11. Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-11.-Layers)  
+[12. Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Libraries)  
 
-### Menu Commands:
+
+### Interface:
+[13. Document Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Doc-Header)  
+[14. Icon bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Icon-bar)  
+[15. No Doc](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)
 [16. Menu Walk](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk)
