@@ -1,2 +1,14 @@
-* Creating a shape via Pen tool with no layer focus auto-nests to Artboard #1680
-* 
+* Creating a shape via Pen tool with no layer focus auto-nests to Artboard [#1680](https://github.com/adobe-photoshop/spaces-design/issues/1680)
+* Can't pan canvas by scrolling with trackpad [#1941](https://github.com/adobe-photoshop/spaces-design/issues/1941)
+* X and Y coordinates are incorrect after moving artboard on the canvas [#2754](https://github.com/adobe-photoshop/spaces-design/issues/2754)
+* Moving a layer off artboard and back on messes up X Y coordinates for the layer [#2756](https://github.com/adobe-photoshop/spaces-design/issues/2756)
+* Undo does not update layer icon after applying a mask [#3023](https://github.com/adobe-photoshop/spaces-design/issues/3023)
+* Deleting first mask in multiple mask situation results in inverted/subtracted mask [#3044](https://github.com/adobe-photoshop/spaces-design/issues/3044)
+* Re-Sampling after undo of LLSO results in failure [#3108](https://github.com/adobe-photoshop/spaces-design/issues/3108)
+* Layer highlighting is not working correctly [#3110](https://github.com/adobe-photoshop/spaces-design/issues/3110)
+* Numbers are not correctly localized on Design Space (Preview). [#3136](https://github.com/adobe-photoshop/spaces-design/issues/3136)
+* Exporting assets from a modal tool state fails [#3137](https://github.com/adobe-photoshop/spaces-design/issues/3137)
+* Swap enabled for single selected CC Library asset [#3146](https://github.com/adobe-photoshop/spaces-design/issues/3146)
+* Entering negative transform value for LLSO results in badness [#3153](https://github.com/adobe-photoshop/spaces-design/issues/3153)
+* Color of shape resets to default [#3169](https://github.com/adobe-photoshop/spaces-design/issues/3169)
+* Opening Illustrator file (Import PDF) results in error and no doc ID #3253](https://github.com/adobe-photoshop/spaces-design/issues/3253)
