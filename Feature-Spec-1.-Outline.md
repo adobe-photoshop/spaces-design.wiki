@@ -17,5 +17,5 @@
 ### Interface:
 [13. Document Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Doc-Header)  
 [14. Icon bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Icon-bar)  
-[15. No Doc](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)
+[15. No Doc](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)  
 [16. Menu Walk](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk)
