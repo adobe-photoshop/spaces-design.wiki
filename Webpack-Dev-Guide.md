@@ -9,7 +9,7 @@ Webpack builds these different files into separable modules by building a static
 # Setting up development
 
 * Type `npm install` and `bower install` to get all dependencies.
-* Copy contents of www-shared folder from Photoshop/Contents/Required/Plug-Ins/Spaces/www-shared to src/vendor. Ultimately, you should have `src/vendor/libs` and `src/vendor/font`
+* Copy contents of www-shared folder from `Photoshop/Contents/Required/Plug-Ins/Spaces/www-shared` to `src/vendor`. Ultimately, you should have `src/vendor/libs` and `src/vendor/font`
 * Type `grunt compile` to compile bundle for each locale into the `build` folder
     * If you append `--dev` at the end, it will only build English bundle, with sourceMaps
     * If you append `--watch` at the end, grunt task will stay alive, incrementally rebuilding the bundle whenever a file changes.
