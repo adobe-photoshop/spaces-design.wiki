@@ -32,7 +32,7 @@ Trying to Export while in Type edit mode will fail and disable the Export Panel 
 With no layer selected, creating a shape with the pen tool will place it outside the artboard in the layers panel but inside the artboard on-canvas.  
 **Solution/Workaround**: after creating the shape, click on the Select tool and nudge (hit an arrow key via the keyboard).  
 
-10. Undo does not update layer icon after applying a mask [#3023](https://github.com/adobe-photoshop/spaces-design/issues/3023)
+10. Undo does not update layer icon after applying a mask [#3023](https://github.com/adobe-photoshop/spaces-design/issues/3023)  
 Undo after creating a layer mask leaves a reveal all mask applied to the layer.  This makes it appear as though there is no mask applied but the layers panel icon still shows the layer has a mask.  
 **Solution/Workaround**: Undo twice.  
 
