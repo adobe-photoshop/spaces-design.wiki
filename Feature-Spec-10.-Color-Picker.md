@@ -14,10 +14,23 @@
 
 ### Modifiers 
 - If the color picker is open and "Esc" is hit, the color picker should close. 
-- When any input field in the color picker is chnaged, "Enter" commits the value and updates the color value in all fields of the color picker in order to reflect the new rgba value.
+
+- When any input field in the color picker is changed, "Enter" commits the value and updates the color value in all fields of the color picker in order to reflect the new rgba value.
+
+- When the color picker is open, "Tab" should tab through all the inputs in the picker in this order -- rgba, R, G, B, H, S, B, Opacity, and then back to rgba. 
+
+- Clicking outside of the color picker when it is open should close it. 
 
 ### Panel Interactions
 - When a color swatch is clicked, the color picker dialog should open. 
+
+- When the circle is moved around the color gradient map, the rgba, RBG, HSB, and color swatch all update with the it in real time. The final position of the circle is where all the other values should settle too. The circle on the vertical color slider should not move. 
+
+- When the circle is moved around on the vertical color slider, the color swatch, rgba value, RGB, HSB, should all update in real time. The final position of the circle is where all the other values should settle too. The gradient color map should reflect the hue on which the circle in the vertical slider is on, but the circle on the gradient map should not move. 
+
+- When the circle is moved on the opacity slider, the color swatch, the last value in the rgba set of numbers, and the opacity input should all change with it. 
+
+- When the color picker is opened, the rgba input at the top of the picker should be highlighted. 
 
 
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Appearance)  
