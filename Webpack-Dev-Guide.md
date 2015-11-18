@@ -62,3 +62,4 @@ Due to Webpack parsing JSON files automatically, there are no more js files that
 - [ ] Update React to latest, so it is bundled correctly
 - [ ] See if we gain anything from bundling up all the files in `src/img` into the bundle.
 - [ ] Support LESS loader, instead of compiling them in a separate grunt task (https://christianalfoni.github.io/react-webpack-cookbook/Loading-LESS-or-SASS.html)
+    - We used to load less in webpack as well.. However, this causes webpack to re-build less files for each locale, which is redundant work. Also, less-loader/css-loader for webpack has some issues with our `file://shared` links.
