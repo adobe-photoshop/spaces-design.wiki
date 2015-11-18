@@ -1,14 +1,19 @@
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Transform) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Effects)  
 
+### Overview
+- The "Appearance" is a part of the "Properties" column. When the "Properties" panel is expanded, the "Appearance" panel is visible and is either collapsed or expanded as a section. 
+
+- If a layer is selected, the "Appearance" panel section succeeds the "Transform" panel, and is the second section in the "Properties" column. If no layer is selected, the "Appearance" panel is not visible at all, including the header.
+
 ### Canvas Interactions
 
 ### Modifiers 
 
 
 ### Panel Interactions
-- If "Appearance" panel header is double clicked, it should change to the opposite state. If expanded + double click, then the panel will collapse and only the header "Appearance" is visible. If collapsed + double click, then the panel will expand. When the panel is expanded, all the properties of the selected layer will show. 
+- If "Appearance" section header is double clicked, it should change to the opposite state. If expanded + double click, then the section will collapse and only the header "Appearance" is visible. If collapsed + double click, then the section will expand. When the section is expanded, all the properties of the selected layer will show. 
 
-- In the header there are two icons denoting copy and paste. In both the collapsed and expanded states of the Appearance panel, these icons are visible. 
+- In the "Appearance" header there are two icons denoting copy and paste. In both the collapsed and expanded states of the "Appearance" section, these icons are visible. 
   * Clicking the "copy" icon will copy all the styles of the selected layer. The "paste" icon will be in the active state any time there are styles to be pasted. The pasted styles will be fill color, fill blend mode, fill opacity, stroke color, stroke thickness, stroke position, radius (if the target layer has this property). The visibility toggled states for stroke and fill will not be copied. 
   * Hovering over the "copy" and "paste" icons triggers a highlighted state.
 
