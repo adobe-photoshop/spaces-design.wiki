@@ -27,7 +27,7 @@ What happens when you type `grunt compile`? These are the tasks Grunt runs:
 * `clean:build` - Deletes the `build` folder
 * `i18n` - Concatenates all locale dictionaries, and merges them with English one for fallbacks
 * `copy` - Copies `index.html` and all images to `build` folder
-* `less` - Compiles the less files into a css file, with a sourcemap if in `--dev` mode
+* `less` - Compiles the less files into a css file
 * `webpack:compile` - Compiles/bundles the JS code
 * `uglify` - Uglifies all the bundles. Currently, this takes about a minute for four files, reducing them from 6 MB to 2 MB
 * `clean:i18n` - Cleans the built dictionaries
