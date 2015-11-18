@@ -11,24 +11,25 @@ Webpack builds these different files into separable modules by building a static
 * Type `npm install` and `bower install` to get all dependencies.
 * Copy contents of www-shared folder from `Photoshop/Contents/Required/Plug-Ins/Spaces/www-shared` to `src/vendor`. Ultimately, you should have `src/vendor/libs` and `src/vendor/font`
 * Type `grunt compile` to compile bundle for each locale into the `build` folder
-    * If you append `--watch==true` at the end, grunt task will stay alive, incrementally rebuilding the bundle whenever a file changes.
-    * If you append `--dev==true` at the end, it will only build English bundle, with sourceMaps
+* Type `grunt dev` to compile English bundle, and keep watcher running that reacts to changes in any of the source files and rebuilds the correct module.
 
-> During development, you will want `grunt compile --watch=true --dev=true ` running in a terminal in the background.
+> During development, you will want `grunt dev ` running in a terminal in the background.
 
 # Build Process
 
-Or, what happens when you type grunt compile? These are the tasks Grunt runs:
+`grunt dev` is not that different from `grunt compile`, except it doesn't uglify the code and keeps watchers alive for less files and source files.
 
-> `["test", "clean:build", "i18n", "copy", "less", "webpack", "uglify", "clean:i18n"]`
+What happens when you type `grunt compile`? These are the tasks Grunt runs:
+
+> `["test", "clean:build", "i18n", "copy", "less", "webpack:compile", "uglify", "clean:i18n"]`
 
 * `Test`- Lints all the files
 * `clean:build` - Deletes the `build` folder
 * `i18n` - Concatenates all locale dictionaries, and merges them with English one for fallbacks
 * `copy` - Copies `index.html` and all images to `build` folder
 * `less` - Compiles the less files into a css file, with a sourcemap if in `--dev` mode
-* `webpack` - Compiles/bundles the JS code
-* `uglify` - If not in `--dev` mode, uglifies all the bundles. Currently, this takes about a minute for four files, reducing them from 6 MB to 2 MB
+* `webpack:compile` - Compiles/bundles the JS code
+* `uglify` - Uglifies all the bundles. Currently, this takes about a minute for four files, reducing them from 6 MB to 2 MB
 * `clean:i18n` - Cleans the built dictionaries
 
 # Changes made for this work
