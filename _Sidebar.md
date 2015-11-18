@@ -30,20 +30,22 @@
 
 [Effects](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Effects)
 
-[Export](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Export)
+[Color Picker](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Color-Picker)
 
-[Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-11.-Layers)
+[Export](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-11.-Export)
 
-[Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Libraries)
+[Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Layers)
+
+[Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Libraries)
 
 ## Interface
 
-[Doc Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Doc-Header)
+[Doc Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Doc-Header)
 
-[Icon Bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Icon-bar)
+[Icon Bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-Icon-bar)
 
-[No Doc State](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)
+[No Doc State](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-No-Doc)
 
-[Menus](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk)
+[Menus](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-17.-Menu-Walk)
 
-[Vector Mask](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Doc-Header#mask-mode-icon)
+[Vector Mask](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-18.-Doc-Header#mask-mode-icon)
