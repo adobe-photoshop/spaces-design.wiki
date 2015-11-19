@@ -1,6 +1,6 @@
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Export) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Libraries)  
 
-### Basic Operation
+# Basic Operation
 
 In general, the layers panel should mirror the standard layers panel in Photoshop, though some interactions differ slightly and not all interactions from the standard Photoshop layers panel are available in the Design Space panel. 
 
@@ -20,6 +20,7 @@ In general, the layers panel should mirror the standard layers panel in Photosho
 * Drag one or more selected layers and drop them above or below another layer (or "on" a group layer) to reorder the selected layers.
 * When dropping a set of selected layers, their relative order should be preserved.
 * When dropping on a group, the dropped layers should appear at the top of the index.
+* Dropping on a closed group should work identically to dropping on an expanded group layer.
 * Drop layers anywhere in the layers panel beneath the bottom layer to position the selected layers at the bottom of the index. (This has been a source of bugs in the past, especially in the presence of background layers.)
 
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Export) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Libraries)  
