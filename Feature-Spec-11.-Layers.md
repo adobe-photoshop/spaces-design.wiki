@@ -4,6 +4,7 @@
 
 In general, the layers panel should mirror the standard layers panel in Photoshop, though some interactions differ slightly and not all interactions from the standard Photoshop layers panel are available in the Design Space panel. 
 
+* Double-click the layers panel header to expand or collapse the panel. The tooltip shows instructions appropriate for the panel's current state.
 * Click a layer to select it. The selected layer is highlighted.
 * Selected layers (and only selected layers) show icons on the right to toggle visibility and on-canvas locking. Clicking those icons toggles their state.
 * All descendants of selected groups are subtly highlighted. Selected descendents of selected groups are also subtly distinguished.
@@ -22,5 +23,7 @@ In general, the layers panel should mirror the standard layers panel in Photosho
 * When dropping on a group, the dropped layers should appear at the top of the index.
 * Dropping on a closed group should work identically to dropping on an expanded group layer.
 * Drop layers anywhere in the layers panel beneath the bottom layer to position the selected layers at the bottom of the index. (This has been a source of bugs in the past, especially in the presence of background layers.)
+* There is a maximum group depth of 9.
+* Artboards can't be dropped inside of groups.
 
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Export) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Libraries)  
