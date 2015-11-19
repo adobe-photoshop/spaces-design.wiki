@@ -5,7 +5,7 @@
 In general, the layers panel should mirror the standard layers panel in Photoshop, though some interactions differ slightly and not all interactions from the standard Photoshop layers panel are available in the Design Space panel. 
 
 * Click a layer to select it. The selected layer is highlighted.
-* Selected layers (and only selected layers) show icons on the right to toggle visibility and on-canvas locking.
+* Selected layers (and only selected layers) show icons on the right to toggle visibility and on-canvas locking. Clicking those icons toggles their state.
 * All descendants of selected groups are subtly highlighted. Selected descendents of selected groups are also subtly distinguished.
 * Command-click an unselected layer to add it to the current selection, or a selected layer to remove it from the current selection.
 * Shift-click to select a range of layers. (The specifics should match standard PS behavior.)
