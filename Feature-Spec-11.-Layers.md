@@ -11,6 +11,8 @@ In general, the layers panel should mirror the standard layers panel in Photosho
 * Command-click an unselected layer to add it to the current selection, or a selected layer to remove it from the current selection.
 * Shift-click to select a range of layers. (The specifics should match standard PS behavior.)
 * Double-click a layer-name to edit the layer name. Escape to dismiss the change, enter to commit the change. (Tab-to-rename-multiple is not currently implemented.)
+* Layer icons and their tooltips indicate the type of the layer.
+* Type icons have warning badges and styling if either the layer has missing fonts or requires reflow. Broken smart objects have warning badges and styling as well.
 * Double-click a type, vector and smart-object layer ICON to edit that layer.
 
 # Groups
