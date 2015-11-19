@@ -10,9 +10,16 @@ In general, the layers panel should mirror the standard layers panel in Photosho
 * Command-click an unselected layer to add it to the current selection, or a selected layer to remove it from the current selection.
 * Shift-click to select a range of layers. (The specifics should match standard PS behavior.)
 * Double-click a layer-name to edit the layer name. Escape to dismiss the change, enter to commit the change. (Tab-to-rename-multiple is not currently implemented.)
+* Double-click a type, vector and smart-object layer ICON to edit that layer.
+
+# Groups
 * Click a group layer's icon to collapse or expand the group.
 * Option-click a group layer's icon to expand or collapse all descendants.
-* Double-click a type, vector and smart-object layer ICON to edit that layer.
-* Drag one or more selected layers and drop them above or below another layer (or "on" a group layer) to reorder the selected layers. When dropping a set of selected layers, their relative order should be preserved. When dropping on a group, the dropped layers should appear at the top of the index.
+
+# Reordering
+* Drag one or more selected layers and drop them above or below another layer (or "on" a group layer) to reorder the selected layers.
+* When dropping a set of selected layers, their relative order should be preserved.
+* When dropping on a group, the dropped layers should appear at the top of the index.
+* Drop layers anywhere in the layers panel beneath the bottom layer to position the selected layers at the bottom of the index. (This has been a source of bugs in the past, especially in the presence of background layers.)
 
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Export) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Libraries)  
