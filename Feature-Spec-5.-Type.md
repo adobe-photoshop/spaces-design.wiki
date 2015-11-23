@@ -1,12 +1,54 @@
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-4.-Pen) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler)  
 
 ### Canvas Interactions
-- 
+
+The Type tool creates a type layer that is either point type or paragraph type. Single clicking on a canvas with the Type tool will create a point type layer. Clicking and dragging on canvas will create a paragraph type layer.
+
+During the text editing session, text attributes can be set or modified in the Appearance panel. Multiple undoing is not supported, but single undoing is supported. To commit editing, press Cmd+Enter or Ctl+Enter. To discard editing, press Cmd+Period or Ctl+Period. Escape key can be configured as either commit editing or discard editing in the preferences of the standard Photoshop (Preferences:Type:Type Options:Use ESC key to commit text).
+
+A type layer can be transformed by selecting the type layer with the Select tool. Click on a type layer and grab a transformation handle (a little squares over the bounding box) or an edge of bounding box and drag it to a desired size. Pressing Cmd (Ctl) key during the dragging will allow skewing the box. A type layer can be rotated. Hover the mouse just outside of the bonding box to observe the cursor changes to a little curved arrow. Then press the mouse button and drag it. After done with the transformation desired, press Enter to commit the transformation. Pressing Esc key will discard the editing.
+
+Selecting a paragraph type layer with the Type tool allows resizing of the paragraph box without causing type layer transformation.
+
+Currently, a type layer can be transformed by changing W and H valued in the Alignment panel. This should be disabled in the future release. (https://github.com/adobe-photoshop/spaces-design/issues/2289)
 
 ### Modifiers 
-- Shift + click + drag:
+
+* “T” or “t” selects the Type tool.
+* Shift drag: will constrain a paragraph to a perfect square
+* Alt (Option) drag: will draw a paragraph from center
+* Alt+Shift drag (Opt+Shift drag): will draw a paragraph from cents in a perfect square
 
 ### Panel Interactions
-- ?
+
+#### Appearance Panel
+
+* Text Color (Click the box to change the text color. The color picker dialog appears. The box shows preview “Aa” of the font selected with the color selected)
+* Blending Mode (Popup menu)
+* Opacity (%, 0 <= n <100)
+* Typeface (Font family name)
+* Size (Pt, 0.01<= n <= 1296)
+* Type Style (Font style and/or weight)
+* Alignment (Left, center, right, and justify. Click an icon)
+* Letter Spacing (Pt, -1000 <= n <= 10000)
+* Line Spacing (Pt, 0.1 <= n <= 5000, or “auto")
+
+#### Libraries Panel
+
+* To apply a character style from libraries, select a text layer and click on a character style in the Libraries panel.
+* To add a character style to a library, select a text layer and click “Add Character Style” (A) icon at the bottom of the Libraries panel.
+
+#### Alignment Panel
+
+W, H, X, Y, reference point, rotation, flip horizontal, flip vertical, swap, and layer alignments can be set depending on the text layers selected.
+
+#### Effects Panel
+
+Layer effects can be added to text layers.
+
+#### Export Panel
+
+Export assets can be defined for text layers.
+
 
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-4.-Pen) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler)  
