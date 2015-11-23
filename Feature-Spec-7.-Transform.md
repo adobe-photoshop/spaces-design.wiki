@@ -25,9 +25,12 @@
 - Swap:  
 
 ### Modifiers 
-- Shift + arrow up/down: will increment/decrement the value by 10
+- Shift + arrow up/down: will increment/decrement the value by 10 for W/H/X/Y  
+- Shift + arrow up/down: will increment/decrement the value in the rotation field by 15  
+- Tab will set focus to the next field
+- Shift + Tab will set focus to the previous field
 
 ### Panel Interactions
-- ?
+- Swapping two layers that reside in different artboards will affect the layers panel stacking order (layers will swap positions in the layers panel as well as on canvas across artboards)
 
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Appearance)  
