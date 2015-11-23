@@ -8,7 +8,7 @@
 ### Canvas Interactions
 
 ### Modifiers 
-
+- Shift + arrow up/down: in Stroke field this will increment/decrement by 5, in Radius field this will increment/decrement by 10.
 
 ### Panel Interactions
 - If "Appearance" section header is double clicked, it should change to the opposite state. If expanded + double click, then the section will collapse and only the header "Appearance" is visible. If collapsed + double click, then the section will expand. When the section is expanded, all the properties of the selected layer will show. 
