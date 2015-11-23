@@ -33,6 +33,11 @@ Currently, a type layer can be transformed by changing W and H valued in the Ali
 * Letter Spacing (Pt, -1000 <= n <= 10000)
 * Line Spacing (Pt, 0.1 <= n <= 5000, or “auto")
 
+
+#### Layers Panel
+
+* Double clicking "T" icon on a type layer in the Layers panel selects entire text in the type panel and enters text editing mode.
+
 #### Libraries Panel
 
 * To apply a character style from libraries, select a text layer and click on a character style in the Libraries panel.
