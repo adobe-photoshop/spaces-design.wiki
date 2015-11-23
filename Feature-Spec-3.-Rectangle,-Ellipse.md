@@ -16,6 +16,6 @@
 - Space + during drag/after drag initiated: allows precision move and placement of shape  
 
 ### Panel Interactions
-- ?
+- Once a shape has been created, the layers panel will populate with a new layer, naming it incrementally (Rectangle 1, Rectangle 2, Ellipse 1, Ellipse 2, etc).
 
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-2.-Select-Tool) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-4.-Pen)  
