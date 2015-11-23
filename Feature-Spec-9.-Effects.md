@@ -4,7 +4,7 @@
 - Effects are not accounted for with layer bounds.  In other words, if a drop shadow extends 10 pixels beyond the border of a shape, clicking or mousing over the drop shadow that lies outside the shape will not select the shape nor show a blue layer highlight.
 
 ### Modifiers 
-- N/A
+- Shift + arrow up/down: in fields will increment/decrement by 10.  
 
 ### Panel Interactions
 - If a layer(s) is(are) selected, the Effects panel will appear below the Appearance panel. If no layer is selected, the Effects panel is not visible at all, including the header.  
@@ -12,5 +12,8 @@
 - Plus icon:  
 - Copy icon:  
 - Paste icon:  
+- Supported Effects: Stroke (this is different from vector stroke that is in the Appearance panel in that it can be applied to layers other than shape layers and up to 10 can be created), Color Overlay, Inner Shadow, Drop Shadow.
+- The maximum number of any one effect that can be applied is 10 (10 drop shadows, 10 inner shadows, etc).  
+- Unsupported Effects:  
 
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Appearance) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Export)  
