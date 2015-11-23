@@ -17,7 +17,7 @@
   * Clicking the "copy" icon will copy all the styles of the selected layer. The "paste" icon will be in the active state any time there are styles to be pasted. The pasted styles will be fill color, fill blend mode, fill opacity, stroke color, stroke thickness, stroke position, radius (if the target layer has this property). The visibility toggled states for stroke and fill will not be copied. 
   * Hovering over the "copy" and "paste" icons triggers a highlighted state.
 
-- When the toggle icon is clicked, it should change to the opposite state. If toggled on, the icon is in the active state. If toggled off, the icon is in the inactive state. In both cases, all the inputs for that property are still editable. 
+- When the Toggle Fill/Toggle Stroke icon is clicked, it should change to the opposite state. If toggled on, the icon is in the active state. If toggled off, the icon is in the inactive state. In both cases, all the inputs for that property are still editable. 
 
 - When a rectangle layer is selected, the contextual properties visible in the panel are: 
   * Fill color swatch, fill blend mode, fill opacity, fill toggle 
