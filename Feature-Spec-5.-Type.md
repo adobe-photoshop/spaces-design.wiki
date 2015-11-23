@@ -40,15 +40,15 @@ Currently, a type layer can be transformed by changing W and H valued in the Ali
 
 #### Alignment Panel
 
-W, H, X, Y, reference point, rotation, flip horizontal, flip vertical, swap, and layer alignments can be set depending on the text layers selected.
+* W, H, X, Y, reference point, rotation, flip horizontal, flip vertical, swap, and layer alignments can be set depending on the text layers selected.
 
 #### Effects Panel
 
-Layer effects can be added to text layers.
+* Layer effects can be added to text layers.
 
 #### Export Panel
 
-Export assets can be defined for text layers.
+* Export assets can be defined for text layers.
 
 
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-4.-Pen) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler)  
