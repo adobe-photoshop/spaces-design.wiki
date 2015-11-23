@@ -5,7 +5,8 @@
 
 - If a layer is selected, the "Appearance" panel section succeeds the "Transform" panel, and is the second section in the "Properties" column. If no layer is selected, the "Appearance" panel is not visible at all, including the header.
 
-### Canvas Interactions
+### Canvas Interactions  
+- Changes made to attributes should be reflected on canvas.
 
 ### Modifiers 
 - Shift + arrow up/down: in Stroke field this will increment/decrement by 5, in Radius field this will increment/decrement by 10.
