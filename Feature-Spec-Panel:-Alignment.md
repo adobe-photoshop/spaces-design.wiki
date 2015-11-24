@@ -1,11 +1,10 @@
 # Alignment Panel  
 ### Canvas Interactions
-- Distribute Horizontal Center and Distribute Vertical Center: Given at least 3 items, distribute evenly within the bounding box of all selected items (should behave the same as standard PS)
-- Align Left Edges, Align Horizontal Center, Align Top Edges, Align Vertical Center: Given at least 2 items, align to named boundary or point (should behave the same as standard PS)  
-- Width, Height, X, and Y display the corresponding value to the select item on the canvas. If multiple items are selected and do not have the same value for any of these properties, will show mixed state
-- 
-- Unite Shape, Subtract Shape, Intersect Shape, Difference Shape execute the given operation on selected vector items on the canvas (should behave the same as standard PS). The result of any of these operations is a single vector object.
-- Flip Horizontal and Flip Vertical (should behave the same as standard PS)
+- Distribute Horizontal Center and Distribute Vertical Center: Given at least 3 items, distribute evenly within the bounding box of all selected items (should behave the same as standard PS)  
+- Align Left Edges, Align Horizontal Center, Align Top Edges, Align Vertical Center: Given at least 2 items, align to named boundary or point (should behave the same as standard PS)   
+- Width, Height, X, and Y display the corresponding value to the select item on the canvas. If multiple items are selected and do not have the same value for any of these properties, will show mixed state  
+- Unite Shape, Subtract Shape, Intersect Shape, Difference Shape execute the given operation on selected vector items on the canvas (should behave the same as standard PS). The result of any of these operations is a single vector object.  
+- Flip Horizontal and Flip Vertical (should behave the same as standard PS)  
 - Swap:  
 
 ### Modifiers 
