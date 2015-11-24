@@ -49,3 +49,5 @@
 [Menus](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Menu-Walk)
 
 [Vector Mask](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Doc-Header#mask-mode-icon)
+
+[Export Modal](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Export-Modal)
