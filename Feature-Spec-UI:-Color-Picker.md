@@ -1,5 +1,3 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Appearance)  
-
 ### Canvas Interactions
 - If the color picker is open and the layer selection is changed via the canvas or layers panel, the color picker should remain open. Any change in layer selection should be reflected in the color picker inputs -- color swatch, rgba value, gradient color circle position, RGB value, HSB value, opacity value, and vertical color picker circle position. 
 
@@ -31,6 +29,3 @@
 - When the circle is moved on the opacity slider, the color swatch, the last value in the rgba set of numbers, and the opacity input should all change with it. 
 
 - When the color picker is opened, the rgba input at the top of the picker should be highlighted. 
-
-
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Appearance)  
