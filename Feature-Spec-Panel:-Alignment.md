@@ -1,26 +1,11 @@
 # Alignment Panel  
 ### Canvas Interactions
-- Distribute Horizontal Center icon:  
-- Distribute Vertical Center icon:  
-- Align Left Edges:  
-- Align Horizontal Center:  
-- Align Top Edges:  
-- Align Vertical Center:  
-- Align Bottom Edges:  
-- (when a layer/group/artboard or multiples are selected) values will be display for H/W/X/Y  (multiple selections where values are not the same will display as _mixed_).
-- H:  
-- Proportional Lock icon:  
-- W:  
-- Reference Point icon:  
-- X:  
-- Y:  
-- Rotation:  
-- Unite Shape:  
-- Subtract Shape:  
-- Intersect Shape:  
-- Difference Shape:   
-- Flip Horizontal:  
-- Flip Vertical:  
+- Distribute Horizontal Center and Distribute Vertical Center: Given at least 3 items, distribute evenly within the bounding box of all selected items (should behave the same as standard PS)
+- Align Left Edges, Align Horizontal Center, Align Top Edges, Align Vertical Center: Given at least 2 items, align to named boundary or point (should behave the same as standard PS)  
+- Width, Height, X, and Y display the corresponding value to the select item on the canvas. If multiple items are selected and do not have the same value for any of these properties, will show mixed state
+- 
+- Unite Shape, Subtract Shape, Intersect Shape, Difference Shape execute the given operation on selected vector items on the canvas (should behave the same as standard PS). The result of any of these operations is a single vector object.
+- Flip Horizontal and Flip Vertical (should behave the same as standard PS)
 - Swap:  
 
 ### Modifiers 
