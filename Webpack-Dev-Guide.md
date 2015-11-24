@@ -9,9 +9,8 @@ Webpack builds these different files into separable modules by building a static
 # Setting up development
 
 * Type `npm install` and `bower install` to get all dependencies.
-* Copy contents of www-shared folder from `Photoshop/Contents/Required/Plug-Ins/Spaces/www-shared` to `src/vendor`. Ultimately, you should have `src/vendor/libs` and `src/vendor/font`
-* Type `grunt compile` to compile bundle for each locale into the `build` folder
-* Type `grunt dev` to compile English bundle, and keep watcher running that reacts to changes in any of the source files and rebuilds the correct module.
+* **RELEASE** Type `grunt compile` to compile bundle for each locale into the `build` folder
+* **DEBUG** Type `grunt dev` to compile English bundle, and keep watcher running that reacts to changes in any of the source files and rebuilds the correct module.
 
 > During development, you will want `grunt dev ` running in a terminal in the background.
 
