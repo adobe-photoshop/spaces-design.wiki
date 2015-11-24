@@ -1,5 +1,3 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Effects) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-11.-Layers)  
-
 ### Canvas Interactions
 - 
 
@@ -8,5 +6,3 @@
 
 ### Panel Interactions
 - ?
-
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Effects) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-11.-Layers)  
