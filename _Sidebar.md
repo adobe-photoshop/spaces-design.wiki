@@ -40,12 +40,12 @@
 
 [Color Picker](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Color-Picker)
 
-[Doc Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Doc-Header)
+[Doc Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Doc-Header)
 
-[Icon Bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-Icon-bar)
+[Icon Bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Icon-bar)
 
-[No Doc State](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-No-Doc)
+[No Doc State](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-No-Doc)
 
-[Menus](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-17.-Menu-Walk)
+[Menus](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Menu-Walk)
 
 [Vector Mask](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Doc-Header#mask-mode-icon)
