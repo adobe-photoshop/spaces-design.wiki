@@ -24,13 +24,15 @@
 - Swap:  
 
 ### Modifiers 
-- Shift + arrow up/down: will increment/decrement the value by 10 for W/H/X/Y  
-- Shift + arrow up/down: will increment/decrement the value in the rotation field by 15  
+- Shift + arrow up/down: will increment/decrement the value by 10 for Width, Height, X and Y
+- Shift + arrow up/down: will increment/decrement the value in the Rotation field by 15  
 - Tab will set focus to the next field
 - Shift + Tab will set focus to the previous field
 
 ### Panel Interactions
-
+- The Transform panel is part of the Properties column. When the Properties column is expanded, the Transform column is always visible. 
+- When no layer or artboard is selected, the Transform panel remains visible. The text inputs and buttons in the Transform panel should be disabled, except for the reference tool
+- The Reference tool is always enabled
 - When no layer or artboard is selected, the Transform panel remains visible. The text inputs and buttons in the Transform panel should be disabled, except for the Reference tool
 - The enabled components in the Transform panel depend on the selected items.
 
