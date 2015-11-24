@@ -1,5 +1,3 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Pen) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Sampler)  
-
 ### Canvas Interactions
 
 The Type tool creates a type layer that is either point type or paragraph type. Single clicking on a canvas with the Type tool will create a point type layer. Clicking and dragging on canvas will create a paragraph type layer.
@@ -49,5 +47,3 @@ Selecting a paragraph type layer with the Type tool allows resizing of the parag
 #### Export Panel
 * Export assets can be defined for text layers.
 
-
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Pen) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Sampler)  
