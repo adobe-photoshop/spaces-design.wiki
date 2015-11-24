@@ -41,7 +41,7 @@ Selecting a paragraph type layer with the Type tool allows resizing of the parag
 
 #### Alignment Panel
 * W, H, X, Y, reference point, rotation, flip horizontal, flip vertical, swap, and layer alignments can be set depending on the text layers selected.
-* Currently, a type layer can be transformed by changing W and H valued in the Alignment panel. This should be disabled in the future release. (https://github.com/adobe-photoshop/spaces-design/issues/2289)
+* Currently, a type layer can be transformed by changing W and H valued in the Alignment panel. This should be disabled in a future release. [Issue 2289](https://github.com/adobe-photoshop/spaces-design/issues/2289)
 
 #### Effects Panel
 * Layer effects can be added to text layers.
