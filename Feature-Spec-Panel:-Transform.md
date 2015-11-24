@@ -30,4 +30,95 @@
 - Shift + Tab will set focus to the previous field
 
 ### Panel Interactions
+
+- When no layer or artboard is selected, the Transform panel remains visible. The text inputs and buttons in the Transform panel should be disabled, except for the Reference tool
+- The enabled components in the Transform panel depend on the selected items.
+
+***
+
+Selected item(s):
+
+Artboard
+* Distribute disabled
+* Align disabled
+* Rotate disabled
+* Vector Combine buttons disabled
+* Align buttons disabled
+* Flip enabled
+* Swap disabled
+
+Single Vector Item
+* Distribute disabled
+* Align disabled
+* Size and Dimension available
+* Rotate enabled
+* Vector Combine buttons enabled
+* Flip enabled
+* Swap disabled
+
+Single Text Item or Smart Object
+* Distribute disabled    
+* Align disabled
+* Size and Dimension available
+* Rotate enabled
+* Vector Combine buttons disabled
+* Flip enabled
+* Swap disabled    
+
+Two Vector Items
+* Distribute disabled
+* Align enabled
+* Size and Dimension mixed state
+* Rotate enabled
+* Vector Combine buttons enabled
+* Flip enabled
+* Swap enabled
+
+Two Non-Vector Items (or 1 vector and 1 non-vector)
+* Distribute disabled
+* Align enabled
+* Size and Dimension mixed state
+* Rotate enabled
+* Vector Combine buttons disabled
+* Flip enabled
+* Swap enabled    
+
+Three or more Vector Items
+* Distribute enabled
+* Align enabled
+* Size and Dimension mixed state
+* Rotate enabled
+* Vector Combine buttons enabled
+* Flip enabled
+* Swap disabled
+
+Single Group
+* Size and Dimension available
+* Rotate enabled
+* Align disabled
+* Vector Combin buttons disabled
+* Flip enabled
+* Swap disabled
+
+Two Groups
+* Distribute disabled
+* Align enabled
+* Size and Dimension show mixed state
+* Rotate enabled
+* Align enabled except Distribe operations
+* Flip enabled
+* Swap enabled
+
+Three or more Groups
+* Distribute enabled
+* Align enabled
+* Size and Dimension show mixed state
+* Rotate enabled
+* Vector Combine buttons disabled
+* Flip enabled
+* Swap disabled
+
+***
+
+
 - Swapping two layers that reside in different artboards will affect the layers panel stacking order (layers will swap positions in the layers panel as well as on canvas across artboards)
