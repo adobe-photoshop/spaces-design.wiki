@@ -7,6 +7,7 @@
 - The pen tool is valid on both vector mask paths and Shape Paths. 
 
 ### Modifiers 
+- "p" should select the Pen Tool
 - Option: Adjust bezier curve controls after click
 
 
