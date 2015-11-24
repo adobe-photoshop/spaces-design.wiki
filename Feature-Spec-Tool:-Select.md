@@ -1,4 +1,4 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) |  [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-3.-Rectangle,-Ellipse) 
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Outline) |  [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Rectangle,-Ellipse) 
 
 ### Canvas Interactions
 - Select tool is used to click (select) objects (single or multiple) on canvas and move/transform(scale/rotate) them  
@@ -25,4 +25,4 @@
 - When objects are moved/scaled on canvas, the transform fields should reflect those changes (W/H/X/Y)
 - When an object is selected in the layers panel, it should also be selected on canvas (and show transform controls)  
 
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) |  [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-3.-Rectangle,-Ellipse)  
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Outline) |  [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Rectangle,-Ellipse)  
