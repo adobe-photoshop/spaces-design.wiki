@@ -13,10 +13,10 @@
 | Type | Others | Color at clicked point => Text Color |
 | Others | * | No-op |
     
-- Shift left clicking a layer will copy all the effects on that layer to the selected layers.
-- Pressing Space bar on a blue highlighted layer should bring up the Sampler HUD, showing all sample-able attributes of the layer:
+- Shift + clicking a layer will copy all the effects on that layer to the selected layers.
+- Pressing **Space** bar on a blue highlighted layer should bring up the **Sampler HUD**, showing all available attributes that can be sampled for that layer:
    - Type color, shape fill color, pixel color of the clicked spot
    - Shape stroke color / stroke properties
-   - If all selected layers are type layers, and clicked layer is type, user should be able to sample the type style
-   - Layer effects, if clicked layer has none, it'll clear out effects of selected layers
-   - If clicked layer is a smart object, and all selected layers are smart object, the sampled smart object's graphic and type (embedded, linked, library linked) will be applied to the selected layers.
+   - If all selected layers are type layers, and clicked layer is type, user should be able to sample the type style (including Typeface, Size, Alignment, etc).
+   - Layer effects, if clicked layer has none, will remove effects of selected layers to match the "none" state of the sampled layer.
+   - If clicked layer is a smart object, and all selected layers are smart object, the sampled smart object's graphic and type (embedded, linked, library linked) will be applied to the selected smart object layers.
