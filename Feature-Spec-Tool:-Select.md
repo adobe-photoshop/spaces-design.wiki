@@ -15,7 +15,7 @@
 - Cmd/Ctrl: allows selection of leaf layers on canvas (ignores groups), reveals smart guides (when enabled)
 - Cmd/Ctrl + click: selects layers discontiguously in layers panel
 - Shift + click: holding down the Shift key allows you to multi-select objects on canvas or contiguous selection in layers panel
-- Shift + Cmd/Ctrl: will add to select and ignore groups on canvas (works with marquee select also)
+- Shift + Cmd/Ctrl + click: will add to select and ignore groups on canvas (works with marquee select also)
 - Alt + drag: duplicates selected objects (includes artboards)
 - Space: hand tool that pans canvas
 - Delete: will delete selected layers
