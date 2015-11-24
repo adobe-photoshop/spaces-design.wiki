@@ -1,0 +1,1 @@
+The Export Modal dialog can be opened with a menu shortcut (CMD+E) or by clicking the Export icon in the document header.
