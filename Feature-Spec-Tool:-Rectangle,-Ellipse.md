@@ -3,10 +3,10 @@
 - W/H HUD will be displayed while dragging out shapes (if Space is used to adjust position, X/Y will also appear in the HUD)
 
 ### Modifiers 
-- "r" should select the Rectangle Tool  
-- "u" should select the Rectangle Tool (same as Standard PS)  
+- "r" selects the Rectangle Tool  
+- "u" selects the Rectangle Tool (same as Standard PS)  
 - Shift + u: toggles between Rectangle and Ellipse tools (same as Standard PS)  
-- "e" should select the Ellipse Tool  
+- "e" selects the Ellipse Tool  
 - Shift + drag initiate: will add to existing shape (Shift can be released after drag initiated)  
 - Shift + during drag: will constrain shape to perfect square or circle  
 - Alt + drag initiate: will subtract from existing shape (Alt can be released after drag initiated)  
