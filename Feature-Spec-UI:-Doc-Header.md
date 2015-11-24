@@ -17,7 +17,7 @@
 - _Ways to exit Mask Mode:_ Esc key, Delete key
   
 ### Export icon:  
--  Clicking this icon opens the Export dialog.
+-  Clicking this icon opens the [Export Modal](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Export-Modal) dialog.
   
 
 ### Modifiers:  
