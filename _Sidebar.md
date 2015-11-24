@@ -12,33 +12,33 @@
 
 ## Tools
 
-[Select](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-2.-Select-Tool)
+[Select](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Select)
 
-[Rectangle, Ellipse](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-3.-Rectangle,-Ellipse)
+[Rectangle, Ellipse](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Rectangle,-Ellipse)
 
-[Pen](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-4.-Pen)
+[Pen](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Pen)
 
-[Type](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-5.-Type)
+[Type](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Type)
 
-[Sampler](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler)
+[Sampler](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Sampler)
 
 ## Panels
 
-[Transform](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Transform)
+[Transform](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Transform)
 
-[Appearance](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Appearance)
+[Appearance](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Appearance)
 
-[Effects](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Effects)
+[Effects](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Effects)
 
-[Color Picker](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Color-Picker)
+[Export](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Export)
 
-[Export](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-11.-Export)
+[Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Layers)
 
-[Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Layers)
-
-[Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Libraries)
+[Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Libraries)
 
 ## Interface
+
+[Color Picker](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Color-Picker)
 
 [Doc Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Doc-Header)
 
@@ -48,4 +48,4 @@
 
 [Menus](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-17.-Menu-Walk)
 
-[Vector Mask](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-18.-Doc-Header#mask-mode-icon)
+[Vector Mask](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Doc-Header#mask-mode-icon)
