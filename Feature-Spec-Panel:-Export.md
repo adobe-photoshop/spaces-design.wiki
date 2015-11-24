@@ -15,5 +15,5 @@ see also:
   - Settings: the format of the image to be produced, including some variations of PNG and JPG with different qualities
 - There are two "preset" groups of assets: "iOS" and "hdpi" which are commonly used sets of assets with specific properties
 - Assets may be deleted with the "trashcan" icon
-- The "download" icon will export the assets represented by the panel
 - If more than one layer is selected, the panel will display the assets common to all layers (matched positionally)
+- The "download" icon will export the assets represented by the panel.  This first asks the user (via an OS folder chooser dialog) for the folder into which the exported assets should be saved.
