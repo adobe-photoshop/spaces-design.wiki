@@ -1,9 +1,9 @@
 ### Tools:
-[2. Select](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Select)  
-[3. Rectangle, Ellipse](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Rectangle,-Ellipse)    
-[4. Pen](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Pen)  
-[5. Type](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Type)  
-[6. Sampler](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Sampler)  
+[Select](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Select)  
+[Rectangle, Ellipse](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Rectangle,-Ellipse)    
+[Pen](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Pen)  
+[Type](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Type)  
+[Sampler](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Sampler)  
 
 ### Panels: 
 [7. Transform](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Transform)  
