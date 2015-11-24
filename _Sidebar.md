@@ -24,7 +24,7 @@
 
 ## Panels
 
-[Transform](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Transform)
+[Alignment](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Alignment)
 
 [Appearance](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Appearance)
 
