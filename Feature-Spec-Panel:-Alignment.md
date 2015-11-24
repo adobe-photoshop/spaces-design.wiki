@@ -107,7 +107,6 @@ Two Groups
 * Align enabled
 * Size and Dimension show mixed state
 * Rotate enabled
-* Align enabled except Distribe operations
 * Flip enabled
 * Swap enabled
 
@@ -124,3 +123,6 @@ Three or more Groups
 
 
 - Swapping two layers that reside in different artboards will affect the layers panel stacking order (layers will swap positions in the layers panel as well as on canvas across artboards)
+
+- The Proportional Lock has 2 states: locked and unlocked. 
+When locked, the icon should appear as a chain link and changing width or height also changes the other proportionally. The lock does not affect transforms that occur on canvas
