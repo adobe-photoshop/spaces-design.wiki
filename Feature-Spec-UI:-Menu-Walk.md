@@ -1,5 +1,3 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc) 
-
 ### Photoshop CC >  (mac only)
 - About Photoshop...: shows splash screen, clicking splash screen dismisses it.   
 - Hide Photoshop (Cmd H): hides Photoshop application and sets focus to previous application.  
@@ -102,4 +100,3 @@
 - Keyboard Shortcuts: opens a dialog showing the most important sub-set of keyboard shortcuts specific to Design Space (other shortcuts and modifiers are also listed throughout these [Feature Specs](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline)).  
 - Design Space Introduction: brings up the introduction dialog consisting of 8 screens for new users to navigate through.  This dialog only comes up the very first time you enter Design Space (or whenever you delete your preferences) but you can access it anytime via this command.  
   
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)
