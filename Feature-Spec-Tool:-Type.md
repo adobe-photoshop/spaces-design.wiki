@@ -1,4 +1,4 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-4.-Pen) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler)  
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Pen) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Sampler)  
 
 ### Canvas Interactions
 
@@ -50,4 +50,4 @@ Selecting a paragraph type layer with the Type tool allows resizing of the parag
 * Export assets can be defined for text layers.
 
 
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-4.-Pen) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler)  
+[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Pen) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Sampler)  
