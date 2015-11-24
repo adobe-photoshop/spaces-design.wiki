@@ -6,16 +6,16 @@
 [Sampler](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Sampler)  
 
 ### Panels: 
-[7. Transform](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Transform)  
-[8. Appearance](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Appearance)  
-[9. Effects](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Effects)  
-[10. Export](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Export)  
-[11. Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-11.-Layers)  
-[12. Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-12.-Libraries)  
-
+[Transform](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Transform)  
+[Appearance](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Appearance)  
+[Effects](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Effects)  
+[Export](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Export)  
+[Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Layers)  
+[Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Libraries)  
 
 ### Interface:
-[13. Document Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-13.-Doc-Header)  
-[14. Icon bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-14.-Icon-bar)  
-[15. No Doc](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc)  
-[16. Menu Walk](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk)
+[Color Picker](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Color-Picker)  
+[Document Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Doc-Header)  
+[Icon bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Icon-bar)  
+[No Doc](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-No-Doc)  
+[Menu Walk](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Menu-Walk)  
