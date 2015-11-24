@@ -1,4 +1,3 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Appearance)  
 # Transform Panel  
 ### Canvas Interactions
 - Distribute Horizontal Center icon:  
@@ -32,5 +31,3 @@
 
 ### Panel Interactions
 - Swapping two layers that reside in different artboards will affect the layers panel stacking order (layers will swap positions in the layers panel as well as on canvas across artboards)
-
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Appearance)  
