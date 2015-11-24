@@ -1,4 +1,4 @@
-# Transform Panel  
+# Alignment Panel  
 ### Canvas Interactions
 - Distribute Horizontal Center icon:  
 - Distribute Vertical Center icon:  
