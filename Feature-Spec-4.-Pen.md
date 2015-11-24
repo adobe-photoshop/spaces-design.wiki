@@ -4,7 +4,7 @@
 - Used to modify existing paths or to draw new paths. 
 - Hovering over paths allows a user to add control points to a path. 
 - Hovering over path control points allows a user to delete points. 
-- The pen tool is valid on both vector mask paths and Shape Paths. 
+- The pen tool can modify vector mask paths and create new Shape Paths. 
 
 ### Modifiers 
 - "p" should select the Pen Tool
