@@ -19,7 +19,7 @@ Selecting a paragraph type layer with the Type tool allows resizing of the parag
 ### Panel Interactions
 
 #### Appearance Panel
-* Text attributes can be set or modified in the Appearance panel in either text edit mode or after text is committed (with layer selected).
+* Text attributes can be set or modified in the [Appearance panel](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Appearance) in either text edit mode or after text is committed (with layer selected).
 * Text Color (Click the box to change the text color. The color picker dialog appears. The box shows preview “Aa” of the font selected with the color selected)
 * Blending Mode (Popup menu)
 * Opacity (%, 0 <= n <100)
@@ -31,19 +31,19 @@ Selecting a paragraph type layer with the Type tool allows resizing of the parag
 * Line Spacing (Pt, 0.1 <= n <= 5000, or “auto")
 
 #### Layers Panel
-* Double-clicking "T" icon on a type layer in the Layers panel selects entire text in the type panel and enters text editing mode.
+* Double-clicking "T" icon on a type layer in the [Layers panel](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Layers) selects entire text in the type panel and enters text editing mode.
 
 #### Libraries Panel
-* To apply a character style, color, or layer effect from libraries, select a text layer (either on canvas with the Select tool or in the layers panel) and click on the asset in the Libraries panel to apply.
+* To apply a character style, color, or layer effect from libraries, select a text layer (either on canvas with the Select tool or in the layers panel) and click on the asset in the [Libraries panel](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Libraries) to apply.
 * To add a character style to a library, select a text layer and click “Add Character Style” (A) icon at the bottom of the Libraries panel.
 
 #### Alignment Panel
 * W, H, X, Y, reference point, rotation, flip horizontal, flip vertical, swap, and layer alignments can be set depending on the text layers selected.
-* Currently, a type layer can be transformed by changing W and H valued in the Alignment panel. This should be disabled in a future release. [Issue 2289](https://github.com/adobe-photoshop/spaces-design/issues/2289)
+* Currently, a type layer can be transformed by changing W and H valued in the [Alignment panel](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Alignment). This should be disabled in a future release. [Issue 2289](https://github.com/adobe-photoshop/spaces-design/issues/2289)
 
 #### Effects Panel
-* Layer effects can be added to text layers.
+* [Layer effects](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Effects) can be added to text layers.
 
 #### Export Panel
-* Export assets can be defined for text layers.
+* [Export](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Export) assets can be defined for text layers.
 
