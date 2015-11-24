@@ -1,5 +1,3 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Transform) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Effects)  
-
 ### Overview
 - The "Appearance" is a part of the "Properties" column. When the "Properties" panel is expanded, the "Appearance" panel is visible and is either collapsed or expanded as a section. 
 
@@ -28,5 +26,3 @@
   * Fill color swatch, fill blend mode, fill opacity, fill toggle 
   * Stroke color swatch, stroke thickness, stroke positioning (outside/center/inside), stroke toggle 
  
-
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Transform) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-9.-Effects)  
