@@ -1,5 +1,3 @@
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Appearance) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Export)  
-
 ### Canvas Interactions
 - Effects are not accounted for with layer bounds.  In other words, if a drop shadow extends 10 pixels beyond the border of a shape, clicking or mousing over the drop shadow that lies outside the shape will not select the shape nor show a blue layer highlight.
 
@@ -16,4 +14,4 @@
 - The maximum number of any one effect that can be applied is 10 (10 drop shadows, 10 inner shadows, etc).  
 - Unsupported Effects:  Effects that are created and/or saved in documents via standard Photoshop will be represented in Design Space but without editable attributes and under a sub-title "Unsupported".  You can toggle their visibility and individually delete them.
 
-[Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Appearance) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-10.-Export)  
+ 
