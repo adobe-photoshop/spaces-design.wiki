@@ -47,4 +47,11 @@
 - If a layer is selected that can supported effects (i.e. text layer, shape layer), clicking the preview of a Layer Style library will apply the effects to that layer. 
 
 
+### Graphics
+- If the preview of a Graphics library is doubled clicked, the file will open in a new tab and the user is able to make edits to that graphic. 
+
+- The user is able to preview of a Graphics library, drag it to the canvas, and have the graphic be placed on the canvas on a new layer. This layer will take the name of the Graphics library and is a cloud linked smart object, therefore will have the corresponding icon next to its name in the layers panel. 
+
+- If a shape or pixel layer is selected, the bottom icon "Add Graphic" in the Libraries panel should be active. If clicked, a Graphics library should be created and able to use. 
+
 [Back to Outline](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline) | [Previous Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-6.-Sampler) | [Next Spec](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-8.-Appearance)  
