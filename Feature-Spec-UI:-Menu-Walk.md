@@ -33,7 +33,7 @@
 - Deselect  (Shift + Cmd/Ctrl + A): deselects everything, no layer should be selected in layers panel or on-canvas.  
 - Copy Layer Style (Alt + Cmd/Ctrl + C):  
 - Paste Layer Style (Alt + Cmd/Ctrl + V):  
-- Search (Cmd/Ctrl + F): opens the search dialog, same functionality as the [Search icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Doc-Header#search-icon) in the [Doc Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-7.-Doc-Header).    
+- Search (Cmd/Ctrl + F): opens the search dialog, same functionality as the [Search icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Doc-Header#search-icon) in the [Doc Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Doc-Header).    
 - (Mac) Start Dictation...: has nothing to do with Design Space (Mac OS thingy, just ignore).  
   
 ### Layer >  
@@ -97,6 +97,6 @@
 - Design Space Help: external link to [Design Space Help pages](https://helpx.adobe.com/photoshop/using/designspace.html)  
 - Design Space Forum: external link to the [Adobe Design Space User Forums](https://forums.adobe.com/community/photoshopdesignspace)  
 - Design Space on Twitter: external link to Design Space's twitter feed - [psdesign](https://twitter.com/psdesign)  
-- Keyboard Shortcuts: opens a dialog showing the most important sub-set of keyboard shortcuts specific to Design Space (other shortcuts and modifiers are also listed throughout these [Feature Specs](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-1.-Outline)).  
+- Keyboard Shortcuts: opens a dialog showing the most important sub-set of keyboard shortcuts specific to Design Space (other shortcuts and modifiers are also listed throughout these Feature Specs).  
 - Design Space Introduction: brings up the introduction dialog consisting of 8 screens for new users to navigate through.  This dialog only comes up the very first time you enter Design Space (or whenever you delete your preferences) but you can access it anytime via this command.  
   
