@@ -1,5 +1,5 @@
 # Alignment Panel 
-|\* **Note**: test all layer types in scenarios below; pixel, vector, type, empty, adjustment, mask, group, artboard, background.|   
+| \* **Note**: test all layer types in scenarios below; pixel, vector, type, empty, adjustment, mask, group, artboard, background. |   
 ### Canvas Interactions
 - Distribute Horizontal Center and Distribute Vertical Center (Same as standard PS) : 
     * Icon (both horizontal and vertical center) should be disabled if 2 or less layers are selected 
