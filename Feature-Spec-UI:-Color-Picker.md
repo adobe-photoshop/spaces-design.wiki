@@ -11,11 +11,13 @@
 
 
 ### Modifiers 
-- If the color picker is open and "Esc" is hit, the color picker should close. 
+- If the color picker is open and no field has focus, hitting "Esc" will close the color picker but retain focus (blue highlight; Tab will tab to next attribute, Enter will re-open the color picker). 
 
 - When any input field in the color picker is changed, "Enter" commits the value and updates the color value in all fields of the color picker in order to reflect the new rgba value.
 
 - When the color picker is open, "Tab" should tab through all the inputs in the picker in this order -- rgba, R, G, B, H, S, B, Opacity, and then back to rgba. 
+
+- Arrow up/down will cycle through color modes (rgb(0,0,0), #000000, black, etc).   
 
 - Clicking outside of the color picker when it is open should close it. 
 
