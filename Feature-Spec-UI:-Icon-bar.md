@@ -2,7 +2,7 @@
 * The icon bar is the tall-and-thin panel at the right edge of the screen.
 * The icon bar is only visible when the UI is NOT in single-column mode (`Window > Single-Column Mode`).
 * When a document is open, the icon bar has two icons up top that correspond to the visibility of the properties column and the layers/libraries column.
-* The icon bar always has a bottom icon to return to standard Photoshop icon, even in [No Doc State](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-15.-No-Doc).
+* The icon bar always has a bottom icon to return to standard Photoshop icon, even in [No Doc State](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-No-Doc).
 * The top icons should be active (blue) iff their corresponding panel is expanded. The bottom PS icon should always be enabled but inactive.
 * The tooltips of the top two icons should indicate that the column will be expanded or collapsed according to its current state.
 
