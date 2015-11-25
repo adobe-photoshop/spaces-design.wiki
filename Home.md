@@ -22,7 +22,7 @@
 [[Effects|Feature-Spec-Panel:-Effects]]  
 [[Export|Feature-Spec-Panel:-Export]]  
 [[Layers|Feature-Spec-Panel:-Layers]]  
-[[CC Libraries|Feature-Spec-Panel:-CC-Libraries]]  
+[[Libraries|Feature-Spec-Panel:-Libraries]]  
 
 ## Interface
 
