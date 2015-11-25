@@ -6,7 +6,7 @@
 - **Unsupported Documents** Those that are unsupported or contain unsupported layers (3D, video, non-RGB color modes such as CMYK, etc) will display a red exclamation to the left of the document name.  
   
 ### Search icon:  
--  Clicking this icon will bring up the search dialog (same behavior as [Search menu command](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-16.-Menu-Walk#edit-))
+-  Clicking this icon will bring up the search dialog (same behavior as [Search menu command](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Menu-Walk#edit-))
   
 ### Mask Mode icon:  
 - The Vector Mask mode in Design Space allows users to create/edit/delete vector masks on Text, Group, Artboard, Smart Objects or Pixel layers. 
