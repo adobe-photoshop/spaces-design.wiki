@@ -37,58 +37,58 @@
 - (Mac) Start Dictation...: has nothing to do with Design Space (Mac OS thingy, just ignore).  
   
 ### Layer >  
-- Combine > Union:  
-- Combine > Subtract:  
-- Combine > Intersect:  
-- Combine > Difference:  
-- Transform > Rotate 180˚:  
-- Transform > Rotate Left:
-- Transform > Rotate Right:  
-- Duplicate Selection (Cmd/Ctrl + J):  
-- Create New Artboard (Cmd/Ctrl + B):  
-- New Artboard >:  
+- Combine > Union:  behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Combine > Subtract:  behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Combine > Intersect:  behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Combine > Difference:  behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Transform > Rotate 180˚: performs rotation on selected layers  
+- Transform > Rotate Left: performs rotation on selected layers  
+- Transform > Rotate Right: performs rotation on selected layers    
+- Duplicate Selection (Cmd/Ctrl + J): makes a duplicate of selected layers, duplicate layer(s) is placed above original layer(s) 
+- Create New Artboard (Cmd/Ctrl + B):  creates a new pre-defined artboard to the right of any existing artboard(s) (1080 x 1960)
+- New Artboard >:  creates a new artboard from [template](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI%3A-No-Doc#templates)
   
 ### Arrange >  
-- Distribute Objects > Horizontally:  
-- Distribute Objects > Vertically:
-- Align Objects > Left:  
-- Align Objects > Center:  
-- Align Objects > Right:  
-- Align Objects > Top:  
-- Align Objects > Middle:  
-- Align Objects > Bottom:  
-- Flip Horiztonal (Cmd/Ctrl + /):  
-- Flip Vertical (Alt + Cmd/Ctrl + /):  
-- Swap Position (Alt + Shift + Cmd/Ctrl + /):  
-- Show (Cmd/Ctrl + ,):  
-- Hide (Alt + Cmd/Ctrl + ,):  
-- Lock (Cmd/Ctrl + L):  
-- Unlock (Alt + Cmd/Ctrl + L):  
-- Group (Cmd/Ctrl + G):  
-- Ungroup (Shift + Cmd/Ctrl + G):  
-- Bring to Front (Shift + Cmd/Ctrl + ]):  
-- Bring Forward (Cmd/Ctrl + ]):  
-- Send Backward (Cmd/Ctrl + [):  
-- Send to Back (Shift + Cmd/Ctrl + [):  
+- Distribute Objects > Horizontally: behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Distribute Objects > Vertically: behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Align Objects > Left:  behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Align Objects > Center:  behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Align Objects > Right:  behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Align Objects > Top:  behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Align Objects > Middle:  behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Align Objects > Bottom:  behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Flip Horiztonal (Cmd/Ctrl + /):  behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Flip Vertical (Alt + Cmd/Ctrl + /):  behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Swap Position (Alt + Shift + Cmd/Ctrl + /):  behavior is the same as [Alignment panel icon](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel%3A-Alignment#alignment-panel)  
+- Show (Cmd/Ctrl + ,):  turns visibility on for selected layer(s), layer icon should update accordingly  
+- Hide (Alt + Cmd/Ctrl + ,):  turns visibility off for selected layer(s), layer icon should update accordingly
+- Lock (Cmd/Ctrl + L):  locks selected layer(s) for on-canvas editing (editing still available via panels), layer icon should update accordingly  
+- Unlock (Alt + Cmd/Ctrl + L):  unlocks selected layer(s) for on-canvas editing (editing still available via panels), layer icon should update accordingly  
+- Group (Cmd/Ctrl + G):  creates a group from selected layers, layers panel should update accordingly    
+- Ungroup (Shift + Cmd/Ctrl + G):  ungroups selected group or layer that is nested within a group or artboard  
+- Bring to Front (Shift + Cmd/Ctrl + ]):  moves selected layer(s) to the top of the layer stack  
+- Bring Forward (Cmd/Ctrl + ]): moves selected layer(s) up the layer stack by one  
+- Send Backward (Cmd/Ctrl + [):  moves selected layer(s) down the layer stack by one   
+- Send to Back (Shift + Cmd/Ctrl + [): moves selected layer(s) to the bottom of the layer stack    
   
 ### View >  
-- Zoom In (Cmd/Ctrl + +):  
-- Zoom Out (Cmd/Ctrl + -):  
-- Fit to Window (Cmd/Ctrl + 0):  
-- Actual Size (Cmd/Ctrl + 1):  
-- Zoom to Selection (Cmd/Ctrl + 2):  
-- Center Selection (Cmd/Ctrl + 3):  
-- Show Guides (Cmd/Ctrl + ;):
-- Show Smart Guides (Alt + Shift + Cmd/Ctrl + ;):  
-- Clear Guides:  
+- Zoom In (Cmd/Ctrl + +):  increases the zoom percentage (shown at bottom of toolbar), will center on selected layers  
+- Zoom Out (Cmd/Ctrl + -):  decreases the zoom percentage (shown at bottom of toolbar), will center on selected layers  
+- Fit to Window (Cmd/Ctrl + 0):  centers and sets zoom to fit work area bordered by panels  
+- Actual Size (Cmd/Ctrl + 1):  centers and sets zoom level to 100%  
+- Zoom to Selection (Cmd/Ctrl + 2):  centers and sets zoom to fit selection to work area bordered by panels  
+- Center Selection (Cmd/Ctrl + 3):  centers selected layer(s) based on work area, zoom level is unaffected    
+- Show Guides (Cmd/Ctrl + ;):  when checked, reveals guides (both document and artboard), when unchecked, guides are hidden.  Note: this must be checked in order to create guides.
+- Show Smart Guides (Alt + Shift + Cmd/Ctrl + ;):  reveals standard Photoshop smart guides (when selecting or moving layers with Cmd/Ctrl modifier)  
+- Clear Guides:  removes all document and artboard guides  
   
 ### Window >  
 - Return to Standard Photoshop (mac- Ctrl + Cmd + \`)(win- Alt + Ctrl + \`): 
-- Pin Toolbar:  
-- Single-Column Mode:  
-- Next Document (Cmd/Ctrl + `):  
-- (Win) Minimize (Ctrl + M):  
-- Previous Document: 
+- Pin Toolbar:  when checked, all tools will be shown, when unchecked only the active tool will be shown
+- Single-Column Mode:  when enabled, puts all panels into one column  
+- Next Document (Cmd/Ctrl + `):  will set the next open document into focus (frontmost)  
+- (Win) Minimize (Ctrl + M):  minimizes the size of the app window
+- Previous Document:  will set the previous open document into focus (frontmost) 
 - _Open Document List_: this is a list that will dynamically populate based on files you have open.  The file names of the open files will appear in this list. Clicking on one of them will set that document to be the active frontmost document.  
   
 ### Help >  
