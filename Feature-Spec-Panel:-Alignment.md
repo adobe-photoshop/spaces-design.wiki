@@ -1,36 +1,61 @@
 # Alignment Panel  
 ### Canvas Interactions
 - Distribute Horizontal Center and Distribute Vertical Center (Same as standard PS) : 
-    > Icon (both horizontal and vertical center) should be disabled if 2 or less layers are selected 
-    > If 3 or more layers are selected + horizontal center icon is clicked, the layers should distribute horizontally evenly within the bounding box of all the selected items. 
-    > If 3 or more layers are selected + vertical center icon is clicked, the layers should distribute vertically evenly within the bounding box of all the selected items.
+    * Icon (both horizontal and vertical center) should be disabled if 2 or less layers are selected 
+    * If 3 or more layers are selected + horizontal center icon is clicked, the layers should distribute horizontally evenly within the bounding box of all the selected items. 
+    * If 3 or more layers are selected + vertical center icon is clicked, the layers should distribute vertically evenly within the bounding box of all the selected items.
 
 - Align Left Edges, Align Horizontal Center, Align Top Edges, Align Vertical Center (should behave the same as standard PS):
-   > Icon for these given behaviors should be disabled if 1 or no layers are selected. 
-   > If 2 or more layers are selected + the given icon is clicked, the layers should align to named boundary or point 
+   * Icon for these given behaviors should be disabled if 1 or no layers are selected. 
+   * If 2 or more layers are selected + the given icon is clicked, the layers should align to named boundary or point 
 
 - Width and Height: 
-   > If one layer is selected, the W input should correspond to the width of the bounding box and the H input should correspond to the height of the bounding box. 
-   > If multiple items are selected and do not have the same value for all of these properties, the inputs will show a mixed state. 
+   * If one layer is selected, the W input should correspond to the width of the bounding box and the H input should correspond to the height of the bounding box. 
+   * If multiple items are selected and do not have the same value for all of these properties, the inputs will show a mixed state. 
+
+- Proportional Lock Icon: 
+   * Icon always enabled if layer is selected.
+   * When locked, the ratio of width to height is always maintained, no matter the size changes to the layer.
+   * When unlocked, the height and width do not maintain a constant ratio when size changes 
 
 - X and Y: 
-  > If one layer is selected, the X and Y inputs by default should correspond to the top-left corner of the layer. If the selected reference point is not the top-left corner, then the X and Y inputs are the coordinates of the currently selected reference point with relation to the canvas. 
-  > If multiple layers are selected and do not have the same value for all of these properties, the inputs will show a mixed state. 
+  * If one layer is selected, the X and Y inputs by default should correspond to the top-left corner of the layer. If the selected reference point is not the top-left corner, then the X and Y inputs are the coordinates of the currently selected reference point with relation to the canvas. 
+  * If multiple layers are selected and do not have the same value for all of these properties, the inputs will show a mixed state. 
 
 - Unite Shape, Subtract Shape, Intersect Shape, Difference Shape execute the given operation on selected vector items on the canvas (should behave the same as standard PS). The result of any of these operations is a single vector object.  
 
 - Flip Horizontal and Flip Vertical (should behave the same as standard PS): 
-  > If no layers are selected, both icons are disabled. 
-  > If one or more layers are selected, both icons are enabled. 
-  > Flip horizontal should mirror the image to the vertical axis -- interchanges the left and right parts of the image. Flip vertical should mirror the image to the horizontal axis -- interchanges the top and bottom parts of the image. 
+  * If no layers are selected, both icons are disabled. 
+  * If one or more layers are selected, both icons are enabled. 
+  * Flip horizontal should mirror the image to the vertical axis -- interchanges the left and right parts of the image. Flip vertical should mirror the image to the horizontal axis -- interchanges the top and bottom parts of the image. 
 
 - Swap:  
+  * If more or less than 2 layers are selected, the icon is disabled. 
+  * When 2 layers are selected, the icon is enabled. When icon is clicked, the selected layers trade positions and each takes the y coordinate of the other layer.
+
+- Transform: 
+   * Only active when 1 or more layers are selected. When active, the the numerical input given is the degree change clockwise that the bounding box will rotate. 
+
+- Reference Point Tool: 
+   * Always active. Default is top-left.
+   * When the reference point is changed, this serves as the anchor point around which a layer's height and width will be changed with relation to.  If the reference point is: 
+     - Top-Left: Width change -- only the right side of the layer will move. Height change -- only the bottom side of the layer bounding box will move 
+     - Top-Center: Width change -- both the right and left sides of the layer will move equally. Height change -- only the bottom side of the layer bounding box will move. 
+     - Top-Right: Width change -- only the left side of the layer will move. Height change -- only the bottom side of the layer bounding box will move
+     - Middle-Left: Width change -- only the right side of the layer will move. Height change -- both the top and bottom sides of the layer bounding box will move
+     - Middle-Center: Width change -- both the right and left sides of the layer will move equally. Height change -- both the top and bottom sides of the layer bounding box will move
+     - Middle-Right: Width change -- only the left side of the layer will move. Height change -- both the top and bottom sides of the layer bounding box will move
+     - Bottom-Left: Width change -- only the right side of the layer will move. Height change -- only the top side of the layer bounding box will move. 
+     - Bottom-Center: Width change -- both the right and left sides of the layer will move equally. Height change -- only the top side of the layer bounding box will move. 
+
+
 
 ### Modifiers 
 - Shift + arrow up/down: will increment/decrement the value by 10 for Width, Height, X and Y
 - Shift + arrow up/down: will increment/decrement the value in the Rotation field by 15  
 - Tab will set focus to the next field
 - Shift + Tab will set focus to the previous field
+- Shift + dragging an anchor point: Sets proportional lock during the transformation as long as Shift is held 
 
 ### Panel Interactions
 - The Transform panel is part of the Properties column. When the Properties column is expanded, the Transform column is always visible. 
@@ -126,6 +151,3 @@ Three or more Groups
 
 
 - Swapping two layers that reside in different artboards will affect the layers panel stacking order (layers will swap positions in the layers panel as well as on canvas across artboards)
-
-- The Proportional Lock has 2 states: locked and unlocked. 
-When locked, the icon should appear as a chain link and changing width or height also changes the other proportionally. The lock does not affect transforms that occur on canvas
