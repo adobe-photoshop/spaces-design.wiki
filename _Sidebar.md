@@ -34,7 +34,7 @@
 
 [[Layers|Feature-Spec-Panel:-Layers]]
 
-[[CC Libraries|Feature-Spec-Panel:-Libraries]]
+[[CC Libraries|Feature-Spec-Panel:-CC-Libraries]]
 
 ## Interface
 
