@@ -27,7 +27,7 @@ Welcome to the Design Space wiki!
 * [[Effects|Feature-Spec-Panel:-Effects]]
 * [[Export|Feature-Spec-Panel:-Export]]
 * [[Layers|Feature-Spec-Panel:-Layers]]
-* [[CC Libraries|Feature-Spec-Panel:-Libraries]]
+* [[CC Libraries|Feature-Spec-Panel:-CC-Libraries]]
 
 ## Interface
 
