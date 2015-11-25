@@ -13,9 +13,9 @@ In general, the layers panel should mirror the standard layers panel in Photosho
 * Type icons have warning badges and styling if either the layer has missing fonts or requires reflow. Broken smart objects have warning badges and styling as well.
 * Double-click a type, vector and smart-object layer ICON to edit that layer.
 
-# Groups
-* Click a group layer's icon to collapse or expand the group.
-* Option-click a group layer's icon to expand or collapse all descendants.
+# Groups/Artboards
+* Click a group or artboard's layer icon to collapse or expand the group/artboard.
+* Option-click a group or artboard's layer icon to expand or collapse all descendants.
 
 # Reordering
 * Drag one or more selected layers and drop them above or below another layer (or "on" a group layer) to reorder the selected layers.
@@ -25,3 +25,6 @@ In general, the layers panel should mirror the standard layers panel in Photosho
 * Drop layers anywhere in the layers panel beneath the bottom layer to position the selected layers at the bottom of the index. (This has been a source of bugs in the past, especially in the presence of background layers.)
 * There is a maximum group depth of 9.
 * Artboards can't be dropped inside of groups.
+
+# Modifiers/shortcuts
+* refer to [Layer menu commands](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI%3A-Menu-Walk#layer-) and [Arrange menu commands](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI%3A-Menu-Walk#arrange-) for shortcuts that can be applied to selected layer(s).
