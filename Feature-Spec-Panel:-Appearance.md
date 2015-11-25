@@ -22,7 +22,16 @@
   * Fill color swatch, fill blend mode, fill opacity, fill toggle 
   * Stroke color swatch, stroke thickness, stroke positioning (outside/center/inside), stroke toggle 
   * Radius input and radius slider (unless it has been rotated)
-- When an ellipse layer or shape layer (product from the pen tool), the contextual properties visible in the panel are: 
+
+- When an ellipse layer or shape layer (product from the pen tool) is selected, the contextual properties visible in the panel are: 
   * Fill color swatch, fill blend mode, fill opacity, fill toggle 
   * Stroke color swatch, stroke thickness, stroke positioning (outside/center/inside), stroke toggle 
+
+- When a text layer, the contextual properties visible in the panel are: 
+  * Set Text Color, blend mode, opacity, Typeface, size, font weight, alignment icons (4), Letter Spacing, Line Spacing.
+
+- When a group, artboard, pixel layer or smart object is selected, the contextual properties visible in the panel are: 
+  * Fill color swatch should be disabled, blend mode (Pass Through for group and artboard layers), opacity.
+
+- See [Color Picker](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Color-Picker) for applying fill and stroke.
  
