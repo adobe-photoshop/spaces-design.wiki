@@ -20,7 +20,7 @@
    * If multiple items are selected and do not have the same value for all of these properties, the inputs will show a mixed state. 
 
 - Proportional Lock Icon: 
-   * Icon always enabled if layer is selected.
+   * Icon always display state (locked/unlocked) if layer is selected. Icon will not be visible when nothing is selected.  
    * When locked, the ratio of width to height is always maintained, no matter the size changes to the layer.
    * When unlocked, the height and width do not maintain a constant ratio when size changes 
 
