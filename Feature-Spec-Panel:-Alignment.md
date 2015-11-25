@@ -1,10 +1,29 @@
 # Alignment Panel  
 ### Canvas Interactions
-- Distribute Horizontal Center and Distribute Vertical Center: Given at least 3 items, distribute evenly within the bounding box of all selected items (should behave the same as standard PS)  
-- Align Left Edges, Align Horizontal Center, Align Top Edges, Align Vertical Center: Given at least 2 items, align to named boundary or point (should behave the same as standard PS)   
-- Width, Height, X, and Y display the corresponding value to the select item on the canvas. If multiple items are selected and do not have the same value for any of these properties, will show mixed state  
+- Distribute Horizontal Center and Distribute Vertical Center (Same as standard PS) : 
+    > Icon (both horizontal and vertical center) should be disabled if 2 or less layers are selected 
+    > If 3 or more layers are selected + horizontal center icon is clicked, the layers should distribute horizontally evenly within the bounding box of all the selected items. 
+    > If 3 or more layers are selected + vertical center icon is clicked, the layers should distribute vertically evenly within the bounding box of all the selected items.
+
+- Align Left Edges, Align Horizontal Center, Align Top Edges, Align Vertical Center (should behave the same as standard PS):
+   > Icon for these given behaviors should be disabled if 1 or no layers are selected. 
+   > If 2 or more layers are selected + the given icon is clicked, the layers should align to named boundary or point 
+
+- Width and Height: 
+   > If one layer is selected, the W input should correspond to the width of the bounding box and the H input should correspond to the height of the bounding box. 
+   > If multiple items are selected and do not have the same value for all of these properties, the inputs will show a mixed state. 
+
+- X and Y: 
+  > If one layer is selected, the X and Y inputs by default should correspond to the top-left corner of the layer. If the selected reference point is not the top-left corner, then the X and Y inputs are the coordinates of the currently selected reference point with relation to the canvas. 
+  > If multiple layers are selected and do not have the same value for all of these properties, the inputs will show a mixed state. 
+
 - Unite Shape, Subtract Shape, Intersect Shape, Difference Shape execute the given operation on selected vector items on the canvas (should behave the same as standard PS). The result of any of these operations is a single vector object.  
-- Flip Horizontal and Flip Vertical (should behave the same as standard PS)  
+
+- Flip Horizontal and Flip Vertical (should behave the same as standard PS): 
+  > If no layers are selected, both icons are disabled. 
+  > If one or more layers are selected, both icons are enabled. 
+  > Flip horizontal should mirror the image to the vertical axis -- interchanges the left and right parts of the image. Flip vertical should mirror the image to the horizontal axis -- interchanges the top and bottom parts of the image. 
+
 - Swap:  
 
 ### Modifiers 
