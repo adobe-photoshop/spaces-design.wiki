@@ -1,4 +1,5 @@
-# Alignment Panel  
+# Alignment Panel 
+|\* **Note**: test all layer types in scenarios below; pixel, vector, type, empty, adjustment, mask, group, artboard, background.|   
 ### Canvas Interactions
 - Distribute Horizontal Center and Distribute Vertical Center (Same as standard PS) : 
     * Icon (both horizontal and vertical center) should be disabled if 2 or less layers are selected 
@@ -20,7 +21,7 @@
    * If multiple items are selected and do not have the same value for all of these properties, the inputs will show a mixed state. 
 
 - Proportional Lock Icon: 
-   * Icon always display state (locked/unlocked) if layer is selected. Icon will not be visible when nothing is selected.  
+   * Icon always display state (locked/unlocked) with selected layer(s). Icon will not be visible when nothing is selected.  
    * When locked, the ratio of width to height is always maintained, no matter the size changes to the layer.
    * When unlocked, the height and width do not maintain a constant ratio when size changes 
 
@@ -28,7 +29,7 @@
   * If one layer is selected, the X and Y inputs by default should correspond to the top-left corner of the layer. If the selected reference point is not the top-left corner, then the X and Y inputs are the coordinates of the currently selected reference point with relation to the canvas. 
   * If multiple layers are selected and do not have the same value for all of these properties, the inputs will show a mixed state. 
 
-- Unite Shape, Subtract Shape, Intersect Shape, Difference Shape execute the given operation on selected vector items on the canvas (should behave the same as standard PS). The result of any of these operations is a single vector object.  
+- Unite Shape, Subtract Shape, Intersect Shape, Difference Shape execute the given operation on selected vector items on the canvas (should behave the same as standard PS). The result of any of these operations is a single vector object.  (selections including masks combine incorrectly, [issue #3163](https://github.com/adobe-photoshop/spaces-design/issues/3163))
 
 - Flip Horizontal and Flip Vertical (should behave the same as standard PS): 
   * If no layers are selected, both icons are disabled. 
@@ -52,22 +53,20 @@
      - Middle-Center: Width change -- both the right and left sides of the layer will move equally. Height change -- both the top and bottom sides of the layer bounding box will move
      - Middle-Right: Width change -- only the left side of the layer will move. Height change -- both the top and bottom sides of the layer bounding box will move
      - Bottom-Left: Width change -- only the right side of the layer will move. Height change -- only the top side of the layer bounding box will move. 
-     - Bottom-Center: Width change -- both the right and left sides of the layer will move equally. Height change -- only the top side of the layer bounding box will move. 
-
-
+     - Bottom-Center: Width change -- both the right and left sides of the layer will move equally. Height change -- only the top side of the layer bounding box will move.  
 
 ### Modifiers 
-- Shift + arrow up/down: will increment/decrement the value by 10 for Width, Height, X and Y
+- Shift + arrow up/down: will increment/decrement the value by 10 for Width, Height, X and Y  
 - Shift + arrow up/down: will increment/decrement the value in the Rotation field by 15  
-- Tab will set focus to the next field
-- Shift + Tab will set focus to the previous field
-- Shift + dragging an anchor point: Sets proportional lock during the transformation as long as Shift is held 
+- Tab will set focus to the next field  
+- Shift + Tab will set focus to the previous field  
+- (on-canvas) Shift + dragging an anchor point: Sets proportional lock during the transformation as long as Shift is held  
+- (on-canvas) Alt + dragging an anchor point resizes from the center
 
 ### Panel Interactions
 - The Transform panel is part of the Properties column. When the Properties column is expanded, the Transform column is always visible. 
 - When no layer or artboard is selected, the Transform panel remains visible. The text inputs and buttons in the Transform panel should be disabled, except for the reference tool
-- The Reference tool is always enabled
-- When no layer or artboard is selected, the Transform panel remains visible. The text inputs and buttons in the Transform panel should be disabled, except for the Reference tool
+- The Reference tool is always enabled  
 - The enabled components in the Transform panel depend on the selected items.
 
 ***
