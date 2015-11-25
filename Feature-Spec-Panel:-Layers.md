@@ -1,3 +1,6 @@
+
+<img width="250" alt="screen shot 2015-11-25 at 12 25 43 pm" src="https://cloud.githubusercontent.com/assets/118264/11408696/b0b91320-936f-11e5-86f1-a0a330b69f46.png">
+
 # Basic Operation
 
 In general, the layers panel should mirror the standard layers panel in Photoshop, though some interactions differ slightly and not all interactions from the standard Photoshop layers panel are available in the Design Space panel. 
