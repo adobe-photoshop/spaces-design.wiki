@@ -26,6 +26,8 @@
 
 - Clicking the "Search Adobe Stock" icon at the bottom right of the libraries panel will open the [Adobe Stock](https://stock.adobe.com/) web page.
 
+- Clicking on the CC icon at the bottom right will force sync local and cloud libraries.
+
 #### Asset Interactions
 
 - If the library is clicked on (anywhere except the preview), the row should become highlighted, and three icons should show up to the right of the name (Send link, View on website, and Delete). If the name is clicked again, the row should de-select and the icons should go away. 
@@ -42,18 +44,18 @@
 
 - Creation: If a shape/text layer is selected and has a fill or stroke (shape layer does not have stroke color), there should be icons at the bottom of the libraries panel that indicate this -- "Add Fill Color" and "Add Stroke Color". If these icons are active, clicking on either should create a new Color with the corresponding color in the preview and the hex value of the color.
 
-- Apply: If a shape/text layer is selected and the color swatch of a color asset is clicked on, the shape/text should take the color of the swatch.
-
+- Apply: If a shape/text layer is selected and the color swatch of a color asset is clicked on, the shape/text will apply the color of the swatch to it's Fill.  
+ 
 
 ##### Color Theme
 
 - Creation: not supported in Design Space. (Currently Color Theme can be only created from the "Adobe Capture" app.)
 
-- Apply: If a shape/text layer is selected and the color swatch of a color asset is clicked on, the shape/text should take the color of the swatch.
+- Apply: If a shape/text layer is selected and the color swatch of a color asset is clicked on, the shape/text will apply the color of the swatch to it's Fill.  
 
 ##### Character Style
 
-- Creation: If a text layer is selected, the "Add Character Style" icon at the bottom of the libraries panel will be active. Clicking the icon will create a new Character Style with the properties of font, color, size, and leading.
+- Creation: If a text layer is selected, the "Add Character Style" icon at the bottom of the libraries panel will be active. Clicking the icon will create a new Character Style with the properties of font, color, size, and spacing.
 
 - Apply: If a text layer is selected and the user clicks the preview of a Character Style, the font, color, size, and leading will apply to this layer. 
 
@@ -70,13 +72,15 @@
   - When a layer is selected (except for Library-Linked smart object - LLSO, which is indicated by a cloud icon in the layers panel), the "Add Graphic" icon at the bottom of the libraries panel will be active. Clicking the icon will create a Graphic for the selected layer. After creating a new Graphic, if the selected layer is a smart object, it will turn into a Library-Linked smart object, and the icon should be disabled.
   - when multiple layers are selected, the "Add Graphic" icon will be active regardless whether there is Library-Linked smart object amongst them.
   - The user is also able to create a new graphic by dragging the selected layer(s) from the layers panel to the libraries panel. If there is only one selected layer and the layer is a Library-Linked smart object, a new graphic will not be created.
+  - If the selection includes a LLSO, the Add Graphic icon will be greyed out (disabled).
 
 - Edit
   - Double clicking on a graphic's preview will open the graphic in a new document for edit. Changes to the document will be updated to the graphic when the document is saved. Only PSD is supported in Design Space. 
-    - If a Graphic is editable in Design Space, mouse over its preview will show text "Double click to edit". Otherwise, the text will be "Not editable in this app".
+    - If a Graphic is editable in Design Space, mouse over its preview will reveal tooltip text "Double click to edit". Otherwise, the text will be "Not editable in this app".
   - The user can also edit a graphic by double clicking the layer on the canvas or the layers panel (it must be a Library-Linked smart object). 
 
 - Apply: The user is able to preview of a graphic, drag it to the canvas, and have the graphic be placed on the canvas as a new layer. This layer will take the name of the graphics and is a Library-Linked smart object, therefore will have the corresponding icon next to its name in the layers panel. 
+  - Alt/option + dragging an asset from Libraries onto the canvas will add the original asset (expanded with original layers if more than one).  This places it as a non-LLSO.
 
 ##### Brush
 
