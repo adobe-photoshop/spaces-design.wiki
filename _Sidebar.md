@@ -1,6 +1,3 @@
-
-Welcome to the Design Space wiki!
-
 # Development
 
 [[Architecture|Design-Space-Architecture]]
