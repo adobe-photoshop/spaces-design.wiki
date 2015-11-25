@@ -21,13 +21,14 @@ In general, the layers panel should mirror the standard layers panel in Photosho
 * Option-click a group or artboard's layer icon to expand or collapse all descendants.
 
 # Reordering
-* Drag one or more selected layers and drop them above or below another layer (or "on" a group layer) to reorder the selected layers.
+* Drag one or more selected layers and drop them above or below another layer (or "on" a group/artboard layer) to reorder the selected layers.
 * When dropping a set of selected layers, their relative order should be preserved.
-* When dropping on a group, the dropped layers should appear at the top of the index.
-* Dropping on a closed group should work identically to dropping on an expanded group layer.
+* When dropping on a group/artboard, the dropped layers should appear at the top of the index.
+* Dropping on a closed group/artboard should work identically to dropping on an expanded group/artboard layer.
 * Drop layers anywhere in the layers panel beneath the bottom layer to position the selected layers at the bottom of the index. (This has been a source of bugs in the past, especially in the presence of background layers.)
 * There is a maximum group depth of 9.
 * Artboards can't be dropped inside of groups.
+* Layers dropped into an artboard from another artboard or layer position outside any artboard will adjust or auto-position the layer on canvas to be within or partially within the artboard bounds.
 
 # Modifiers/shortcuts
 * refer to [Layer menu commands](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI%3A-Menu-Walk#layer-) and [Arrange menu commands](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI%3A-Menu-Walk#arrange-) for shortcuts that can be applied to selected layer(s).
