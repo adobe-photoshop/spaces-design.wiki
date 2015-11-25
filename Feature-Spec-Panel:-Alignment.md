@@ -5,9 +5,15 @@
     * If 3 or more layers are selected + horizontal center icon is clicked, the layers should distribute horizontally evenly within the bounding box of all the selected items. 
     * If 3 or more layers are selected + vertical center icon is clicked, the layers should distribute vertically evenly within the bounding box of all the selected items.
 
-- Align Left Edges, Align Horizontal Center, Align Top Edges, Align Vertical Center (should behave the same as standard PS):
+- Align Left Edges, Align Right Edges, Align Horizontal Center, Align Vertical Center, Align Top Edges, Align Bottom Edges (should behave the same as standard PS):
    * Icon for these given behaviors should be disabled if 1 or no layers are selected. 
-   * If 2 or more layers are selected + the given icon is clicked, the layers should align to named boundary or point 
+   * If 2 or more layers are selected + the given icon is clicked, the layers should align to the named boundary.
+       - Align Left: The left sides of all selected layers should be lined up against the left side of the bounding box. 
+       - Align Right: The right sides of all selected layers should be lined up against the right side of the bounding box. 
+       - Align Horizontal Center: The horizontal centers of all layers should be along the same vertical line, which is drawn through the vertical midpoint of the bounding box. 
+       - Align Vertical Center: The vertical centers of all layers should be along the same horizontal line, which is drawn through the horizontal midpoint of the bounding box. 
+       - Align Top: The top sides of all selected layers should be lined up against the top side of the bounding box. 
+       - Align Bottom: The bottom sides of all selected layers should be lined up against the bottom side of the bounding box.       
 
 - Width and Height: 
    * If one layer is selected, the W input should correspond to the width of the bounding box and the H input should correspond to the height of the bounding box. 
