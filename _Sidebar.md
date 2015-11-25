@@ -34,7 +34,7 @@
 
 [Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Layers)
 
-[Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Libraries)
+[CC Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Libraries)
 
 ## Interface
 
