@@ -1,55 +1,56 @@
+
 Welcome to the Design Space wiki!
 
 # Development
 
-[Architecture](https://github.com/adobe-photoshop/spaces-design/wiki/Design-Space-Architecture)
+[[Architecture|Design-Space-Architecture]]
 
-[Development Setup](https://github.com/adobe-photoshop/spaces-design/wiki/Design-Space-Development-Setup)
+[[Development Setup|Design-Space-Development-Setup]]
 
-[Webpack Guide](https://github.com/adobe-photoshop/spaces-design/wiki/Webpack-Dev-Guide)
+[[Webpack Guide|Webpack-Dev-Guide]]
 
-[Dev Tools Snippets](https://github.com/adobe-photoshop/spaces-design/wiki/DevTools-Snippets)
+[[Dev Tools Snippets|DevTools-Snippets]]
 
 # Feature Specs
 
 ## Tools
 
-[Select](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Select)
+[[Select|Feature-Spec-Tool:-Select]]
 
-[Rectangle, Ellipse](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Rectangle,-Ellipse)
+[[Rectangle, Ellipse|Feature-Spec-Tool:-Rectangle,-Ellipse]]
 
-[Pen](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Pen)
+[[Pen|Feature-Spec-Tool:-Pen]]
 
-[Type](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Type)
+[[Type|Feature-Spec-Tool:-Type]]
 
-[Sampler](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Tool:-Sampler)
+[[Sampler|Feature-Spec-Tool:-Sampler]]
 
 ## Panels
 
-[Alignment](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Alignment)
+[[Alignment|Feature-Spec-Panel:-Alignment]]
 
-[Appearance](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Appearance)
+[[Appearance|Feature-Spec-Panel:-Appearance]]
 
-[Effects](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Effects)
+[[Effects|Feature-Spec-Panel:-Effects]]
 
-[Export](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Export)
+[[Export|Feature-Spec-Panel:-Export]]
 
-[Layers](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Layers)
+[[Layers|Feature-Spec-Panel:-Layers]]
 
-[CC Libraries](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-Panel:-Libraries)
+[[CC Libraries|Feature-Spec-Panel:-Libraries]]
 
 ## Interface
 
-[Color Picker](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Color-Picker)
+[[Color Picker|Feature-Spec-UI:-Color-Picker]]
 
-[Doc Header](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Doc-Header)
+[[Doc Header|Feature-Spec-UI:-Doc-Header]]
 
-[Icon Bar](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Icon-bar)
+[[Icon Bar|Feature-Spec-UI:-Icon-bar]]
 
-[No Doc State](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-No-Doc)
+[[No Doc State|Feature-Spec-UI:-No-Doc]]
 
-[Menus](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Menu-Walk)
+[[Menus|Feature-Spec-UI:-Menu-Walk]]
 
-[Vector Mask](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Doc-Header#mask-mode-icon)
+[[Vector Mask|Feature-Spec-UI:-Doc-Header#mask-mode-icon]]
 
-[Export Modal](https://github.com/adobe-photoshop/spaces-design/wiki/Feature-Spec-UI:-Export-Modal)
+[[Export Modal|Feature-Spec-UI:-Export-Modal]]
