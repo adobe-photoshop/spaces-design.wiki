@@ -16,6 +16,10 @@ In general, the layers panel should mirror the standard layers panel in Photosho
 * Type icons have warning badges and styling if either the layer has missing fonts or requires reflow. Broken smart objects have warning badges and styling as well.
 * Double-click a type, vector and smart-object layer ICON to edit that layer.
 
+# Layer Kinds
+
+[[List of Layer Kinds|Feature-Spec:-Layer-Kinds]]  
+
 # Groups/Artboards
 * Click a group or artboard's layer icon to collapse or expand the group/artboard.
 * Option-click a group or artboard's layer icon to expand or collapse all descendants.
