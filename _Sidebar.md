@@ -32,4 +32,8 @@
 [[No Doc State|Feature-Spec-UI:-No-Doc]]  
 [[Menus|Feature-Spec-UI:-Menu-Walk]]  
 [[Vector Mask|Feature-Spec-UI:-Doc-Header#mask-mode-icon]]  
-[[Export Modal|Feature-Spec-UI:-Export-Modal]]  
+[[Export Modal|Feature-Spec-UI:-Export-Modal]]
+
+## Components
+
+[[TextInput|Feature-Spec-UI:-TextInput]]  
