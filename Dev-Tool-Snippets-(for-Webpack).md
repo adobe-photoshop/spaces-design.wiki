@@ -9,7 +9,7 @@ This snippet will print out the command name and action descriptors of events be
 (function () {
     __LOG_UTIL__.enableAll();
 
-    __ADAPTER_DESCRIPTOR__.on("all", function (event, obj) {
+    __PS_ADAPTER__.ps.descriptor.on("all", function (event, obj) {
         __LOG_UTIL__.debug("[Descriptor]: " + event + JSON.stringify(obj, null, " ") + ";");
     });
 })();
@@ -20,7 +20,7 @@ This snippet will write out all get and play commands being sent to Photoshop, a
 
 ```javascript
 (function () {
-    var Descriptor = __ADAPTER_DESCRIPTOR__,
+    var Descriptor = __PS_ADAPTER__.ps.descriptor,
         log = __LOG_UTIL__;
 
     log.enableAll();
@@ -75,7 +75,7 @@ The following snippet will turn on classic Photoshop overlay, without switching 
 window._spacesToggled = (window._spacesToggled === undefined) ? true : window._spacesToggled;
 
 (function () {
-    var ui = __ADAPTER_UI__;
+    var ui = __PS_ADAPTER__.ps.ui;
     var flux = __FLUX_CONTROLLER__.flux;
 
     if (window._spacesToggled) {
@@ -94,7 +94,7 @@ window._spacesToggled = (window._spacesToggled === undefined) ? true : window._s
 This snippet will print out the currently selected layer's descriptor
 
 ```javascript
-var d = __ADAPTER_DESCRIPTOR__;
+var d = __PS_ADAPTER__.ps.descriptor;
 
 d.get("layer").then(function (result) { return JSON.stringify(result, null, " "); }).then(console.log.bind(console));
 ```
@@ -113,7 +113,7 @@ This snippet will print out request/response of all transform commands
  * and their results
  **/
 (function () {
-    var Descriptor = __ADAPTER_DESCRIPTOR__;
+    var Descriptor = __PS_ADAPTER__.ps.descriptor;
         log = __LOG_UTIL__;
 
     log.enableAll();
