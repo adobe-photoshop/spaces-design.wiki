@@ -10,9 +10,9 @@ Webpack builds these different files into separable modules by building a static
 
 * Type `npm install` and `bower install` to get all dependencies.
 * **RELEASE** Type `grunt compile` to compile bundle for each locale into the `build` folder
-* **DEBUG** Type `grunt dev` to compile English bundle, and keep watcher running that reacts to changes in any of the source files and rebuilds the correct module.
+* **DEBUG** Type `grunt debug` to compile English bundle, and keep watcher running that reacts to changes in any of the source files and rebuilds the correct module.
 
-> During development, you will want `grunt dev ` running in a terminal in the background.
+> During development, you will want `grunt debug` running in a terminal in the background.
 
 # Build Process
 
