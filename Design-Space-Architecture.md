@@ -4,7 +4,7 @@ To understand how Design Space will work, it is important to understand the uni-
 
 ![](http://facebook.github.io/react/img/blog/flux-diagram.png)
 
-In our case, instead of a Web API, we use Playground plugin for Photoshop. Playground plug-in allows Photoshop to display a html page within it's window, and also allows for JavaScript calls to get data out of Photoshop and make calls to execute PS functionality.
+In our case, instead of a Web API, we use Playground plugin for Photoshop. Playground plug-in allows Photoshop to display a html page within its window, and also allows for JavaScript calls to get data out of Photoshop and make calls to execute PS functionality.
 
 **It is important to first understand that the Design Space UI runs synchronously. That is, each call made will immediately try and update the UI. We will explain below how the asynchronous calls fit into this architecture.**
 
@@ -16,7 +16,7 @@ Below is a short description of each part of Flux and how it fits in the Design 
 
 React Views are components which make up the UI of Design Space. Each component is made up of HTML elements and other React components, and will have props and a state. Both props and state define characteristics of how that component will be rendered. The subtle difference being that props are defined by the creating code and state is changed by the component itself as a result of user actions. 
 
-A view can subscribe to multiple stores and build it's state from the information sent from those stores. Stores will be described in more detail later on.
+A view can subscribe to multiple stores and build its state from the information sent from those stores. Stores will be described in more detail later on.
 
 ## Action Creators
 
@@ -61,7 +61,7 @@ The document store (`src/js/stores/document.js`) holds the document state, inclu
 
 By default, a React component will update (by way of calling its `render` method) whenever its (internal) state or its (external) properties are changed. (One can also specify a `shouldComponentUpdate` routine to express fine control over whether a view should be updated.)
 
-So by whatever means, the emitted change event leads the system to require the layer UI to be update. The layer UI then pulls updated state from necessary store(s) and re-renders.
+So by whatever means, the emitted change event leads the system to require the layer UI to be updated. The layer UI then pulls updated state from necessary store(s) and re-renders.
 
 If we weren't communicating with Photoshop, this would be the end of the life cycle. However, we made an asynchronous call above to select a layer in Photoshop. There are two possible outcomes:
 
