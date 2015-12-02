@@ -16,7 +16,7 @@ Webpack builds these different files into separable modules by building a static
 
 # Build Process
 
-`grunt dev` is not that different from `grunt compile`, except it doesn't uglify the code and keeps watchers alive for less files and source files.
+`grunt debug` is not that different from `grunt compile`, except it doesn't uglify the code and keeps watchers alive for less files and source files.
 
 What happens when you type `grunt compile`? These are the tasks Grunt runs:
 
