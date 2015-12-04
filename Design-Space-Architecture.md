@@ -1,4 +1,4 @@
-Design Space runs on [React.js](http://facebook.github.io/react/), a library for building UI that is responsive to the changes in each component's state and only updates the parts of the DOM that need changing. Suggested application architecture for React is [Flux](http://facebook.github.io/react/docs/flux-overview.html) which keeps data flowing one way, avoiding the complications two-way data binding brings to bigger web apps. 
+Design Space runs on [React.js](http://facebook.github.io/react/), a library for building UI that is responsive to the changes in each component's state and only updates the parts of the DOM that need changing. Suggested application architecture for React is [Flux](https://facebook.github.io/flux/docs/overview.html) which keeps data flowing one way, avoiding the complications two-way data binding brings to bigger web apps. 
 
 To understand how Design Space will work, it is important to understand the uni-directional data flow that Flux dictates. It is nicely summarized in this picture below:
 
@@ -49,7 +49,7 @@ At this point the action creator _splits_ the request into two pieces. The first
 
 For the first case, `actions.layers.select` (in [`src/js/actions/layers.js`](https://github.com/adobe-photoshop/spaces-design/blob/master/src/js/actions/layers.js)) immediately sends an action (`events.document.SELECT_LAYERS_BY_ID`) to the dispatcher stating that layer is selected. This gets dispatched to stores with the select layer payload. The net effect here is that the rest of the Playground application state & logic is notified of this layer selection change and updates itself accordingly. More on this later.
 
-Then for the second case, the action creator uses `Space Adapter`'s `layerLib.select` (in [`Space Adapter/src/lib/layer.js`](https://github.com/adobe-photoshop/spaces-adapter/blob/master/src/lib/layer.js)) to make a Photoshop-appropriate payload which it then issues to Photoshop using `descriptor.playObject`.
+Then for the second case, the action creator uses `Space Adapter`'s `layerLib.select` (in [`Spac-Adapter/src/lib/layer.js`](https://github.com/adobe-photoshop/spaces-adapter/blob/master/src/lib/layer.js)) to make a Photoshop-appropriate payload which it then issues to Photoshop using `descriptor.playObject`.
 
 There are two possible outcomes to the asynchronous call into Photoshop. But first, let's go over how the `dispatch` call above is handled within Flux.
 
@@ -71,4 +71,4 @@ The layers action creator may send _another_ action to the dispatcher stating th
 
 ### Select layer call fails
 
-Layers action creator percolates this failure up to [FluxController](https://github.com/adobe-photoshop/spaces-design/blob/master/src/js/fluxcontroller.js), and the controller will empty the action queue, reset each action receiver and store to their original state. These will eventually bounce the UI back to its original state. 
+Layers action creator percolates this failure up to `FluxController` ([`src/js/fluxcontroller.js`](https://github.com/adobe-photoshop/spaces-design/blob/master/src/js/fluxcontroller.js)), and the controller will empty the action queue, reset each action receiver and store to their original state. These will eventually bounce the UI back to its original state. 
