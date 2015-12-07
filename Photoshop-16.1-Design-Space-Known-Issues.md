@@ -1,3 +1,8 @@
+If you have initial issues entering Photoshop Design Space, first try deleting your prefs.  The easiest way to do that is:  
+Hold down **Cmd/Ctrl + Alt + Shift** when you launch Photoshop.  You should see a dialog prompt asking you if you'd like to delete your settings file (click yes).  
+
+_**Note:** Design Space is only supported on Mac OS 10.10 or newer, Windows 8.1 (64-bit) or newer._
+
 1. Startup failure with pen tool and no doc [3329](https://github.com/adobe-photoshop/spaces-design/issues/3329)  
 If you either select the pen tool in Design Space and quit/relaunch or you have the pen tool selected and have no documents open in standard Photoshop and attempt to enter Design Space, UI will fail to load.  
 **Solution/Workaround**: Window > Return to Standard Photoshop, select a different tool and re-enter Design Space or have a document open and enter Design Space.
