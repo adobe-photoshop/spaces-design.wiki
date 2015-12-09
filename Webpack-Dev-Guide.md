@@ -59,9 +59,9 @@ Due to Webpack parsing JSON files automatically, there are no more js files that
 
 - [x] ES2015 support, currently, one of our linters fails with ES2015 code, so it needs to be updated
     - In the branch
-- [ ] Completely ditch bower for npm, no more `bower_components`
+- [x] Completely ditch bower for npm, no more `bower_components`
     - This work is done in a separate branch (`architecture/bower2npm`), but will wait until webpack is in master
-- [ ] Update React to latest, so it is bundled correctly
+- [x] Update React to latest, so it is bundled correctly
     - This work is also in `architecture/bower2npm`
 - [ ] See if we gain anything from bundling up all the files in `src/img` into the bundle.
 - [x] Support LESS loader, instead of compiling them in a separate grunt task (https://christianalfoni.github.io/react-webpack-cookbook/Loading-LESS-or-SASS.html)
