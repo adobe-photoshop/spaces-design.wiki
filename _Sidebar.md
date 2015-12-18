@@ -3,7 +3,7 @@
 [[Architecture|Design-Space-Architecture]]  
 [[Development Setup|Design-Space-Development-Setup]]  
 [[Webpack Guide|Webpack-Dev-Guide]]  
-[[Dev Tools Snippets|DevTools-Snippets]]  
+[[Dev Tools Snippets|Dev-Tool-Snippets-(For-Webpack)]]  
 
 # Feature Specs
 
