@@ -55,32 +55,23 @@ The directory `~/Source/spaces-design` now contains a local git repository with 
 $ mkdir -p /Applications/Adobe\ Photoshop\ CC\ 2015/Plug-Ins/Spaces
 $ ln -sf  ~/Sources/spaces-design /Applications/Adobe\ Photoshop\ CC\ 2015/Plug-Ins/Spaces/www
 ```
-Inside the `spaces-design` folder, you'll find a `bower.json` file that describes Design Space external runtime dependencies and a `src/` subdirectory that contains the HTML5 sources. To install the dependencies, we'll use a NodeJS application, [Bower](http://bower.io). Bower is installed using the NodeJS package manager, `npm`, which is installed along with NodeJS. To install and verify the Bower application, execute the following command:
-```
-$ npm install -g bower
-  /usr/local/bin/bower -> /usr/local/lib/node_modules/bower/bin/bower
-  <...installation log of other required packages follows...>
-$ bower --version
-  1.4.1
-```
-Depending on your setup and permissions, you may run into some trouble with `npm install -g bower`. This [link](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md) may be useful. 
+Inside the `spaces-design` folder, you'll find a `package.json` file that describes Design Space external runtime dependencies and a `src/` subdirectory that contains the HTML5 sources. To install the dependencies, we'll use the NodeJS package manager, `npm`, which is installed along with NodeJS. 
 
-With the bower application installed, we can now install the Design Space third-party dependencies:
+We can now install the third-party dependencies:
 ```
-$ bower install
-  bower spaces-adapter#~0.10.0       not-cached https://github.com/adobe-photoshop/spaces-adapter.git#~0.10.0
-  bower spaces-adapter#~0.10.0          resolve https://github.com/adobe-photoshop/spaces-adapter.git#~0.10.0
-  bower requirejs-text#~2.0.14           cached git://github.com/requirejs/text.git#2.0.14
-  bower requirejs-text#~2.0.14         validate 2.0.14 against git://github.com/requirejs/text.git#~2.0.14
-  bower bluebird#~2.9.9                  cached git://github.com/petkaantonov/bluebird.git#2.9.27
-  bower bluebird#~2.9.9                validate 2.9.27 against git://github.com/petkaantonov/bluebird.git#~2.9.9
-  <...installation log of other third-party dependencies...>
-```
-Note that if the `bower install` command above fails, the mostly likely culprit is a firewall. [See here](https://github.com/adobe-photoshop/spaces-design/wiki/Tips-for-working-with-Git-and-Github#gitbower-behind-firewalls) for instructions about how to work around the problem.
+$ npm install
 
-Once `bower install` completely successfully, there should be a new `bower_components` subdirectory with third-party libraries:
+  json-loader@0.5.4 node_modules/json-loader
+
+  expose-loader@0.7.1 node_modules/expose-loader
+
+  ... <Rest of the third party dependencies/versions and where they're installed>
 ```
-$ ls -1 bower_components/
+Note that if the `npm install` command above fails, the mostly likely culprit is a firewall. [See here](https://github.com/adobe-photoshop/spaces-design/wiki/Tips-for-working-with-Git-and-Github#gitbower-behind-firewalls) for instructions about how to work around the problem.
+
+Once you `npm install` completely successfully, there should be a new `node_modules` subdirectory with third-party libraries:
+```
+$ ls -1 node_modules/
   bluebird
   classnames
   d3
@@ -118,7 +109,7 @@ $ git status
 
 Next, we need to update the external dependencies so they match this earlier version:
 ```
-$ bower update
+$ npm update
 ```
 The Design Space team is interested in helping developers stay up-to-date with the development of Design Space and the Spaces plug-in. Soon, we'll make it possible for interested developers to sign up for a Spaces pre-release program, in which we'll provide frequent access to in-development versions of Photoshop and the Spaces plugin under a non-disclosure agreement. This will make it possible for third-party developers to stay up-to-date with Design Space development or to develop their own HTML5 applications using the most recent features provided by the Spaces plug-in. We'll make an announcement soon about this pre-release program. If you're interested, please follow [@psdesign](https://twitter.com/psdesign) on Twitter!
 
