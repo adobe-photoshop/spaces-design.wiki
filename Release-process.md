@@ -12,9 +12,25 @@ For now, we'll just use a single-branch strategy for playground-adapter. We'll v
 
 To set the version of playground-adapter, we can use bower:
 ```
-$ bower version 0.1.56
+$ npm version 0.1.56
+or simply
+$ npm version minor
+then
 $ git push origin --tags master
 ```
 This will 1) increment the version number in the bower.json file in playground-adapter; 2) create a commit tag named `v0.1.56`; and 3) push that tag to the remote repository.
 
 At some point, we should also write code to confirm at runtime that the playground plugin version is semver compatible with the playground-adapter plugin.
+
+# npm shrinkwrap
+As part of the release process, if the adapter version has changed, we must update npm-shrinkwrap to include the correct version.
+```
+Ensure modules are loaded correctly with the steady state
+$ npm install
+Force the install of the correct adapter version
+$ npm i --save adobe-photoshop/spaces-adapter.git#v1.2.0
+Re-shrinkwrap
+$ npm shrinkwrap
+$ git commit -am "Updated shrinkwrap with new spaces-adapter version"
+```
+This process can also be used to update other external dependencies that are known to work correctly.
