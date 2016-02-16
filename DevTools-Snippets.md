@@ -5,6 +5,8 @@ Instructions for installing and using snippets are [here](https://developer.chro
 ## `all-events.js`
 This snippet will print out the command name and action descriptors of events being played in native Photoshop.
 
+This option is available from menu **`Debug > Log Descriptor Events`**
+
 ```javascript
 (function () {
     var descriptor = require("adapter").ps.descriptor,
@@ -24,6 +26,8 @@ This snippet will print out the command name and action descriptors of events be
 
 ## `echo-play.js`
 This snippet will write out all get and play commands being sent to Photoshop, and their responses
+
+This option is available from menu **`Debug > Log Descriptor Events`**
 
 ```javascript
 (function () {
@@ -100,6 +104,8 @@ window._spacesToggled = (window._spacesToggled === undefined) ? true : window._s
 ## `current-layer.js`
 This snippet will print out the currently selected layer's descriptor
 
+This option is available from menu **`Debug > Load Debugging Helpers`**
+
 ```javascript
 var d = require("adapter/ps/descriptor");
 
@@ -108,6 +114,9 @@ d.get("layer").then(function (result) { return JSON.stringify(result, null, " ")
 
 ## `load-flux.js`
 This snippet will load Flux to a variable for use in console
+
+This option is available from menu **`Debug > Load Debugging Helpers`**
+
 ```javascript
 flux = require("js/main").getController().flux;
 ```
@@ -152,6 +161,9 @@ This snippet will print out request/response of all transform commands
 ```
 
 ## Headlights Patch
+
+This option is available from menu **`Debug > Log Headlights Events`**
+
 ```javascript
 // This snippet will monkey patch headlights.logEvent calls so 
 // we can see what's being sent to Headlights
