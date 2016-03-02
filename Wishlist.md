@@ -11,3 +11,4 @@
 * [Lightness slider in the color picker](https://github.com/adobe-photoshop/spaces-design/issues/2778#issuecomment-145583359)
 * [User-customizeable keyboard shortcuts](https://forums.adobe.com/thread/2022532)
 * [Layer Comp Integration](https://github.com/adobe-photoshop/spaces-design/issues/3741)
+* [Add even spacing align (distribute space) like Illustrator](https://github.com/adobe-photoshop/spaces-design/issues/3481)
